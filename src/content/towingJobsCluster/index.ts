@@ -85,21 +85,27 @@ import { heavyDutyAccounts } from './heavyDutyAccounts';
 import { motorClub } from './motorClub';
 import { nearMeSearches } from './nearMeSearches';
 import { paidLeads } from './paidLeads';
+import { policeRotation } from './policeRotation';
 import { privatePropertyContracts } from './privatePropertyContracts';
+import { profileSuspended } from './profileSuspended';
 
 /**
  * Order is the order they appear in the pillar's hub block and in its ItemList
  * schema. Direct calls and commercial accounts lead because they are the two
  * channels an operator has most agency over; the near-me page follows direct
- * calls because it is the query-side view of the same channel; heavy-duty
- * follows commercial because it is the specialised case of it; property
- * contracts sit with the other work someone else controls the terms of.
+ * calls because it is the query-side view of the same channel, and the
+ * suspended-profile page follows that as the same channel's failure case;
+ * heavy-duty follows commercial because it is the specialised case of it;
+ * rotation, motor club and property contracts sit together as the work
+ * someone else controls the terms of.
  */
 export const TOWING_JOBS_CLUSTER: TowingJobsChild[] = [
   directCalls,
   nearMeSearches,
+  profileSuspended,
   commercialAccounts,
   heavyDutyAccounts,
+  policeRotation,
   motorClub,
   privatePropertyContracts,
   paidLeads,

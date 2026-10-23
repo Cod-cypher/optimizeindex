@@ -92,7 +92,7 @@ export const heavyDutyAccounts: TowingJobsChild = {
         '**Insurers and adjusters** are the buyer operators most underestimate. On a crash recovery the carrier\'s insurer usually pays, an adjuster reviews every line, and adjusters talk to each other. An operator whose invoices are clean and documented becomes one an adjuster is comfortable seeing; one whose invoices get challenged is quietly steered away from, whatever the fleet thinks.',
         '**State DOT quick-clearance programs** are the buyer that publishes its requirements. Georgia\'s TRIP, Florida\'s RISC and Washington\'s Major Incident Tow program each pay certified heavy-recovery companies an incentive for clearing a commercial-vehicle incident within a set time, and each sets out in writing what a company needs in order to be on the list. They are covered in detail below.',
         '**Other operators** matter more in heavy work than anywhere else. A rotator is expensive to own and most scenes do not need one, so mutual aid, subcontracting and second-truck arrangements are how much of this work actually moves. Georgia\'s program formally allows approved mutual-aid agreements between certified companies; informally, the same thing happens in every market.',
-        'Police and state-patrol heavy rotation lists are a fifth source, and they are the route into several of the programs above, but rotation is its own subject and is covered on the towing jobs overview and the state pages rather than here.',
+        'Police and state-patrol heavy rotation lists are a fifth source, and they are the route into several of the programs above, but rotation is its own subject and is covered in our guide to police tow rotation rather than here.',
       ],
     },
     {

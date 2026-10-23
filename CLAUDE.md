@@ -225,6 +225,8 @@ the three cannot drift.
 ├── /towing-jobs/heavy-duty-towing-accounts    heavy recovery buyers + DOT quick-clearance programs
 ├── /towing-jobs/more-direct-towing-calls      cash-call playbook + measurement
 ├── /towing-jobs/towing-near-me-searches       the consumer queries, one by one; site structure
+├── /towing-jobs/google-business-profile-suspended  the suspended profile: cause, fix, one appeal
+├── /towing-jobs/police-tow-rotation           state patrol rotation lists, from each agency's own rules
 ├── /towing-jobs/motor-club-towing             evaluating network dispatch
 ├── /towing-jobs/private-property-towing-contracts  the contract, the statute, the manager
 └── /towing-jobs/paid-towing-leads             buying leads vs owning demand
@@ -244,6 +246,8 @@ whose `<title>` carries it. Do not retitle the state pages toward it.
 | `…/commercial-towing-accounts` | The B2B sales process | Local-search mechanics → link to `/towing-companies` |
 | `…/more-direct-towing-calls` | The operational playbook + call-quality measurement | Service description → `/towing-companies`; channel comparison → pillar |
 | `…/towing-near-me-searches` | The consumer queries ("towing near me", emergency, 24 hour, flatbed, motorcycle, heavy duty, long distance, roadside) taken one at a time: what Google resolves each against, which an operator can win, and which deserve a page on the operator's own site; the doorway-page test; Google's service-area and one-profile-per-location rules | Profile configuration steps, review cadence, call tracking, how wide to set the service area → `…/more-direct-towing-calls`; the heavy-duty buyer → `…/heavy-duty-towing-accounts`; the service offering → `/towing-companies` |
+| `…/google-business-profile-suspended` | The suspension incident: which guideline, the fix, the single appeal and its evidence, video re-verification, running the business meanwhile — all from Google's own help pages | Profile setup (categories, services, photos, hours, reviews, call tracking, service-area width) → `…/more-direct-towing-calls`; the one-profile and service-area rules in depth → `…/towing-near-me-searches` (name each once as a checklist item, then refer) |
+| `…/police-tow-rotation` | How patrols run rotation lists and what each confirmed agency requires to get on and stay on (FL 15B-9, IN ENF-031, WA 204-91A, CA TSA); GA / PA / MI named as unconfirmed | The channel summary and CHP "not a main source of income" framing → `/towing-jobs`; the CHP program in California's market → the California page (cite the same sources, never reuse the prose); TRIP / RISC / MIT → `…/heavy-duty-towing-accounts` |
 | `…/motor-club-towing` | Evaluating network work | The other five channels → pillar |
 | `…/paid-towing-leads` | Bought leads, and owning demand instead | Organic/GBP how-to → `/towing-companies` |
 | `…/heavy-duty-towing-accounts` | Who buys heavy recovery (carriers, adjusters, DOT programs) and what each qualifies on; TRIP / RISC / MIT from their own specs | The generic B2B sales process, COIs, net terms → `…/commercial-towing-accounts`; corridor-page mechanics → `/towing-companies` heavy-duty section |
@@ -261,9 +265,13 @@ what the operator configures, near-me by the query the public types. If a near-m
 starts walking through profile fields — category, hours, services list, photos — it has
 drifted; cut it and refer across.
 
+`google-business-profile-suspended` is the third page on the channel, kept apart by the
+same rule: it is organised by the **incident**. If a section starts teaching how to set a
+profile up well rather than how to recover one, it has drifted into direct-calls.
+
 ### SERP validation record
 
-Checked **2026-09-03**; the 2026-09-17 and 2026-09-22 rows were validated the day they were built. Re-validate before publishing new pages in this cluster.
+Checked **2026-09-03**; the 2026-09-17, 2026-09-22 and 2026-10-22 rows were validated the day they were built. Re-validate before publishing new pages in this cluster.
 
 | Page | Target query | SERP intent | Dominant result type | Why our page matches |
 |---|---|---|---|---|
@@ -274,6 +282,10 @@ Checked **2026-09-03**; the 2026-09-17 and 2026-09-22 rows were validated the da
 | heavy-duty-towing-accounts | *how to get heavy duty towing accounts* (2026-09-17) | **Mixed** — thin operator informational + local commercial | Towing companies' own heavy-duty / fleet-account pages (Smith, Geyers, Mortons, TCTR), a payments vendor (RoadSync), start-a-business guides (UpFlip, Indeed), Tow Academy | Nothing ranking explains who buys heavy recovery or that state DOTs run certified quick-clearance programs with published equipment, training and response specs. TRIP, RISC and MIT cited from their own documents; no invented rates. |
 | private-property-towing-contracts | *how to get private property towing contracts* (2026-09-17) | Informational, operator-side | Towing companies' own listicles (Freeway Towing, Chavez, B&D), an insurance broker's guide (Wexford), forums, a US Legal Forms template, one Texas admin rule | Intent matches. None of the ranking pages cite the statute that governs the tow, which is the first thing a property manager asks about. Page is organised by who awards / how won / what it obliges, with CA, FL, WA, PA and MI rules from primary sources and IN / GA named as gaps. |
 | towing-near-me-searches | *how to rank for towing near me* (2026-09-22) | Operator-informational | Agency guides — BizIQ, TowMarX, Ranktracker, Townsquare, CinchLocal, Savo — all prescribing GBP work plus a page per service and per city | Every ranking guide recommends the city × service page tree; none quotes Google's doorway policy or says when such a page earns its URL. The consumer forms of the seven service queries ("flatbed towing", "emergency towing"…) return only operators, Yelp and motor clubs — unwinnable and the wrong visitor — so the page takes those queries as its subject instead. Relevance / distance / prominence, the 2-hour service-area ceiling and the doorway examples cited from Google's own pages. |
+| google-business-profile-suspended | *towing google business profile suspended* (2026-10-22) | Operator-informational | A Local Search Forum thread, local TV consumer news, an agency blog (BizIQ) | Forum-led, no authoritative guide. The page quotes Google's own guidelines, suspension, appeals and video-verification pages, including the two facts that change what an operator should do first: one appeal only, and no new profile for the same business. |
+| police-tow-rotation | *how to get on police tow rotation list* (2026-10-22) | Operator-informational | Municipal codes and city/county rotation pages (ecode360, Sacramento, Beaumont, Santa Fe, Lehi) | Primary sources rank but each covers one jurisdiction. Nothing compares state patrol requirements side by side. Built from FL 15B-9 (2026 text), IN ENF-031, WA 204-91A and the CHP TSA; GA / PA / MI named as unconfirmed. |
+| ~~ai-answering-service~~ | *ai answering service for towing companies / towing answering service / ai receptionist for towing company* (2026-10-22) | **Commercial** | Vendors' product pages only (ElevenLabs, My AI Front Desk); nothing editorial | **Match, but pulled 2026-10-23 by the owner before launch** — see Deferred pages. A service page fits a commercial SERP; the gap is what the agent is prevented from promising (arrival time, price, "I've sent someone") and what reaches the operator. |
+| ~~body-shop-towing-referrals~~ | *how to get towing referrals from body shops / auto repair shop towing referrals / towing referral fee legal* (2026-10-22) | **Mixed** — legality commentary, insurer advice, vendor pages | Canadian Underwriter, TD Insurance, FenderBender, Podium; Justia / public.law mirrors of Cal. Veh. Code 12110 and 16 CCR 3368; a Fresno class-action report | **No match — not built.** The tactical query has no operator-guide SERP, and the compliance angle could not be sourced: California's rules were reached only through mirrors, Florida 715.07 and Texas 2308.402 govern property and parking payments rather than repair referrals, and no other state was confirmed. The mirrored text of California's 12110 bars a towing service from paying anyone a commission for arranging its tows, so a "how to get referrals" page risks advising on something unlawful there until the official text is read. Recorded in `CONTENT_GAPS`. |
 | ~~towing-services/* and locations/{state}/{city}/{service}~~ | *towing near me*, *emergency towing*, *flatbed towing*, *24 hour towing*… (2026-09-22) | **Consumer, local** | Map pack, then operators' own service pages, Yelp, AAA | **No match — rejected.** Resolved by GBP distance to a real business; we have none. The visitor is a stranded motorist we cannot serve. The tree is Google's own doorway example and would fail the 85% similarity gate. Agency-side city forms ("towing seo company Orlando") return national vertical agencies, not city pages. Of the seven service names only heavy duty (already covered) and roadside assistance (deferred, below) have an operator-side SERP. |
 | ~~hiring-tow-truck-drivers~~ | *how to hire tow truck drivers* | **Employment** — not employer | Indeed (#1), Indeed again, ZipRecruiter ×2, Towing.com Careers. Only 3 of 8 serve employers | **No match — deferred.** Google resolves even employer-phrased towing queries to job listings. Also topically off-axis: the cluster is about acquiring work, not staff. |
 
@@ -286,12 +298,24 @@ naturally alongside "direct calls".
 ### Deferred pages
 
 Ranked by value against cannibalization risk. Do not build without re-validating the SERP.
-Heavy-duty accounts and private-property contracts were built 2026-09-17 and are no
-longer deferred.
+Heavy-duty accounts and private-property contracts were built 2026-09-17, and police
+rotation 2026-10-23; none is deferred any longer. The rotation page covers the states
+that could be confirmed — when Georgia, Pennsylvania or Michigan can be, add them there
+and remove the entry from `CONTENT_GAPS`.
 
-1. **Police rotation by state** — high intent but **blocked**: `CONTENT_GAPS` records
-   that Georgia, Pennsylvania and Indiana rotation rules could not be confirmed from a
-   primary source. Cannot be written honestly until they can.
+0. **AI answering service page** (`/towing-companies/ai-answering-service`) — written
+   2026-10-22 against the pre-2026-10-12 page structure, pulled 2026-10-23 by the owner
+   before it went live. Before it returns: port it to the current structure
+   (`published`/`updated`, `SectionLinks`); reconcile it with the "Live today" paragraph
+   above — the receptionist's architecture doc shows it sending the operator a tow
+   request on WhatsApp, not booking the job; and confirm the hours it answers, whether
+   calls are recorded and what callers are told, multi-location support, and that the
+   off-topic-answer gap is fixed. It sits under `TOWING_BASE`, so `verify-seo.ts` must
+   key `isState` to the state slugs rather than the prefix in the same change, and its
+   `AppRouter.tsx` branch must come before the state branch.
+1. **Body-shop / repair-shop referrals** — not built 2026-10-22 (see the struck SERP row).
+   Revisit only once referral-fee rules for at least three states are read on the
+   legislature's own site; frame it as what is lawful, never as how to buy referrals.
 2. **Tow truck insurance** — high volume, weak commercial fit, reads as filler.
 3. **Hiring tow truck drivers** — see the SERP row above. Revisit only if a narrower
    long-tail such as *tow truck driver retention* shows a non-employment SERP.

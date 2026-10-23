@@ -76,6 +76,20 @@ const HUB_LINKS: SectionLinkMap = {
       anchor: 'our towing services overview',
       href: TOWING_BASE,
     },
+    {
+      lead: 'If Google has suspended the profile, the way back is in our guide on',
+      anchor: 'how to fix a suspended towing Google profile',
+      href: guide('google-business-profile-suspended'),
+      id: 'pillar-to-google-business-profile-suspended',
+    },
+  ],
+  rotation: [
+    {
+      lead: 'What Florida, Indiana, Washington and California each require, from their own documents, is in',
+      anchor: 'our guide to getting on a police tow rotation list',
+      href: guide('police-tow-rotation'),
+      id: 'pillar-to-police-tow-rotation',
+    },
   ],
   'motor-club': [
     {

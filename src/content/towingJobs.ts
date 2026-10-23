@@ -26,11 +26,10 @@
  * in. One — direct calls — is won on visibility. That is the only one we affect
  * and the page says so plainly.
  *
- * Sourcing rules are the same as towing.ts:19-41. Note that CONTENT_GAPS
- * already records that Georgia, Pennsylvania and Indiana rotation rules could
- * not be confirmed from a primary source. The rotation section below therefore
- * describes the mechanism and uses California as the one fully-cited worked
- * example, rather than implying a uniform national process that does not exist.
+ * Sourcing rules are the same as towing.ts:19-41. The rotation section below
+ * describes the mechanism only; what each state that publishes its rules
+ * requires lives in /towing-jobs/police-tow-rotation, and the states that
+ * could not be confirmed are recorded in CONTENT_GAPS.
  *
  * There is deliberately no JobPosting structured data on this page. There are
  * no real openings behind it, and marking up jobs that do not exist is both a
@@ -286,16 +285,15 @@ export const TOWING_JOBS = {
   /**
    * ISO 8601 date-times with offset, from git. `published` is the commit that
    * created this page (0eb7f9a); `updated` is its last substantive change
-   * (642a3ea, which rewrote the job-seekers answer and added the property and
-   * heavy-duty hand-offs). Drive the visible stamp, Article dates and the
-   * sitemap <lastmod>.
+   * (the commit that moved the rotation detail out to the police tow rotation
+   * guide). Drive the visible stamp, Article dates and the sitemap <lastmod>.
    *
    * Bumped by hand when the copy actually changes, to the date of the commit
    * that changed it, and never generated from the build: an automatic date
    * would claim a fresh review on every deploy.
    */
   published: '2026-09-02T22:10:52+05:00',
-  updated: '2026-10-12T02:34:42+05:00',
+  updated: '2026-10-23T06:09:09+05:00',
 
   mix: MIX,
   decisions: DECISIONS,
@@ -320,9 +318,8 @@ export const TOWING_JOBS = {
       answer:
         'You apply to whichever agency has jurisdiction and meet its published standard. There is no national rotation list and no single process — a state patrol, a county sheriff and a city police department can each run their own, with different equipment, storage, insurance and background requirements, for different zones.',
       detail: [
-        'California is the clearest documented example, because the Highway Patrol publishes both the program and the agreement behind it. Its Rotation Tow Program is entered voluntarily, and a Tow Service Agreement carries requirements of a kind most operators underestimate: approved driver training completed within the previous five years, Department of Justice fingerprint submission, and notice to the agency within 30 days on insurance changes. That is a compliance posture you hold continuously, not a form you file once.',
         'One line in the CHP\'s own material is worth more than any advice we could add: the department describes rotation participation as not intended to be a main source of income. That is the agency that runs the program telling operators not to build the business on it. If you are pursuing rotation work to replace revenue rather than to supplement it, the program\'s own operator says you are using it for something it was not designed for.',
-        'Beyond California, be careful with anything you read — including here. We could not confirm rotation or wrecker call-list rules for Georgia, Pennsylvania or Indiana from a primary government source, so this page does not describe them. Several states regulate a step earlier than rotation: Washington licenses Registered Tow Truck Operators through its Department of Licensing, which makes eligibility for some work a licensing question decided by a state agency before it is a commercial one.',
+        'What the agencies actually require — a place of business in the zone, approved drivers, insurance minimums, a response time, and the ways off a list — differs by state. Our guide to police tow rotation sets it out for Florida, Indiana, Washington and California from each agency\'s own documents, and names the states we could not confirm.',
         'The practical move is unglamorous. Identify every agency that dispatches in the territory you actually cover, find its current published requirements, and work the gap between those requirements and your roster. Nobody sells you onto a rotation list, and any agency that offers to is describing something it cannot do.',
       ],
     },

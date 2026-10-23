@@ -122,12 +122,58 @@ const CHILD_LINKS: Record<string, SectionLinkMap> = {
       },
     ],
   },
+  'google-business-profile-suspended': {
+    'which-rule': [
+      {
+        lead: 'One profile per location, and what to do instead of a second listing, is set out in',
+        anchor: 'our guide to towing near me searches',
+        href: `${guide('towing-near-me-searches')}#one-profile`,
+      },
+    ],
+    'fix-first': [
+      {
+        lead: 'Setting a service area that matches where you really dispatch is part of',
+        anchor: 'our guide to getting more direct towing calls',
+        href: `${guide('more-direct-towing-calls')}#appear`,
+      },
+    ],
+    'while-you-wait': [
+      {
+        lead: 'The channels that never ran through the map, and who sets the rate on each, are in',
+        anchor: 'our guide to where towing work comes from',
+        href: TOWING_JOBS_PATH,
+      },
+    ],
+  },
+  'police-tow-rotation': {
+    'what-they-check': [
+      {
+        lead: 'The CHP program in the context of the California market is on',
+        anchor: 'our California towing page',
+        href: `${TOWING_BASE}/california`,
+      },
+    ],
+    'heavy-crossover': [
+      {
+        lead: 'TRIP, RISC and the Major Incident Tow program, from their own specifications, are in',
+        anchor: 'our guide to heavy-duty towing accounts',
+        href: guide('heavy-duty-towing-accounts'),
+      },
+    ],
+    'where-search-fits': [
+      {
+        lead: 'Rotation set against motor club, property, fleet and direct work is in',
+        anchor: 'our guide to where towing work comes from',
+        href: TOWING_JOBS_PATH,
+      },
+    ],
+  },
   'heavy-duty-towing-accounts': {
     'who-buys': [
       {
-        lead: 'How rotation lists are run, and why there is no national one, is covered in',
-        anchor: 'the rotation section of our guide to where towing work comes from',
-        href: `${TOWING_JOBS_PATH}#rotation`,
+        lead: 'How state patrols run rotation lists, and what each one that publishes its rules requires, is covered in',
+        anchor: 'our guide to police tow rotation',
+        href: guide('police-tow-rotation'),
       },
     ],
     'dot-programs': [

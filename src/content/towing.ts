@@ -1880,7 +1880,11 @@ export function getTowingState(slug: string): TowingState | undefined {
  */
 export const CONTENT_GAPS: { state: string; topic: string }[] = [
   { state: 'Georgia', topic: 'Non-consensual towing rate regulation and permitting authority.' },
-  { state: 'Georgia', topic: 'State or local rotation / wrecker call-list rules.' },
+  {
+    state: 'Georgia',
+    topic:
+      'State Patrol rotation / wrecker call-list rules. GSP Policy 7.05 ("Wrecker Qualifications / Rotation Lists", revised 2024-11-04) exists at dps.georgia.gov, but the host did not resolve on 2026-10-22 and the document could not be read, so the police tow rotation guide names Georgia as unconfirmed.',
+  },
   {
     state: 'Georgia',
     topic:
@@ -1888,8 +1892,19 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   },
   { state: 'Pennsylvania', topic: 'PennDOT or municipal towing rate and licensing requirements.' },
   { state: 'Pennsylvania', topic: 'Turnpike authorised-operator arrangements.' },
+  { state: 'Pennsylvania', topic: 'State Police tow rotation rules. No PSP policy or regulation found on 2026-10-22.' },
   { state: 'Indiana', topic: 'State towing licensing and non-consensual rate rules.' },
-  { state: 'Indiana', topic: 'State police wrecker rotation requirements.' },
+  {
+    state: 'Indiana',
+    topic:
+      'The minimum qualifications on the State Police Wrecker Service Application (insurance amounts, equipment). The rotation process itself is confirmed from ISP procedure ENF-031 (2026-10-22); the application form was not found.',
+  },
+  { state: 'Michigan', topic: 'State Police tow rotation rules. No MSP policy or statute text found on 2026-10-22.' },
+  {
+    state: 'All',
+    topic:
+      'Referral-fee and kickback rules between tow operators and body shops, repair shops or insurers. California Vehicle Code 12110 and 16 CCR 3368 were reached only through secondary mirrors on 2026-10-22 (leginfo returned 403); Florida 715.07 and Texas Occupations Code 2308.402 govern property and parking-facility payments, not repair referrals; no other state was confirmed. The planned body-shop referrals page was not built for this reason.',
+  },
   {
     state: 'Indiana',
     topic:
