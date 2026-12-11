@@ -44,7 +44,7 @@ export interface ValidationContext {
   /** Section headings of the guides to compare structure with. */
   recentPages: { path: string; headings: string[] }[];
   /** When the guide replaces a hand-written one: what must survive. Undefined for a new guide. */
-  refreshOf?: { h1: string; published: string; keepSectionIds: string[] };
+  refreshOf?: { h1: string; published: string; keepSectionIds: string[]; /** Pages the hand-written links of the guide already point to. They stay, so they count. */ handLinkTargets?: string[] };
 }
 
 const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
@@ -255,10 +255,10 @@ export function runChecks(g: GeneratedGuide, ctx: ValidationContext): CheckResul
       if (l.anchor.length < L.linkAnchorMin || l.anchor.length > L.linkAnchorMax) problems.push(`the link anchor "${l.anchor}" is ${l.anchor.length} characters; it must be ${range(L.linkAnchorMin, L.linkAnchorMax)}`);
       if (/[.!?:]$/.test(l.anchor.trim())) problems.push(`the link anchor "${l.anchor}" must not end with punctuation; a full stop is added after it`);
     }
-    const targets = new Set(links.map((l) => l.href));
+    const targets = new Set([...links.map((l) => l.href), ...(ctx.refreshOf?.handLinkTargets ?? [])]);
     if (targets.size < L.internalLinksMin) problems.push(`${targets.size} different pages are linked; at least ${L.internalLinksMin} are needed`);
     if (new Set(links.map((l) => l.anchor.toLowerCase())).size < links.length) problems.push('two links share the same anchor text; each anchor names its own destination');
-    add('internal-links', 'Internal links', `${links.length} to ${targets.size} page(s)`, `at least ${L.internalLinksMin} pages, all real and indexable; at most ${L.linksPerSectionMax} per section`, problems);
+    add('internal-links', 'Internal links', `${links.length}${ctx.refreshOf?.handLinkTargets?.length ? ` in the file plus the page's hand-written ones,` : ''} to ${targets.size} page(s)`, `at least ${L.internalLinksMin} pages, all real and indexable; at most ${L.linksPerSectionMax} per section`, problems);
   }
   {
     const problems: string[] = [];

@@ -109,7 +109,14 @@ export function buildContext(self?: string, waiting: string[] = []): ValidationC
   const selfIndex = generated.findIndex((g) => g.slug === self);
   const older = selfIndex >= 0 ? generated.slice(selfIndex + 1) : generated;
 
-  const original = self ? handWrittenGuide(self) : undefined;
+  // What a new version of an existing guide must keep: the hand-written one a
+  // refresh replaces, or the generated one being refreshed again.
+  const hand = self ? handWrittenGuide(self) : undefined;
+  const current = self ? TOWING_JOBS_CLUSTER.find((c) => c.slug === self) : undefined;
+  const linkedFromOthers = GENERATED_GUIDES.filter((g) => g.slug !== self)
+    .flatMap((g) => g.inboundLinks ?? [])
+    .filter((l) => l.from === selfPath)
+    .map((l) => l.sectionId);
 
   return {
     isLinkablePath: (p) => linkable.has(p),
@@ -128,11 +135,15 @@ export function buildContext(self?: string, waiting: string[] = []): ValidationC
       ...older.map((g) => ({ path: guidePath(g.slug), headings: g.sections.map((s) => s.question) })),
       ...HAND_WRITTEN_CLUSTER.filter((c) => c.slug !== self).map((c) => ({ path: guidePath(c.slug), headings: c.sections.map((s) => s.question) })),
     ],
-    refreshOf: original
+    refreshOf: current
       ? {
-          h1: original.h1,
-          published: original.published,
-          keepSectionIds: Object.keys(CHILD_LINKS[original.slug] ?? {}).filter((id) => original.sections.some((s) => s.id === id)),
+          h1: current.h1,
+          published: current.published,
+          // Sections a hand-written link, or another guide's added link, hangs from.
+          keepSectionIds: [...new Set([...Object.keys(hand ? (CHILD_LINKS[hand.slug] ?? {}) : {}), ...linkedFromOthers])].filter((id) =>
+            (hand ?? current).sections.some((s) => s.id === id),
+          ),
+          handLinkTargets: hand ? [...new Set(Object.values(CHILD_LINKS[hand.slug] ?? {}).flat().map((l) => l.href.split('#')[0]))] : [],
         }
       : undefined,
   };

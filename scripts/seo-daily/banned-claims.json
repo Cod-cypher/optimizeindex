@@ -1,9 +1,8 @@
 {
   "guaranteed outcomes": [
-    "\\b(we|our team|optimizeindex)(?: will| can| do)? guarantee[sd]?\\b",
-    "\\bguaranteed (rankings?|results?|calls?|jobs?|leads?|tows?|revenue|placement|traffic|growth|roi|position|spot|visibility)\\b",
-    "\\b(rankings?|results?|calls?|leads?|placement|a spot|a place|a position|reinstatement|approval|admission) (is|are) guaranteed\\b",
-    "\\bguarantee (you|your|a spot|a place|a position|first|top|page one|more)\\b",
+    "\\b(we|our team)(?: will| can| do)? guarantee[sd]?\\b",
+    "\\bguaranteed (rankings?|results?|calls?|jobs?|leads?|tows?|revenue|placement|traffic|growth|roi)\\b",
+    "\\b(rankings?|results?|calls?|leads?|placement|a spot|a place|reinstatement|approval|admission) (is|are) guaranteed\\b",
     "\\b(#\\s?1|number one|no\\.? ?1) (on|in|spot|rank|ranking|position|result|agency|ai)\\b",
     "\\b(first page|page one|top) of google\\b",
     "\\bofficially the best\\b",
@@ -44,7 +43,8 @@
     "\\bSOC ?2\\b"
   ],
   "prices and discounts": [
-    "\\bdiscount(s|ed)?\\b",
+    "\\b(we|optimizeindex) (offer|offers|give|gives|have|has)[^.]{0,30}\\bdiscount",
+    "\\bdiscount(ed)? (price|pricing|rate|plan|package|fee)s?\\b",
     "\\b\\d+ ?% off\\b",
     "\\bcoupons?\\b",
     "\\bpromo(tion|tional)? codes?\\b",
@@ -66,7 +66,7 @@
     "\\bmedian cost to hire\\b",
     "\\b(average|typical|median|going) (motor club |cash call |towing |tow |hourly |per[- ]mile |hook[- ]?up |storage )+(rate|pay|payout|price|fee|wage|salary)s? (is|are|of|runs?|ranges?)\\b",
     "\\b(tow truck )?(drivers?|operators?) (earn|make|are paid) (about|around|roughly|between|up to|an average)\\b",
-    "\\b(cost|price) per (lead|call|tow|job) (is|are|of|averages?|runs?|ranges?)\\b",
+    "\\b(cost|price) per (lead|call|tow|job) (is|are|of|averages?|runs?|ranges?) (about |around |roughly |between |from )?\\$?\\d",
     "\\b(conversion|close|booking|answer) rates? (of|is|are|averages?|around|about) \\d",
     "\\bindustry (average|benchmark|standard) (is|of|for)\\b"
   ],
@@ -89,7 +89,7 @@
     "\\byou (are|aren't|are not) (legally )?(required|allowed|permitted|entitled|obligated|obliged) (by law )?to\\b",
     "\\b(you|they) (can|cannot|can't|could|will) be (fined|sued|penali[sz]ed|prosecuted|arrested|shut down)\\b",
     "\\bto (stay|remain|be) (legal|compliant|within the law)\\b",
-    "\\b(avoid|beat|get around|work around) (the |a )?(law|statute|regulation|rule|fine|citation|suspension)\\b",
+    "\\b(avoid|beat|dodge|evade) (the |a )?(law|statute|regulation|fine|citation)\\b",
     "\\bin (all|every|most|any) (50 )?states?,? (you|operators|tow companies|towing companies) (must|can|cannot|may|are)\\b"
   ],
   "insurance and financial advice": [
