@@ -1,0 +1,11 @@
+{
+  "note": "Sites whose sitemaps are read for towing topics we do not cover. Proposed from the SERP validation record in CLAUDE.md (agencies and trade sites that rank for operator-side towing queries); the owner should confirm or replace this list. Only pages whose address mentions towing are kept. A site that cannot be read is skipped and named in the run's output.",
+  "sites": [
+    "towmarx.com",
+    "biziq.com",
+    "cinchlocal.com",
+    "www.contractorwebmasters.com",
+    "towacademy.com",
+    "www.townsquareinteractive.com"
+  ]
+}

@@ -333,6 +333,45 @@ a *client's* towing site, and `towing-near-me-searches` now says so in public.
 
 ---
 
+## The SEO page pipeline
+
+`scripts/seo-daily/` writes and refreshes guides under `/towing-jobs/` and opens a pull
+request for each; nothing it writes ships without a person merging. The rules it
+follows, the setup and what was never verified are in `DEPLOY.md`, "SEO page pipeline".
+What matters when working in this repo:
+
+**A generated guide is data, not a content file.** It is one JSON file in
+`src/content/generated/`, converted to a `TowingJobsChild` by
+`src/content/generatedGuide.ts` and merged into `TOWING_JOBS_CLUSTER`. A file whose
+slug is a hand-written guide's slug is a refresh and replaces it; delete the file and
+the hand-written version is back. `src/content/generated/index.ts` is built by
+`scripts/build-generated-index.mjs` (run by `postinstall` and by the npm scripts that
+read routes) and is not committed.
+
+**It does not lift any rule above.** A generated guide cannot add a source: it cites
+entries of `src/content/sourceRegistry.ts`, which is gathered from the hand-written
+pages' `sources`, so a new source still enters through a person and a `checkedAt`
+date. It cannot type a figure no cited source contains. The SERP validation is **not**
+done by the pipeline; every pull request says so, and the row in the table below is
+still owed before a generated guide merges.
+
+**`src/data.ts`, `src/content/about.ts` and every `sources` array are now inputs to a
+check.** `npm run seo:check` (CI runs it on every pull request) re-checks each
+published generated guide against them. Renaming a service id, removing a source or
+deleting a page a guide links to fails it; that is the point.
+
+**The hand-written link map moved** from `TowingJobsChildPage.tsx` to
+`src/content/towingJobsCluster/links.ts`, unchanged, so scripts can read it. A refresh
+must keep every section id that map uses.
+
+**`public/llms.txt` gets one line per generated guide, written by `npm run seo:llms`**
+from the guide's own `llmsSummary`. Do not edit those lines by hand; every other line
+is still yours.
+
+`npm test` runs the pipeline's tests (`tsx --test`); nothing else in the repo has tests.
+
+---
+
 ## The shared lead form
 
 `src/components/towing/TowingJobsLeadForm.tsx` is one component used across the whole

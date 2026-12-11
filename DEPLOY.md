@@ -565,8 +565,282 @@ curl -sI https://optimizeindex.com/about | head -1                   # 200
 curl -s -A "OAI-SearchBot" https://optimizeindex.com/towing-companies/california | grep -c "Rotation Tow"
 ```
 
+## SEO page pipeline (optional)
+
+Once a day a job checks whether a guide should be written or improved, and opens a
+pull request when one should. You read it and merge it, or close it. Nothing reaches
+the site without your merge, **and nothing reaches it without a deploy either**: this
+site has no auto-deploy, so a merged page goes live the next time you run the steps in
+"Updating the site later".
+
+It is a daily check, not a daily page. Each run may do up to three things:
+
+1. **A new guide** ("New page: …", label `new-page`): when a topic from the backlog has
+   enough demand and no existing page already answers it. At most 3 in any 7 days.
+2. **A refresh of an existing guide** ("Refresh: …", label `refresh`): the guide with
+   the most recorded search demand it is not meeting. At most 1 in any 7 days; not the
+   same guide again for 90 days.
+3. **A performance review** (weekly; "Proposal: …", label `proposal`): reads each
+   generated guide's Search Console numbers and proposes a merge, a noindex or a new
+   title where the numbers call for it. It can also pause all writing.
+
+Generated guides live under `/towing-jobs/`, as members of the same cluster as the
+hand-written guides, and are rendered by the same template.
+
+The stages of a new guide: topic selection, writing, structural checks, quality
+evaluator, pull request. The model writes and scores; code decides. Every threshold is
+in `scripts/seo-daily/config.json`.
+
+### One-time setup
+
+None of this has been done. The scheduled job is the last step, and it is yours to
+enable.
+
+```bash
+# 1. GitHub CLI, logged in with a fine-grained token for this repository only
+#    (Contents: read and write, Pull requests: read and write, Issues: read and write).
+#    It is already installed on this box for the sujood-mats pipeline; that token does
+#    not cover this repository.
+gh auth login            # paste the token when asked
+gh auth setup-git        # lets git push with the same token
+
+# 2. A second clone, used only by the pipeline. Never point it at /opt/optimizeindex:
+#    the job resets its tree to origin/main on every run, and refuses the live checkout.
+git clone https://github.com/Cod-cypher/optimizeindex.git /opt/optimizeindex-seo-bot
+cd /opt/optimizeindex-seo-bot && npm ci --include=dev && npx prisma generate
+
+# 3. The Claude API key. Only the pipeline reads it. No database or mail settings are
+#    needed in this clone.
+echo 'ANTHROPIC_API_KEY="sk-ant-..."' > /opt/optimizeindex-seo-bot/.env
+chmod 600 /opt/optimizeindex-seo-bot/.env
+
+# 4. Search Console (optional, but two of the three steps depend on it). Create a
+#    Google Cloud service account, enable the "Google Search Console API", download
+#    its JSON key to /opt/optimizeindex-seo-bot/gsc-key.json (mode 600; the file is
+#    gitignored), and add the account's email in Search Console under
+#    Settings > Users and permissions with "Restricted" access.
+
+# 5. See what a run would do. This changes nothing.
+SEO_BOT_DIR=/opt/optimizeindex-seo-bot bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh --dry-run
+
+# 6. Run it once by hand, and read the pull request it opens.
+bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh
+```
+
+Then, when you are satisfied, schedule it with `crontab -e`. Cron has a minimal `PATH`,
+so set it to wherever `node`, `npm`, `gh` and `flock` live:
+
+```cron
+PATH=/usr/local/bin:/usr/bin:/bin
+0 6 * * *    bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh >> /var/log/optimizeindex-seo-daily.log 2>&1
+```
+
+Without step 4 the pipeline still runs: topics then come only from your own list,
+Google autocomplete and competitor sitemaps; a refresh is proposed only for a guide you
+list by hand; and the performance review is skipped, which also means the pause rule
+never fires.
+
+The repository also gains a GitHub Actions workflow (`.github/workflows/checks.yml`)
+that typechecks, re-checks every generated guide and runs the tests on each pull
+request. It deploys nothing.
+
+### Where things are
+
+| What | Where |
+|---|---|
+| Every threshold | `scripts/seo-daily/config.json` |
+| Banned phrases | `scripts/seo-daily/banned-claims.json` |
+| Competitor sites | `scripts/seo-daily/competitors.json` |
+| Topics of your own, one per line | `seo/manual-topics.txt` |
+| Guides to refresh by hand | `scripts/seo-daily/refresh-candidates.json` |
+| A generated or refreshed guide | `src/content/generated/<slug>.json` |
+| Addresses of merged guides | `src/content/generated/redirects.json` |
+| The facts a guide may state about us | `scripts/seo-daily/facts.ts` (read from `src/data.ts`, `src/content/about.ts`) |
+| The outside sources a guide may cite | `src/content/sourceRegistry.ts` (gathered from the hand-written pages' `sources`) |
+| Calibration records of the quality gate | `scripts/seo-daily/calibration/` |
+| Backlog, rejected topics, closed pull requests, refresh log, review reports | the `seo-state` branch on GitHub |
+| Run log on the server | `/var/log/optimizeindex-seo-daily.log` |
+
+### Day to day
+
+- **Review a pull request.** Read the report in its description, then merge or close.
+  Before merging a new guide, do the one thing the pipeline cannot: search the target
+  query, check that operator guides rank for it (not towing companies, job boards or
+  vendors), and add a row to the SERP validation record in `CLAUDE.md`. Read section 6
+  of the report, "Claims to verify": nothing in it was checked against an outside source.
+- **Closing is a rejection.** A closed new-page topic is rejected for good and never
+  written again. A closed refresh counts like a completed one: that guide is not
+  proposed again for 90 days. The record is `declined.json` on the `seo-state` branch;
+  delete an entry there to allow a retry sooner.
+- **Deploy.** A merged guide is live after `git pull`, `npm ci`, `npm run build`,
+  `npm run verify` and `pm2 restart optimizeindex`. The restart also makes the chat
+  assistant pick up the guide's new line in `public/llms.txt`.
+- **Pause.** If the performance review opens an issue labelled `seo-paused`, nothing is
+  written until you close it.
+- **Remove a generated guide.** Delete its JSON file and run `npm run seo:llms`. For a
+  refreshed guide this brings the earlier hand-written version back.
+- **Add a source.** A generated guide cannot. Read the source yourself, add it to the
+  `sources` of a hand-written content file with a `checkedAt` date, and it becomes
+  citable.
+- **Commands** (run in the pipeline's clone; each takes `--dry-run`, which writes nothing):
+  `npm run seo:research` collects search data; `npm run seo:topics` builds the backlog;
+  `npm run seo:generate` writes a guide; `npm run seo:refresh -- --page /towing-jobs/<slug>`
+  tries a refresh; `npm run seo:review` runs the performance review;
+  `npm run seo:score -- /towing-jobs/<slug>` scores a live guide;
+  `npm run seo:calibrate` re-tests the quality gate; `npm run seo:check` re-checks the
+  published guides; `npm run seo:llms` syncs `public/llms.txt`; `npm test` runs the tests.
+- **After changing the evaluator** (its prompt, the rubric, a floor or the model): run
+  `npm run seo:calibrate` and read the record it saves before trusting the gate again.
+
+### The rules the pipeline follows
+
+**Enforced by code.** A guide that fails is rewritten once or not published.
+
+*Topic*
+- Comes from `seo/manual-topics.txt` first, then Search Console queries with no
+  dedicated page (at least 5 impressions in 90 days), then autocomplete suggestions
+  (from at least 2 seed phrases), then competitor sitemap topics.
+- Excluded from every source, your own list included: a motorist's query (towing near
+  me, what a tow costs, a car in impound); employment (driver jobs, pay, licences); a
+  legal, regulatory or licensing question; insurance, tax or financing; anything whose
+  answer is rates, pay, prices or statistics; a vendor, product, brand or agency search
+  (including "towing seo company", which belongs to `/towing-companies`); the pages
+  `CLAUDE.md` records as rejected, deferred or pulled (body-shop referrals, the AI
+  answering service, hiring drivers, tow truck insurance, the roadside-only segment);
+  anything not about running a towing or roadside business.
+- A topic whose pull request you closed, or that failed the quality gate twice, is
+  never tried again.
+- A query one of our URLs already ranks in the top 7 for is covered; a query whose
+  dedicated page ranks lower becomes a refresh candidate, not a new page.
+- Rejected when an existing page or an open pull request already answers the same
+  question (intent similarity of 70 or more out of 100, judged by a model; judged three
+  times when the first score is within 15 points, and the median decides).
+- At most 3 new guides in any 7 days, one a day, and none while 7 wait for review.
+
+*Structure*
+- The title is the heading plus " | OptimizeIndex", 30 to 60 characters; the heading
+  may not contain "SEO", "marketing" or the brand. Meta description 110 to 160
+  characters. Both unique across the site.
+- 700 to 3,300 words in 4 to 9 sections; each section's answer 25 to 90 words with 1 to
+  7 paragraphs of detail; 3 to 7 FAQs, none repeating a section heading.
+- Plain text only: no HTML, markdown, lists or web addresses; bold only in detail
+  paragraphs.
+- Links are records, at least 2 different pages, all real and indexable, at most 2 per
+  section.
+- At most 2 hand-offs added to older guides, one per guide, each after a real section;
+  never on a guide that already carries 3.
+- Under 5% of its 5-word shingles shared with any other towing page; under 40% of its
+  headings matching another guide's.
+- Page dates are set by the pipeline, in ISO 8601 with offset.
+
+*Facts*
+- A service, a client result and the legal name are placeholders filled from
+  `src/data.ts` and `src/content/about.ts` at build time. An unknown placeholder stops
+  the build.
+- A source is cited by id from the verified list; an unknown id stops the build. A guide
+  cannot carry a URL.
+- Every dollar amount, percentage, multiple and statute or rule number typed into the
+  text must appear in a verified source the guide cites. No phone number, no email.
+- Banned phrases, never allowed: outcome guarantees, results promises, rate, pay and
+  revenue figures, services we do not offer (selling leads, running dispatch, placing
+  operators on rotation, hiring), and legal, insurance or financial advice. Banned
+  unless our own data states them: reviews, ratings and testimonials about us,
+  certifications and partnerships, prices and discounts.
+
+*Quality gate* (a second model, with fresh context, scores the guide three times; the
+median decides)
+- Total at least 80 of 100; Accuracy at least 14 of 20; Accuracy about our own offering
+  at least 10 of 15; Originality at least 8 of 15; Relevance at least 6 of 10; no
+  invented fact.
+- A refresh must also score at least as high as the page it replaces.
+- One retry on a structural failure; one rewrite on the evaluator's feedback.
+
+*Refresh*
+- The heading, the title, the address and the published date never change. The meta
+  description stays unless the writer gives a reason; the report then shows both.
+- Every section a hand-written link, or another guide's added link, hangs from is kept.
+  Every source the page cited stays cited.
+
+*Performance review*
+- Merge: a guide older than 90 days with fewer than 5 impressions in 90 days and a page
+  close in topic, or a guide shown for the same query as a stronger page of ours.
+  Noindex: the same, with no close page. New title: at least 100 impressions at
+  position 10 or better with a click-through rate under 1%. Refresh: positions 8 to 20
+  with at least 10 impressions.
+- A refreshed hand-written guide is never merged away.
+- Pause: more than half of the guides published in the last 90 days (and at least 21
+  days old) have no impressions, or a guide is still not indexed after 30 days.
+
+*Operation*
+- One run at a time; never in the live checkout; always back to a clean `main`; state on
+  its own branch; pull requests only, never a push to `main`.
+
+*Re-checked on published guides* on every pull request (CI) and before every run:
+placeholders, sources, figures, banned claims, links, hand-offs, kept sections, dates,
+the title, and the guide's line in `public/llms.txt`.
+
+**Asked of the writer, and judged by the evaluator, but not measured by a check**
+- Write for the owner or dispatcher of a towing company, in the plain, operator-side
+  voice of the existing guides; answer the question in the first lines.
+- Length follows the question; never add a section to reach a length.
+- State a law, a program or a Google rule only when a verified source supports it, and
+  no more than that source's summary says; otherwise say it varies and name who decides.
+- No testimony about what operators or customers say; no figures of its own.
+- Everything about OptimizeIndex from the company facts only; lead generation and
+  dispatch only ever as "in development"; mention the company only where it fits.
+- Do not restate an existing page; hand the reader over with a link that belongs to the
+  section it follows.
+- FAQs only for real follow-up questions.
+
+**Done by the page template for every guide**
+- Canonical URL, robots tag (noindex when set), Open Graph and Twitter tags.
+- Structured data: Organization and WebSite sitewide; Article, BreadcrumbList and
+  FAQPage for the guide.
+- One `h1`; sections as `h2`; every string escaped by React, so nothing a model wrote
+  reaches a page as HTML.
+- The visible breadcrumb, the byline and "last updated" stamp, the lead form, the
+  tap-to-call buttons, and the source list with each source's checked date.
+- An entry in `sitemap.xml`; a card in the hub block of `/towing-jobs`; a link from every
+  sibling guide's footer.
+
+**Not done**
+- No search volume numbers. Search Console gives impressions only for queries the site
+  already appears for; autocomplete and competitor topics show that something is
+  searched or written about, not how much.
+- No results-page data and no "People Also Ask" data. The SERP validation `CLAUDE.md`
+  requires is not performed; every report says so, and it is yours to do before merging.
+- No fact-checking against outside sources. The evaluator only lists unsupported claims
+  and statements about law, insurance, money and platform behaviour for you to read.
+- No new source is ever added by the pipeline, and no source's `checkedAt` date is
+  refreshed.
+- No images.
+- No automatic change to a published page: every edit, merge, noindex or deletion is a
+  pull request for you to merge. No automatic deploy.
+- Hand-written pages are not part of the weekly review; they are reviewed for
+  performance only through the backlog's refresh candidates.
+- Pages outside `/towing-jobs/` are never written or refreshed.
+
+### What has not been verified
+
+Written on 2026-12-12, when the pipeline was built.
+
+- A real run of `run.sh` has never happened. Its dry run has, from a Windows checkout.
+  The lock, the reset to `origin/main`, the commit, push and pull request creation, the
+  cleanup and the first creation of the `seo-state` branch are untested.
+- Nothing that needs Search Console has run against real data: authentication, the
+  covered / refresh rule on real rows, URL inspection, the performance review, the
+  pause issue.
+- The proposal pull requests (merge, noindex, new title) have been tested as pure
+  functions only.
+- The quality gate was calibrated on nine hand-written guides and four fixtures. Its
+  Accuracy floor has one point of margin, and one page flipped between runs. See
+  `scripts/seo-daily/calibration/README.md`.
+
 ## Pending
 
+- **SEO page pipeline** — built, not set up. See the section above: the token, the
+  second clone, the API key, the optional Search Console key, one run by hand, then
+  cron. The competitor list in `scripts/seo-daily/competitors.json` needs confirming.
 - ~~SSL / certbot has still not been run~~ — **done.** A certificate for
   `optimizeindex.com` and `www.optimizeindex.com` exists and renews on the
   systemd timer. This note was stale and cost an outage: it said certbot had not
