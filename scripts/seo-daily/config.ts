@@ -132,6 +132,10 @@ export interface Config {
     maxTokens: number;
     effort: Effort;
     /** The rubric tells the evaluator to score no higher than these in the named cases. */
+    /** Accuracy is capped here when a statement contradicts a listed source or states an unconfirmed rule. */
+    wrongFactAccuracyMax: number;
+    /** The most that detail beyond a source's one-line summary may cost in total. */
+    summaryDetailDeductionMax: number;
     offeringContradictionMax: number;
     genericOriginalityMax: number;
     offTopicRelevanceMax: number;

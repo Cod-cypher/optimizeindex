@@ -1,10 +1,10 @@
 {
   "quality": {
-    "enforce": false,
+    "enforce": true,
     "passMark": 80,
     "floors": {
-      "accuracy": 16,
-      "offeringAccuracy": 12,
+      "accuracy": 14,
+      "offeringAccuracy": 10,
       "originality": 8,
       "relevance": 6
     },
@@ -72,6 +72,8 @@
   "evaluator": {
     "maxTokens": 16000,
     "effort": "high",
+    "wrongFactAccuracyMax": 10,
+    "summaryDetailDeductionMax": 2,
     "offeringContradictionMax": 6,
     "genericOriginalityMax": 5,
     "offTopicRelevanceMax": 3
