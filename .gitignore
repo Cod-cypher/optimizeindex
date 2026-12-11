@@ -9,3 +9,9 @@ coverage/
 leads.json
 optimizeindex-deploy.zip
 uploads/
+
+# SEO pipeline (scripts/seo-daily/): collected search data, the state branch's
+# worktree, and the Search Console service account key.
+.seo-research/
+.seo-state/
+gsc-key.json
