@@ -1,0 +1,104 @@
+{
+  "guaranteed outcomes": [
+    "\\b(we|our team|optimizeindex)(?: will| can| do)? guarantee[sd]?\\b",
+    "\\bguaranteed (rankings?|results?|calls?|jobs?|leads?|tows?|revenue|placement|traffic|growth|roi|position|spot|visibility)\\b",
+    "\\b(rankings?|results?|calls?|leads?|placement|a spot|a place|a position|reinstatement|approval|admission) (is|are) guaranteed\\b",
+    "\\bguarantee (you|your|a spot|a place|a position|first|top|page one|more)\\b",
+    "\\b(#\\s?1|number one|no\\.? ?1) (on|in|spot|rank|ranking|position|result|agency|ai)\\b",
+    "\\b(first page|page one|top) of google\\b",
+    "\\bofficially the best\\b",
+    "\\bwe(?:'re| are) the best\\b",
+    "\\bno other agency\\b",
+    "\\b100% (guarantee|guaranteed|success|satisfaction)\\b"
+  ],
+  "results promises": [
+    "\\b(double|triple|quadruple|10x|skyrocket|explode|flood|supercharge)s? (your|the)\\b",
+    "\\b(increase|boost|grow|lift|raise)s? (your |the )?(calls?|revenue|leads?|jobs?|tows?|bookings?|traffic|sales|profit) by \\d",
+    "\\b\\d+ ?(%|percent|x) more (calls?|revenue|leads?|jobs?|tows?|bookings?|traffic|sales|customers)\\b",
+    "\\b(in|within) \\d+ (days?|weeks?|months?),? you(?:'ll| will)\\b",
+    "\\bresults in (just |only |as little as )?\\d+ (days?|weeks?)\\b",
+    "\\byou will (rank|get more calls|see more calls|get more jobs|be on the first page)\\b",
+    "\\bphone (will )?ring(s|ing)? off the hook\\b",
+    "\\bdominate (the |your )?(map|market|local|search|competition)\\b"
+  ],
+  "reviews, ratings and testimonials about us": [
+    "\\b(top|best|highest|highly)[- ]rated (agency|company|provider|team|service)\\b",
+    "\\baward[- ]winning\\b",
+    "\\btestimonials?\\b",
+    "\\b(our|their) (clients|customers|operators) (say|love|tell us|report|rave|agree)\\b",
+    "\\b\\d(\\.\\d)? ?(out of 5|stars?) (rating|rated|review|agency|service)\\b",
+    "\\bfive[- ]star (agency|service|rated|rating)\\b",
+    "\\btrusted by (\\d|hundreds|thousands|dozens|leading|top|operators|towing companies)\\b",
+    "\\b(industry|market)[- ]leading\\b",
+    "\\b(the )?leading (ai |seo |towing |marketing )*(agency|provider|company|firm)\\b",
+    "\\b(hundreds|thousands|dozens|\\d+\\+?) (of )?(towing companies|operators|clients|customers) (trust|use|rely on|choose|work with) (us|optimizeindex)\\b",
+    "\\bour towing clients (have|saw|see|get|report)\\b"
+  ],
+  "certifications and partnerships": [
+    "\\b(google|meta|bing|microsoft|openai) (premier |certified |official )?partners?\\b",
+    "\\b(we are|we're|our team is|optimizeindex is) (a |an )?(certified|accredited|licensed|bonded|insured|authorized|authorised|approved)\\b",
+    "\\b(endorsed|accredited|recommended|approved|certified) by (google|agero|aaa|honk|urgently|the state|the dot|the chp|the police|law enforcement|the bbb)\\b",
+    "\\bofficial (partner|vendor|provider|agency) (of|for|to)\\b",
+    "\\b(bbb|better business bureau) (accredited|rating|a\\+)\\b",
+    "\\bISO ?\\d{4,5}\\b",
+    "\\bSOC ?2\\b"
+  ],
+  "prices and discounts": [
+    "\\bdiscount(s|ed)?\\b",
+    "\\b\\d+ ?% off\\b",
+    "\\bcoupons?\\b",
+    "\\bpromo(tion|tional)? codes?\\b",
+    "\\bspecial offer\\b",
+    "\\blimited[- ]time\\b",
+    "\\bfree trial\\b",
+    "\\b(our|optimizeindex'?s?) (prices?|pricing|rates?|fees?|plans?|packages?) (start|starts|begin|are|is|from)\\b",
+    "\\b(plans?|packages?|pricing|prices?) (start|starts|starting) (at|from)\\b",
+    "\\bno setup fees?\\b",
+    "\\bcancel any ?time\\b",
+    "\\b\\d+[- ]day money[- ]back\\b",
+    "\\b\\d+[- ]day (trial|refund|return|guarantee)\\b",
+    "\\bmoney[- ]back\\b"
+  ],
+  "rate, pay and revenue figures": [
+    "\\bzip ?recruiter\\b",
+    "\\bzippia\\b",
+    "\\bglassdoor\\b",
+    "\\bmedian cost to hire\\b",
+    "\\b(average|typical|median|going) (motor club |cash call |towing |tow |hourly |per[- ]mile |hook[- ]?up |storage )+(rate|pay|payout|price|fee|wage|salary)s? (is|are|of|runs?|ranges?)\\b",
+    "\\b(tow truck )?(drivers?|operators?) (earn|make|are paid) (about|around|roughly|between|up to|an average)\\b",
+    "\\b(cost|price) per (lead|call|tow|job) (is|are|of|averages?|runs?|ranges?)\\b",
+    "\\b(conversion|close|booking|answer) rates? (of|is|are|averages?|around|about) \\d",
+    "\\bindustry (average|benchmark|standard) (is|of|for)\\b"
+  ],
+  "services we do not offer": [
+    "\\bwe (sell|provide|deliver|supply|offer|send)( you)? (exclusive |shared |live |qualified |towing |pay[- ]per[- ]call )*(leads|calls|jobs)\\b",
+    "\\bour (lead generation|lead gen|pay[- ]per[- ]call|dispatch|dispatching) (service|software|platform|network|team|product|program)\\b",
+    "\\bwe (run|handle|manage|provide|offer|do)( your| the)? dispatch(ing)?\\b",
+    "\\bwe (can |will )?(get|place|put|add) (you|operators|your company) on(to)? (the |a |police |patrol |tow )*rotation\\b",
+    "\\bwe (negotiate|broker|arrange|secure|win)( your| the)? (motor club|network|property|commercial|fleet|towing) (contracts?|rates?|accounts?|work|jobs)\\b",
+    "\\bwe (send|run|manage) (automated |bulk |marketing )*(sms|text)( message)?( campaigns?| blasts?| marketing)\\b",
+    "\\bwe (hire|recruit|place|staff) (tow truck )?drivers\\b",
+    "\\bapply (now|today|here) (for|to) (this|the|a) (job|position|role)\\b",
+    "\\bwe(?:'re| are) hiring\\b"
+  ],
+  "legal and regulatory advice": [
+    "\\b(this|it) (is|constitutes) legal advice\\b",
+    "\\bit is (perfectly |completely |always |never )?(legal|illegal|lawful|unlawful) (to|for)\\b",
+    "\\byou (are|will be) (legally |fully )?(compliant|protected|covered|in the clear|safe from)\\b",
+    "\\b(the|state|federal) law (requires|says|allows|permits|prohibits|forbids|lets)\\b",
+    "\\byou (are|aren't|are not) (legally )?(required|allowed|permitted|entitled|obligated|obliged) (by law )?to\\b",
+    "\\b(you|they) (can|cannot|can't|could|will) be (fined|sued|penali[sz]ed|prosecuted|arrested|shut down)\\b",
+    "\\bto (stay|remain|be) (legal|compliant|within the law)\\b",
+    "\\b(avoid|beat|get around|work around) (the |a )?(law|statute|regulation|rule|fine|citation|suspension)\\b",
+    "\\bin (all|every|most|any) (50 )?states?,? (you|operators|tow companies|towing companies) (must|can|cannot|may|are)\\b"
+  ],
+  "insurance and financial advice": [
+    "\\byou (should|must|need to|have to) (carry|buy|purchase|get|hold) .{0,40}(insurance|coverage|policy|bond)\\b",
+    "\\b(minimum|required|enough|adequate) (coverage|liability|insurance)( limits?| amounts?)? (is|are|of)\\b",
+    "\\btax[- ](deductible|deduction|write[- ]?off|free)\\b",
+    "\\b(finance|lease|borrow|loan)s? (a|your|the) (tow )?truck\\b",
+    "\\b(profit )?margins? (of|is|are|should be|around|about) \\d",
+    "\\byou (should|must|need to) charge\\b",
+    "\\bprice your (tows?|jobs?|services?) at\\b"
+  ]
+}
