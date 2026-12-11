@@ -1,0 +1,31 @@
+name: Checks
+
+# Typecheck, re-check every generated guide against the current source of truth
+# (services, case-study figures, verified sources, pages it links to, banned
+# claims), and run the pipeline's tests. Runs on every pull request, so a
+# change to src/data.ts or to a hand-written page's sources is caught on the
+# generated guides that depend on it before it is merged.
+#
+# This does not run `npm run build` or `npm run verify`: the build gate stays a
+# step the owner runs before a deploy (see CLAUDE.md).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # server.ts imports the generated Prisma client; tsc needs its types.
+      - run: npx prisma generate
+      - run: npm run lint
+      - run: npm run seo:check
+      - run: npm test
