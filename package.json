@@ -22,7 +22,8 @@
     "test": "node scripts/build-generated-index.mjs && tsx --test --test-reporter=spec \"scripts/seo-daily/tests/*.test.ts\"",
     "seo:index": "node scripts/build-generated-index.mjs",
     "seo:check": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/check.ts",
-    "seo:llms": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/llms.ts"
+    "seo:llms": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/llms.ts",
+    "seo:score": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/score.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

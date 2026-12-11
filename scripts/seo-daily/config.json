@@ -64,7 +64,7 @@
     "requestTimeoutMs": 30000
   },
   "writer": {
-    "maxTokens": 32000,
+    "maxTokens": 20000,
     "effort": "high",
     "structuralRetries": 1,
     "qualityRewrites": 1
