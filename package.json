@@ -27,7 +27,8 @@
     "seo:calibrate": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/calibrate.ts",
     "seo:research": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/research.ts",
     "seo:topics": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/backlog.ts",
-    "seo:state": "tsx scripts/seo-daily/state.ts"
+    "seo:state": "tsx scripts/seo-daily/state.ts",
+    "seo:generate": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/generate.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

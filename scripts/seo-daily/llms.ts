@@ -72,6 +72,19 @@ export function llmsProblems(text = readFileSync(LLMS_FILE, 'utf8')): string[] {
   ];
 }
 
+/**
+ * Rewrite public/llms.txt after the pipeline changed the generated guides in
+ * this process. The imported list is as it was when the process started, so
+ * the caller says what it added, replaced or removed.
+ */
+export function syncLlmsFile(added: GeneratedGuide[] = [], removedSlugs: string[] = []): void {
+  const gone = new Set([...removedSlugs, ...added.map((g) => g.slug)]);
+  const guides = [...GENERATED_GUIDES.filter((g) => !gone.has(g.slug)), ...added];
+  const text = readFileSync(LLMS_FILE, 'utf8');
+  const synced = syncLlms(text, guides, HAND_WRITTEN_CLUSTER.map((c) => c.slug));
+  if (synced !== text) writeFileSync(LLMS_FILE, synced);
+}
+
 if (isMain(import.meta.url)) {
   const text = readFileSync(LLMS_FILE, 'utf8');
   const problems = llmsProblems(text);
