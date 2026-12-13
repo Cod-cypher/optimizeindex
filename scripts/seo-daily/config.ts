@@ -99,6 +99,8 @@ export interface Config {
     intentOverlapRuns: number;
     /** How many top candidates the model classifies each time the backlog is built. */
     classifyLimit: number;
+    /** How many of them go into one model call. */
+    classifyBatch: number;
     /** How many candidates in a row may be tried for intent overlap before giving up. */
     selectionAttempts: number;
   };

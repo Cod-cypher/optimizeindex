@@ -174,7 +174,8 @@ export function searchConsoleVerdict(
 /** Lines of the manual topics file, without comments and blanks. */
 export function manualTopics(text: string): string[] {
   return text
-    .split('\n')
+    // A Windows checkout has CRLF line endings; without this a comment line is read as a topic.
+    .split(/\r?\n/)
     .map((line) => line.replace(/#.*$/, '').trim())
     .filter(Boolean);
 }
@@ -465,7 +466,17 @@ export async function buildBacklog(input: BuildInput, c?: Client): Promise<Backl
   let items = applyRejections(applyRules(collect(input.evidence, input.manual), input.pages, input.ownNames), input.rejected);
   if (c) {
     const toClassify = ranked(items).slice(0, CONFIG.topics.classifyLimit);
-    if (toClassify.length) items = applyRejections(applyClassification(items, await classify(c, toClassify.map((i) => i.targetQuery))), input.rejected);
+    if (toClassify.length) {
+      // In batches, so a long list is judged in full instead of being cut off at one call's
+      // worth. Same-question folding then works within a batch, not across batches; two
+      // near-identical topics in different batches are still caught later, by the intent
+      // overlap check against open pull requests.
+      const queries = toClassify.map((i) => i.targetQuery);
+      const batches: string[][] = [];
+      for (let i = 0; i < queries.length; i += CONFIG.topics.classifyBatch) batches.push(queries.slice(i, i + CONFIG.topics.classifyBatch));
+      const classified = (await Promise.all(batches.map((b) => classify(c, b)))).flat();
+      items = applyRejections(applyClassification(items, classified), input.rejected);
+    }
     // Anything beyond the limit was not judged by the model, so it is not offered.
     const judged = new Set(toClassify.map((i) => key(i.targetQuery)));
     for (const item of items) {

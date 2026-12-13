@@ -87,6 +87,8 @@ test('anything not about the towing trade is off topic', () => {
 
 test('manual list: comments and blanks are ignored', () => {
   assert.deepEqual(manualTopics('# a comment\n\nhow to get towing work from dealerships  # mine\n'), ['how to get towing work from dealerships']);
+  // The same file checked out on Windows.
+  assert.deepEqual(manualTopics('# a comment\r\n\r\n# Example:\r\nhow to get towing work from dealerships\r\n'), ['how to get towing work from dealerships']);
 });
 
 const evidence: Evidence = {
@@ -247,4 +249,10 @@ test('research helpers: real queries, sitemap topics, per-query totals', () => {
     { query: 'q', page: '/b', impressions: 10, clicks: 0, position: 30 },
   ]);
   assert.deepEqual([q.impressions, q.clicks, q.position, q.page], [40, 1, 15, '/a']);
+});
+
+test('a sitemap is also found through robots.txt', async () => {
+  const { sitemapsIn } = await import('../research');
+  assert.deepEqual(sitemapsIn('User-agent: *\nDisallow: /admin\nSitemap: https://x.example/sitemap_index.xml\nsitemap: https://x.example/news.xml\n'), ['https://x.example/sitemap_index.xml', 'https://x.example/news.xml']);
+  assert.deepEqual(sitemapsIn('User-agent: *\nAllow: /'), []);
 });
