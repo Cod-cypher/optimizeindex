@@ -47,7 +47,8 @@
     "intentOverlapMax": 70,
     "intentOverlapRecheckWithin": 15,
     "intentOverlapRuns": 3,
-    "classifyLimit": 60,
+    "classifyLimit": 360,
+    "classifyBatch": 60,
     "selectionAttempts": 5
   },
   "research": {

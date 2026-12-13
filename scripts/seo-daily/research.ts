@@ -215,8 +215,29 @@ export function topicsFrom(urls: string[]): { topic: string; url: string }[] {
   return [...topics].map(([topic, url]) => ({ topic, url }));
 }
 
+/** The sitemap addresses a robots.txt declares. */
+export const sitemapsIn = (robots: string) => [...robots.matchAll(/^\s*sitemap:\s*(\S+)/gim)].map((m) => m[1]);
+
+/**
+ * A site's sitemap: /sitemap.xml where it exists, otherwise whatever its
+ * robots.txt declares, otherwise /sitemap_index.xml. Several declared sitemaps
+ * are treated as an index of them.
+ */
+async function rootSitemap(site: string): Promise<string> {
+  try {
+    return await getText(`https://${site}/sitemap.xml`);
+  } catch (first) {
+    const declared = await getText(`https://${site}/robots.txt`).then(sitemapsIn).catch(() => [] as string[]);
+    if (declared.length === 1) return getText(declared[0]);
+    if (declared.length > 1) return `<sitemapindex>${declared.map((u) => `<loc>${u.replace(/&/g, '&amp;')}</loc>`).join('')}</sitemapindex>`;
+    return getText(`https://${site}/sitemap_index.xml`).catch(() => {
+      throw first;
+    });
+  }
+}
+
 async function competitorTopics(site: string): Promise<{ topic: string; url: string }[]> {
-  const root = await getText(`https://${site}/sitemap.xml`);
+  const root = await rootSitemap(site);
   let urls = locs(root);
   if (/<sitemapindex/i.test(root)) {
     // Posts and pages say what a site writes about; take those sitemaps first.
