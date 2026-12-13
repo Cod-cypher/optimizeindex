@@ -1,6 +1,8 @@
 node_modules/
 build/
 dist/
+# The previous build, kept by deploy/auto-deploy.sh until the new one passes the gate.
+dist.previous/
 coverage/
 .DS_Store
 *.log

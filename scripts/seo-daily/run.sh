@@ -15,8 +15,8 @@
 # The review can also pause all writing by opening an issue labelled seo-paused; nothing
 # is written while one is open. When nothing is due, the run logs why and stops.
 #
-# Nothing reaches the site without a person merging, and this site has no auto-deploy:
-# a merged page goes live on the next manual deploy.
+# Nothing reaches the site without a person merging. A merged page is deployed by
+# deploy/auto-deploy.sh, which cron runs every 15 minutes in the live checkout.
 #
 # Runs in a clone of the repository kept only for this job, never the live checkout,
 # because it switches branches and resets to origin/main. See "SEO page pipeline" in
