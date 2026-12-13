@@ -38,7 +38,7 @@ import { stateFile } from './state';
 import { isoWithOffset } from './text';
 import { EXCLUSIONS, SOURCE_NAMES, afterCollision, evidenceLine, excludedBy, loadBacklog, logRejected, ranked, saveBacklog, underCap, type BacklogItem } from './topics';
 import { wordCount } from './validate';
-import { sitePrompt, topicTask, type WriterAnswer } from './writer';
+import { INBOUND_INSTRUCTIONS, sitePrompt, topicTask, type WriterAnswer } from './writer';
 
 /** A run that correctly writes nothing: say why and stop. Exit code 4 tells the caller it is not an error. */
 function nothingToWrite(reason: string): never {
@@ -117,8 +117,6 @@ async function main() {
     const { evidence: _why, descriptionChangeReason: _unused, ...content } = answer;
     return {
       ...content,
-      // Hand-offs from older guides are a later stage; until then none are stored.
-      inboundLinks: [],
       published: now,
       updated: now,
       // The topic record is the backlog item's, not whatever the writer reports.
@@ -133,7 +131,7 @@ async function main() {
   try {
     result = await writeAndJudge(c, {
       site: sitePrompt(pages),
-      task: topicTask(topic),
+      task: `${topicTask(topic)}\n\n${INBOUND_INSTRUCTIONS}`,
       avoid,
       toGuide,
       context,

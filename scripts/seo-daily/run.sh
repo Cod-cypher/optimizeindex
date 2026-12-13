@@ -2,11 +2,21 @@
 # SEO page pipeline, one run. It is a daily check, not a daily page. Each run may:
 #
 #   1. write one new guide, when a backlog topic clears the demand threshold and the
-#      overlap checks, at most topics.weeklyCap times in topics.capWindowDays days.
+#      overlap checks, at most topics.weeklyCap times in topics.capWindowDays days;
+#   2. propose a refresh of one existing guide, at most refresh.weeklyCap times in the
+#      same window, and not the same guide again for refresh.cooldownDays;
+#   3. review the generated guides' Search Console numbers, every review.everyDays days,
+#      and propose a merge, a noindex or a new title where the numbers call for it.
 #
-# It opens a pull request ("New page: ...", label new-page). When nothing is due, the run
-# logs why and stops. Nothing reaches the site without a person merging, and this site
-# has no auto-deploy: a merged page goes live on the next manual deploy.
+# Each opens its own pull request:
+#   "New page: ..."  with the label new-page
+#   "Refresh: ..."   with the label refresh
+#   "Proposal: ..."  with the label proposal
+# The review can also pause all writing by opening an issue labelled seo-paused; nothing
+# is written while one is open. When nothing is due, the run logs why and stops.
+#
+# Nothing reaches the site without a person merging, and this site has no auto-deploy:
+# a merged page goes live on the next manual deploy.
 #
 # Runs in a clone of the repository kept only for this job, never the live checkout,
 # because it switches branches and resets to origin/main. See "SEO page pipeline" in
@@ -33,6 +43,9 @@ DRY_RUN=""
 BOT_DIR="${SEO_BOT_DIR:-/opt/optimizeindex-seo-bot}"
 LIVE_DIR="${SEO_LIVE_DIR:-/opt/optimizeindex}"
 NEW_LABEL="new-page"
+REFRESH_LABEL="refresh"
+PROPOSAL_LABEL="proposal"
+PAUSE_LABEL="seo-paused"
 TODAY="$(date -u +%F)"
 GENERATED="src/content/generated"
 LLMS="public/llms.txt"
@@ -93,6 +106,7 @@ SEO_FLAGS=()
 
 ensure_label() { [ -n "$DRY_RUN" ] || gh label create "$1" --description "$2" --color "$3" >/dev/null 2>&1 || true; }
 ensure_label "$NEW_LABEL" "A new guide written by the SEO pipeline" 0E8A16
+ensure_label "$REFRESH_LABEL" "A proposed refresh of an existing guide" 1D76DB
 
 # Pull requests of one kind: titles of the open ones, and when the recent ones were opened.
 open_titles() { for l in "$@"; do gh pr list --state open --label "$l" --limit 100 --json title --jq '.[].title'; done; }
@@ -136,20 +150,37 @@ fi
 # source of truth (a service, a source, a page they link to) shows up in this log.
 npm run --silent seo:check || log "A PUBLISHED GENERATED GUIDE NO LONGER PASSES ITS CHECKS (see above). Fix or remove it; the run continues."
 
-# Backlog, rejected log and reports live on the seo-state branch.
+# Backlog, rejected log, declined pull requests, refresh log and reports live on the seo-state branch.
 would npm run --silent seo:state -- pull
 
 OPEN_NEW="$(open_titles "$NEW_LABEL")"
 NEW_DATES="$(opened_dates "$NEW_LABEL")"
+OPEN_REFRESH="$(open_titles "$REFRESH_LABEL")"
+REFRESH_DATES="$(opened_dates "$REFRESH_LABEL")"
+
+# A pull request the reviewer closed without merging is a rejection. A closed new page:
+# the topic is never written again. A closed refresh: the guide is left alone for the
+# refresh cooldown, as if it had been refreshed.
+if gh pr list --state closed --limit 200 --json number,title,body,mergedAt,closedAt,labels > "$OUT/closed.json"; then
+  npm run --silent seo:declined -- "$OUT/closed.json" ${SEO_FLAGS[@]+"${SEO_FLAGS[@]}"} || log "closed pull requests could not be recorded"
+else
+  log "closed pull requests could not be read"
+fi
 
 # Search data refreshes itself when it is old enough; the backlog is rebuilt from it every run.
 npm run --silent seo:research -- ${SEO_FLAGS[@]+"${SEO_FLAGS[@]}"} || log "search research failed; using the data already collected"
 SEO_AVOID="$OPEN_NEW" npm run --silent seo:topics -- ${SEO_FLAGS[@]+"${SEO_FLAGS[@]}"} > "$OUT/backlog.txt" || { log "building the backlog failed"; cat "$OUT/backlog.txt"; exit 1; }
 [ -n "$DRY_RUN" ] && cat "$OUT/backlog.txt"
 
+# The performance review can pause writing by opening an issue labelled seo-paused.
+# Nothing is written while one is open; closing it resumes.
+PAUSED="$(gh issue list --state open --label "$PAUSE_LABEL" --limit 1 --json number --jq '.[0].number // empty' 2>/dev/null || true)"
+
 # ---- 1. A new page ---------------------------------------------------------------------
 OPEN_COUNT="$(printf '%s' "$OPEN_NEW" | grep -c . || true)"
-if [ "$OPEN_COUNT" -ge "$MAX_OPEN" ]; then
+if [ -n "$PAUSED" ]; then
+  log "new page: writing is paused by issue #$PAUSED; close it to resume"
+elif [ "$OPEN_COUNT" -ge "$MAX_OPEN" ]; then
   log "new page: $OPEN_COUNT pages are waiting for review (limit $MAX_OPEN); not writing another"
 elif printf '%s\n' "$NEW_DATES" | grep -q "^$TODAY"; then
   log "new page: one was already opened today"
@@ -168,5 +199,70 @@ else
   back_to_main
   would npm run --silent seo:state -- push "Pipeline run $TODAY: new page step"
 fi
+
+# ---- 2. A refresh of an existing guide -------------------------------------------------
+if [ -n "$PAUSED" ]; then
+  log "refresh: writing is paused by issue #$PAUSED; close it to resume"
+elif printf '%s\n' "$REFRESH_DATES" | grep -q "^$TODAY"; then
+  log "refresh: one was already opened today"
+else
+  log "refresh: looking for a guide that is due"
+  set +e
+  SEO_AVOID="$OPEN_NEW" SEO_RECENT_REFRESH_DATES="$REFRESH_DATES" SEO_OPEN_REFRESH_TITLES="$OPEN_REFRESH" npm run --silent seo:refresh -- --out-dir "$OUT" ${SEO_FLAGS[@]+"${SEO_FLAGS[@]}"}
+  STATUS=$?
+  set -e
+  case "$STATUS" in
+    0) if [ -n "$DRY_RUN" ]; then log "refresh: dry run; a real run would now open a pull request labelled $REFRESH_LABEL"; else open_pr "refresh" "$REFRESH_LABEL" "Refresh guide"; fi ;;
+    3) log "refresh: failed the quality gate twice; logged, no pull request" ;;
+    4) log "refresh: nothing proposed this run (reason above)" ;;
+    *) log "refresh: failed with status $STATUS" ;;
+  esac
+  back_to_main
+  would npm run --silent seo:state -- push "Pipeline run $TODAY: refresh step"
+fi
+
+# ---- 3. Performance review -------------------------------------------------------------
+# Runs when the last review is at least review.everyDays old. It writes a report to the
+# state branch, prepares proposal pull requests (it never changes a page itself), hands
+# refresh candidates to step 2 of later runs, and may pause writing.
+set +e
+npm run --silent seo:review -- --out-dir "$OUT" ${SEO_FLAGS[@]+"${SEO_FLAGS[@]}"} > "$OUT/review.txt"
+STATUS=$?
+set -e
+case "$STATUS" in
+  0)
+    if [ -n "$DRY_RUN" ]; then
+      cat "$OUT/review.txt"
+      log "review: dry run; a real run would save the report and open a pull request for each proposal above"
+    else
+      log "review: done; report saved on the seo-state branch under reports/"
+      COUNT="$(cat "$OUT/proposal-count.txt" 2>/dev/null || echo 0)"
+      ensure_label "$PROPOSAL_LABEL" "A change proposed by the performance review" D93F0B
+      i=0
+      while [ "$i" -lt "$COUNT" ]; do
+        if npm run --silent seo:review -- --apply "$i" --out-dir "$OUT"; then
+          open_pr "proposal" "$PROPOSAL_LABEL" "Review proposal"
+        else
+          log "review: proposal $i could not be prepared"
+          back_to_main
+        fi
+        i=$((i + 1))
+      done
+      if [ -f "$OUT/pause.md" ] && [ -z "$PAUSED" ]; then
+        ensure_label "$PAUSE_LABEL" "Open = the SEO pipeline writes nothing" B60205
+        # Needs a token that may write issues. If it cannot, say so loudly and carry on:
+        # the review report on the state branch still records the reason.
+        if URL="$(gh issue create --title "SEO pipeline paused: the performance review needs a look" --label "$PAUSE_LABEL" --body-file "$OUT/pause.md" 2>&1)"; then
+          log "review: writing is now paused; see $URL"
+        else
+          log "review: A PAUSE WAS CALLED FOR BUT THE ISSUE COULD NOT BE OPENED ($URL). Give the GitHub token 'Issues: read and write'. Writing continues until then."
+        fi
+      fi
+      npm run --silent seo:state -- push "Pipeline run $TODAY: performance review"
+    fi
+    ;;
+  4) log "review: $(tail -n 1 "$OUT/review.txt")" ;;
+  *) log "review: failed with status $STATUS"; cat "$OUT/review.txt" ;;
+esac
 
 log "run finished"

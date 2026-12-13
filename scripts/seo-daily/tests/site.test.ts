@@ -139,3 +139,11 @@ test('report: a failed check is shown as FAIL in the table', () => {
   assert.match(text, /\*\*1 of \d+ failed\.\*\*/);
   assert.match(text, /\| Sources \|.*\*\*FAIL\*\* \|/);
 });
+
+test('the banned-claims list does not catch the hand-written pages, which say these things only to deny them', async () => {
+  const { bannedClaimHits } = await import('../validate');
+  const { businessFactsText } = await import('../facts');
+  for (const p of sitePages().filter((x) => x.text)) {
+    assert.deepEqual(bannedClaimHits([p.text], businessFactsText), [], p.path);
+  }
+});
