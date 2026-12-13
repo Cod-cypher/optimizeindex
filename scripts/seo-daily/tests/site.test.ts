@@ -90,7 +90,9 @@ test('every indexable route is a page the topic stage can see', () => {
 });
 
 test('llms.txt: one bullet per generated guide, added after the last guide bullet, idempotent, removed with the guide', () => {
-  const text = readFileSync(LLMS_FILE, 'utf8');
+  // Start from the file without any generated-guide bullets, so the test holds
+  // whether or not a generated guide has been published.
+  const text = syncLlms(readFileSync(LLMS_FILE, 'utf8'), [], hand);
   const g = baseGuide();
   assert.equal(syncLlms(text, [], hand), text);
   const once = syncLlms(text, [g], hand);
