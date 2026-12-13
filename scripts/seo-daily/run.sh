@@ -56,6 +56,19 @@ would() { if [ -n "$DRY_RUN" ]; then log "dry run, would run: $*"; else "$@"; fi
 
 cd "$BOT_DIR"
 
+# A GitHub token for this job only. When the clone's .env holds GH_TOKEN or GITHUB_TOKEN,
+# gh uses it for every call below, and so does git, whose credential helper is gh. The
+# login gh keeps for the machine (used by other jobs on this box) is left alone. Without
+# such a line, that login is used.
+if [ -z "${GH_TOKEN:-}" ] && [ -f .env ]; then
+  TOKEN_LINE="$(grep -m1 -E '^(GH_TOKEN|GITHUB_TOKEN)=' .env || true)"
+  TOKEN_VALUE="${TOKEN_LINE#*=}"
+  TOKEN_VALUE="${TOKEN_VALUE%\"}"; TOKEN_VALUE="${TOKEN_VALUE#\"}"
+  TOKEN_VALUE="${TOKEN_VALUE%\'}"; TOKEN_VALUE="${TOKEN_VALUE#\'}"
+  [ -n "$TOKEN_VALUE" ] && export GH_TOKEN="$TOKEN_VALUE"
+  unset TOKEN_LINE TOKEN_VALUE
+fi
+
 # Never the live checkout: a real run force-checks-out main and cleans generated files.
 if [ -z "$DRY_RUN" ] && [ -d "$LIVE_DIR" ] && [ "$(pwd -P)" = "$(cd "$LIVE_DIR" && pwd -P)" ]; then
   log "refusing to run in the live checkout ($LIVE_DIR); use a dedicated clone (SEO_BOT_DIR)"

@@ -601,8 +601,12 @@ enable.
 #    (Contents: read and write, Pull requests: read and write, Issues: read and write).
 #    It is already installed on this box for the sujood-mats pipeline; that token does
 #    not cover this repository.
+#    Either log gh in with it:
 gh auth login            # paste the token when asked
 gh auth setup-git        # lets git push with the same token
+#    or, to leave the machine's gh login to the other job, put the token in the
+#    pipeline clone's .env (step 3) as GITHUB_TOKEN="github_pat_...". run.sh then uses
+#    it for this job only. This is how it is set up on the server today.
 
 # 2. A second clone, used only by the pipeline. Never point it at /opt/optimizeindex:
 #    the job resets its tree to origin/main on every run, and refuses the live checkout.
