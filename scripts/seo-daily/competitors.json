@@ -1,11 +1,16 @@
 {
-  "note": "Sites whose sitemaps are read for towing topics we do not cover. Proposed from the SERP validation record in CLAUDE.md (agencies and trade sites that rank for operator-side towing queries); the owner should confirm or replace this list. Only pages whose address mentions towing are kept. A site that cannot be read is skipped and named in the run's output.",
+  "note": "Sites whose sitemaps are read for towing topics we do not cover. Confirmed by the owner on 2026-12-13. The first six come from the SERP validation record in CLAUDE.md; the last five (lead vendors and roadside sites named there or ranking beside them) were added the same day after their sitemaps were read successfully. Only pages whose address mentions towing are kept, and every topic still goes through the exclusions and the overlap check. A site that cannot be read is skipped and named in the run's output. Tried and left out because their sitemaps could not be read: ranktracker.com (404), alllocalpros.com (401), maxconversion.com (403), wdlg.com and savomarketing.com (no response).",
   "sites": [
     "towmarx.com",
     "biziq.com",
     "cinchlocal.com",
     "www.contractorwebmasters.com",
     "towacademy.com",
-    "www.townsquareinteractive.com"
+    "www.townsquareinteractive.com",
+    "geniusroadside.com",
+    "roadsideandtowingleads.com",
+    "towingcashcalls.com",
+    "towingleads.com",
+    "sixtyfourleads.com"
   ]
 }

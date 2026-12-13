@@ -842,9 +842,12 @@ Written on 2026-12-12, when the pipeline was built.
 
 ## Pending
 
-- **SEO page pipeline** — built, not set up. See the section above: the token, the
-  second clone, the API key, the optional Search Console key, one run by hand, then
-  cron. The competitor list in `scripts/seo-daily/competitors.json` needs confirming.
+- **SEO page pipeline** — set up on the server on 2026-12-13: the clone at
+  `/opt/optimizeindex-seo-bot`, its API key and its own GitHub token in that clone's
+  `.env`, one real run by hand (it opened pull request #9), and the daily cron line at
+  06:30 UTC. The competitor list was confirmed the same day. **Still missing: the
+  Search Console key** (step 4 above). Until it exists the weekly review, the pause
+  rule and ranking-based refreshes do not run.
 - ~~SSL / certbot has still not been run~~ — **done.** A certificate for
   `optimizeindex.com` and `www.optimizeindex.com` exists and renews on the
   systemd timer. This note was stale and cost an outage: it said certbot had not
