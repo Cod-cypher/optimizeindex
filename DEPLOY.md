@@ -569,9 +569,8 @@ curl -s -A "OAI-SearchBot" https://optimizeindex.com/towing-companies/california
 
 Once a day a job checks whether a guide should be written or improved, and opens a
 pull request when one should. You read it and merge it, or close it. Nothing reaches
-the site without your merge, **and nothing reaches it without a deploy either**: this
-site has no auto-deploy, so a merged page goes live the next time you run the steps in
-"Updating the site later".
+the site without your merge. Within 15 minutes of a merge the server deploys it by
+itself (`deploy/auto-deploy.sh`, below), the same arrangement as the sujood-mats site.
 
 It is a daily check, not a daily page. Each run may do up to three things:
 
@@ -636,8 +635,32 @@ so set it to wherever `node`, `npm`, `gh` and `flock` live:
 
 ```cron
 PATH=/usr/local/bin:/usr/bin:/bin
-0 6 * * *    bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh >> /var/log/optimizeindex-seo-daily.log 2>&1
+30 6 * * *        bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh >> /var/log/optimizeindex-seo-daily.log 2>&1
+7-59/15 * * * *   bash /opt/optimizeindex/deploy/auto-deploy.sh >> /var/log/optimizeindex-auto-deploy.log 2>&1
 ```
+
+Both lines are installed on the server (2026-12-13). They are offset from the
+sujood-mats jobs on the same box, which run at 06:00 and at minutes 0, 15, 30 and 45,
+so two builds never start together.
+
+`deploy/auto-deploy.sh` deploys the live checkout whenever `main` on GitHub has moved.
+**This applies to every push to `main`, not only merged guides.** It does the steps of
+"Updating the site later", and restarts the site only if all of them succeed:
+
+- It refuses to run when the live checkout has uncommitted changes, or when `main`
+  cannot be fast-forwarded.
+- It keeps the previous `dist/` until the new build has passed `npm run verify`. If
+  the install, the migration, the build or the gate fails, the previous build is put
+  back, the site keeps serving it, and the log says `DEPLOY FAILED` with the reason.
+- A commit that failed is not retried until a newer commit arrives. To retry the same
+  one: `rm /opt/optimizeindex/.git/auto-deploy-failed`.
+- `bash deploy/auto-deploy.sh --dry-run` says what it would deploy and changes nothing.
+
+It applies database migrations (`prisma migrate deploy`) without asking, as the manual
+steps do. A migration that is not safe to run while the site is serving should not be
+merged to `main` until you are ready for it.
+
+To turn it off, remove its line with `crontab -e`.
 
 Without step 4 the pipeline still runs: topics then come only from your own list,
 Google autocomplete and competitor sitemaps; a refresh is proposed only for a guide you
@@ -676,9 +699,10 @@ request. It deploys nothing.
   written again. A closed refresh counts like a completed one: that guide is not
   proposed again for 90 days. The record is `declined.json` on the `seo-state` branch;
   delete an entry there to allow a retry sooner.
-- **Deploy.** A merged guide is live after `git pull`, `npm ci`, `npm run build`,
-  `npm run verify` and `pm2 restart optimizeindex`. The restart also makes the chat
-  assistant pick up the guide's new line in `public/llms.txt`.
+- **Deploy.** A merged guide is live within about 15 minutes: the auto-deploy pulls,
+  builds, runs the build gate and restarts the site. The restart also makes the chat
+  assistant pick up the guide's new line in `public/llms.txt`. If it does not appear,
+  read `/var/log/optimizeindex-auto-deploy.log`.
 - **Pause.** If the performance review opens an issue labelled `seo-paused`, nothing is
   written until you close it.
 - **Remove a generated guide.** Delete its JSON file and run `npm run seo:llms`. For a
@@ -819,7 +843,7 @@ the title, and the guide's line in `public/llms.txt`.
   refreshed.
 - No images.
 - No automatic change to a published page: every edit, merge, noindex or deletion is a
-  pull request for you to merge. No automatic deploy.
+  pull request for you to merge. (Once merged, it is deployed automatically.)
 - Hand-written pages are not part of the weekly review; they are reviewed for
   performance only through the backlog's refresh candidates.
 - Pages outside `/towing-jobs/` are never written or refreshed.
