@@ -1,0 +1,203 @@
+{
+  "slug": "build-roadside-assistance-network",
+  "h1": "How to Build a Roadside Assistance Network",
+  "description": "How a towing company recruits, vets and organises partner operators to cover calls outside its own area, what to put in writing, and how to run the calls.",
+  "lede": "Start from the calls you already turn away, not from a map. A roadside network means you hold the call and the customer, and a partner operator you have vetted runs the truck where yours cannot reach in time. Build it corridor by corridor. Find operators you would trust with an account's customer, and check them by watching them work. Put the rate, arrival window, documentation, payment and customer ownership in writing, and keep a second name for every area. Nobody can sell you a finished network.",
+  "llmsSummary": "Guide for towing owners building a partner network to cover roadside calls beyond their own area. It covers where coverage gaps show up in call records, finding and vetting partner operators, what a partner agreement should settle, how a call moves through the network, and keeping partners reliable. It also covers what Google's profile and spam rules allow. It states no rates, fees or subcontracting rules, and says OptimizeIndex does not recruit partners or broker towing work, and that its dispatch product is in development and not for sale.",
+  "sections": [
+    {
+      "id": "what-a-network-is",
+      "question": "What is a roadside network, when a towing company builds one?",
+      "answer": "Your company takes the call and keeps the customer, and a partner operator you have vetted does the job where your own trucks cannot reach in a workable time. It is the structure a motor club runs, scaled down to your own accounts and corridors. You answer for every job, including the ones you did not perform.",
+      "detail": [
+        "AAA describes its own contracted towing network as one that operators apply to join. The motor clubs you may already work for are networks of exactly this kind, seen from the other side. Building your own reverses your position: you offer the work, set the window and answer for the result.",
+        "Three reasons to build one hold up. You have an account whose vehicles travel beyond your area, and it wants one number to call. You keep answering out-of-area calls and turning them away. Or a job is beyond your roster and you need someone with the equipment. One reason does not hold up: wanting to look bigger online than you are.",
+        "What it costs you is attention. Every partner job is one you are accountable for and do not control. If the truck is late, the customer will remember your name, not the partner's."
+      ],
+      "links": [
+        {
+          "lead": "For how network work looks to the operator who takes the dispatched job, and what that operator gives up, read",
+          "anchor": "whether motor club towing jobs are worth it",
+          "href": "/towing-jobs/motor-club-towing"
+        }
+      ]
+    },
+    {
+      "id": "start-from-demand",
+      "question": "Where should the network start?",
+      "answer": "Start with the calls you already turn away and the places your accounts already send vehicles. Your dispatch log and call records show which towns, corridors and kinds of job you decline or hand off today. Recruit a partner where that demand repeats. A partner for a town that never calls is a relationship you will never use.",
+      "detail": [
+        "Go back through several months of call records and mark every call you could not serve. Note where it was, the vehicle, the time, what the caller needed and what happened to it. If you do not log these today, start now. A few weeks of honest notes tell you more than a map.",
+        "Then list your accounts' locations and routes. That might be a dealership group with a second store, or a fleet that runs a corridor through a town past your usual reach. It might be a rental branch whose cars end up wherever customers drive them. Someone is already asking you to fill these gaps.",
+        "Group the result into corridors and clusters rather than drawing a circle. Coverage follows roads. A town further out along the interstate can be easier to serve than a nearer one behind a slow road.",
+        "Rank the gaps by how often the demand repeats and who it comes from. Accounts come first, because losing that coverage puts the account at risk. Repeat cash calls from one corridor come next. One-off calls from far away rarely justify a partner."
+      ],
+      "links": [
+        {
+          "lead": "To set up a call log that separates out-of-area jobs from wrong numbers and price shoppers, use the sorting described in",
+          "anchor": "getting more direct towing calls",
+          "href": "/towing-jobs/more-direct-towing-calls"
+        }
+      ]
+    },
+    {
+      "id": "finding-partners",
+      "question": "Where do you find partner operators?",
+      "answer": "Look first among operators you have already seen work: the company that took a hand-off from you last winter, the one whose truck you met at a shop, the one an account already mentions. You can recruit strangers, but start with names you can check. Approach them as one business owner to another, with real volume to discuss.",
+      "detail": [
+        "**People you already know.** Most operators have traded work informally: a call passed over the county line, a heavy job handed to someone with a rotator, a favour on a busy night. Have those conversations first, because both sides already know how the other behaves.",
+        "**People your accounts already use.** Ask the service manager or fleet dispatcher who they call when you are not available. That company has already worked for them, and they will tell you whether it went well.",
+        "**People on the corridor.** Where you know nobody near a gap, look up the operators there the way a stranded motorist would, then call them. How the phone is answered, at what hour, and whether they can tell you plainly what they run is your first evidence. State and regional towing associations are another place to meet operators, where one exists near you.",
+        "**What you are offering.** Lead with what the partner gets: work they did not have to find, paid on terms you will keep. Be straight about the volume. If you promise calls you cannot deliver, you will lose the partner just when you need them.",
+        "Do not recruit a partner only because they are cheap. The customer will hold you to your own standard, not theirs."
+      ],
+      "links": [
+        {
+          "lead": "If the gap is heavy recovery rather than light-duty, the buyers and equipment thresholds are different; they are covered in",
+          "anchor": "getting heavy-duty towing accounts",
+          "href": "/towing-jobs/heavy-duty-towing-accounts"
+        }
+      ]
+    },
+    {
+      "id": "vetting",
+      "question": "What do you check before sending a partner your customer?",
+      "answer": "Check the same things a commercial buyer checks about you. That means the trucks they run and what those trucks can handle, who drives, what insurance is in force and in whose name, and any licence their state requires. Find out who answers the phone at night, how quickly they actually arrive and how their paperwork reads. Then test them on real, low-stakes jobs before trusting them with an account.",
+      "detail": [
+        "**Equipment.** Get a list of trucks by type, not a description. A partner who says they do everything may only mean they have a light-duty wheel-lift. Match their roster to the jobs your demand records actually show.",
+        "**Insurance.** Ask for current certificates, read what they cover and when they expire, and set a date to ask again. Two questions go to your insurance agent and your account contracts before the first job: what cover a partner needs, and whether your own policy responds to a job done by someone else under your name.",
+        "**Licensing.** Some states license tow operators directly. In Washington, for example, the Department of Licensing administers the licensing of Registered Tow Truck Operators. Check with that state's licensing office whether a licence is required for the work you will send, and whether the partner holds it. Do not take it on trust.",
+        "**People.** Ask who drives, how long they have been with the company, and whether the owner will tell you. If a partner's drivers change every month, you are dealing with a different company each time.",
+        "**Answering and arrival.** Call at an awkward hour. Then send a few ordinary jobs and record the promised arrival against the actual arrival. That record is worth more than any reference.",
+        "**Paperwork and conduct.** Look at a sample invoice and ask how they photograph and record a job. Read their reviews for how customers describe the people, not only the speed."
+      ],
+      "links": []
+    },
+    {
+      "id": "the-agreement",
+      "question": "What goes in the agreement with a partner?",
+      "answer": "Write down everything you would otherwise argue about after a bad job. That covers how a job is offered and accepted, the arrival window, what you pay or how the price is set, who invoices whom and when, and what documentation comes back. It also covers who the customer belongs to, what insurance stays in force and how either side ends it. Have an attorney who knows your state read it before anyone signs.",
+      "detail": [
+        "**Offer and acceptance.** Agree how a job reaches the partner (a call, a text or a shared system), how quickly they must accept or decline, and what happens when they do not answer. If a partner can decline freely, you cannot plan around them. If they cannot decline at all, they will accept jobs they cannot reach in time.",
+        "**Arrival window and updates.** The window you promise the customer has to fit inside the one the partner commits to, with room for the call to change hands. Agree when the partner tells you they are on scene, and how early they warn you they are running late.",
+        "**Price and payment.** Decide whether you pay a set price per job type, pass through their own rate, or let the partner bill the customer directly. Agree payment terms you can actually keep. If an account pays you on terms and you pay the partner sooner, you are financing the gap. Whether any fee for passing work between companies is permitted is a question for your attorney in each state involved.",
+        "**Customer ownership.** The partner does the job; the customer and the account stay yours. Say plainly that the partner does not solicit them, leave its own cards or quote them directly for the next job. In return, say what you will not do with the partner's own customers.",
+        "**Documentation.** Require photographs, times, mileage, the vehicle's condition at pickup and drop, and signatures. If an account or an insurer reviews your invoice, the partner's record is what you will be defending.",
+        "**Insurance, ending and disputes.** Keep certificates on file and require notice when cover changes. Agree how either side ends the arrangement, and what happens to a job already in progress when it does."
+      ],
+      "links": [
+        {
+          "lead": "If the work comes from an account invoiced on terms, paying partners before the account pays you carries the same cash-flow cost described in",
+          "anchor": "how to get commercial towing accounts",
+          "href": "/towing-jobs/commercial-towing-accounts"
+        }
+      ]
+    },
+    {
+      "id": "running-calls",
+      "question": "How does a call move through the network?",
+      "answer": "It moves like your own calls, with one more hand-off. You answer and qualify the caller and decide the call belongs to a partner. Offer it to the first name for that area with a second ready, and give the customer an honest arrival time. Stay on the job until the vehicle is delivered, then collect the documentation and bill. The customer should never have to call the partner to find out what is happening.",
+      "detail": [
+        "**Answer and qualify on your own number.** Take the location, the vehicle, what is wrong, where it is going, and how they pay or which account it is. This is the same qualification you do for your own trucks, and it decides which partner gets the offer.",
+        "**Keep a board for each area.** List a first and second partner for each corridor and job type, with their hours and what they run. On a busy night the first name will be tied up with its own work. That is normal, and it is why you have a second name.",
+        "**Tell the customer the truth.** Say that a partner operator is coming on your behalf, and give the company name and a realistic window. A customer who expects your truck and sees another company's name on the door has every reason to wonder what happened.",
+        "**Stay on it.** Check the partner is on scene, check the vehicle arrived, and close the job with the customer. The partner's job ends at the drop. Yours ends when the customer and the account are satisfied.",
+        "**Record every partner job the same way.** Log the promised window, actual arrival, outcome, cost, invoice and any complaint. Without that record you are judging partners on memory."
+      ],
+      "links": []
+    },
+    {
+      "id": "keeping-it-working",
+      "question": "How do you keep partners reliable over time?",
+      "answer": "Measure each partner against what it agreed, pay on time, and drop the ones that keep missing. A partner network decays quietly: owners sell, drivers change, insurance lapses, a good company gets busy. Review each partner's record at set intervals and refresh certificates before they expire. Keep recruiting so no area depends on a single name.",
+      "detail": [
+        "Partners are independent businesses with their own customers. On their busiest nights their own cash calls will come first, and you should plan for that rather than resent it. Steady volume and prompt payment are what make your jobs worth taking. A partner you pay late will find reasons to be unavailable.",
+        "Judge on the record, not the relationship. Repeated late arrivals, complaints that sound alike or invoices that keep needing correction each start a conversation. If that does not fix it, give a warning. If that fails too, the second name becomes the first.",
+        "Send work both ways where you can. A partner who takes your overflow and sends you theirs has a reason to protect the arrangement that a one-way supplier does not.",
+        "Re-check certificates and licences on a calendar, not after something goes wrong. Once the expiry date on a certificate passes, you no longer know the partner is covered."
+      ],
+      "links": []
+    },
+    {
+      "id": "search-and-us",
+      "question": "What should your search presence say, and where does OptimizeIndex fit?",
+      "answer": "Your profile and site should describe the company you actually are: where your trucks are based and what you run, with partner-covered areas described honestly. Google's guidelines allow one profile per location and require the profile number to reach your own business. OptimizeIndex does not recruit partners, build networks or broker towing work, and dispatch is in development, not for sale.",
+      "detail": [
+        "Google's guidelines say a service-area business has one profile for its central location, with a designated service area. They say that area should be accurate and precise and shouldn't extend farther than about two hours of driving time from where the business is based. Larger areas may suit some businesses, and you should not create more than one page for each location. A partner's yard is the partner's location, not a second one of yours.",
+        "The same guidelines say the profile's phone number must be under your direct control and must not redirect callers to other numbers. Calls should reach you first. Hand the job to a partner after you answer; do not forward your listed number to someone else.",
+        "On the website, building a page for every town a partner covers follows the pattern Google's spam policy describes as doorway abuse. The policy describes doorway abuse as pages targeted at specific regions or cities that funnel users to one page. If a partner-covered corridor matters, one honest page on how you cover it is better than a dozen town names.",
+        "Where we fit: {{service:gmb}} and {{service:seo}} make sure your real company is findable and accurately described. Our AI voice agent answers, qualifies and books calls and hands them to your dispatcher, so an out-of-area caller at night gets an answer rather than voicemail. Choosing, vetting and dispatching partners stays with you. We are building dispatch and lead generation, but neither is available yet. We cannot promise calls, jobs or a position on the map."
+      ],
+      "links": [
+        {
+          "lead": "For which pages a towing site actually needs, and the one-profile rule in more detail, read",
+          "anchor": "ranking for towing near me searches",
+          "href": "/towing-jobs/towing-near-me-searches"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a special licence or permit to subcontract tows to another company?",
+      "answer": "We could not confirm a rule on this from a primary source, and it varies by state and sometimes by city. Ask the licensing office in each state where a partner will work, and have an attorney review the agreement. Your insurance agent should confirm how your cover treats work a partner performs under your name."
+    },
+    {
+      "question": "Should I pay partners myself or let them bill the customer?",
+      "answer": "Either can work, depending on who holds the billing relationship. For an account you invoice, paying the partner yourself keeps the account's paperwork in one place, but you finance the job until the account pays. For a cash customer, letting the partner bill directly is simpler, but the customer sees a different company on the invoice and should be told why."
+    },
+    {
+      "question": "How many partners do I need for one area?",
+      "answer": "Have at least two for any area where you have promised coverage, so a busy first partner does not leave you with nobody. Beyond that, let the demand in your call records decide. An area with steady account work may need more, and one that rarely calls may not justify a partner at all."
+    },
+    {
+      "question": "Can I run my own network while still taking motor club work?",
+      "answer": "Nothing in this guide depends on leaving a motor club. Read your agreement with any network before passing its jobs to a partner, because that agreement sets who may perform the work. Your own network is for customers and accounts you hold yourself."
+    },
+    {
+      "question": "What happens if a partner damages a customer's vehicle?",
+      "answer": "Who pays is settled by your agreement and by the insurance each of you carries, which is why both are arranged before the first job. Collect the partner's photographs and records at once, tell your insurance agent, and deal with the customer yourself, since they called you. Your attorney and agent decide the rest."
+    },
+    {
+      "question": "Can software run the network for me?",
+      "answer": "Software can send offers, track times and hold records, but it does not choose partners or keep them reliable. Start with a written board and a call log, and add a system when volume makes the manual version fail. OptimizeIndex is building dispatch, but it is not available, so we are not the vendor for this today."
+    }
+  ],
+  "sourceIds": [
+    "aaa-grow-your-towing-business-with-aaa",
+    "washington-state-department-of-licensing-registered-tow",
+    "google-business-profile-help-guidelines-for-representing",
+    "google-search-central-spam-policies-for-google-web-searc"
+  ],
+  "serviceIds": [
+    "gmb",
+    "seo"
+  ],
+  "inboundLinks": [
+    {
+      "from": "/towing-jobs/more-direct-towing-calls",
+      "sectionId": "qualified-calls",
+      "lead": "If the real jobs outside your area keep piling up, those calls can become work through partner operators you vet yourself; see",
+      "anchor": "how to build a roadside assistance network"
+    },
+    {
+      "from": "/towing-jobs/commercial-towing-accounts",
+      "sectionId": "what-buyers-check",
+      "lead": "When an account's vehicles travel beyond the window your own trucks can reach, covering them through vetted partners is set out in",
+      "anchor": "building a roadside assistance network"
+    }
+  ],
+  "published": "2026-12-13T01:52:49+00:00",
+  "updated": "2026-12-13T01:52:49+00:00",
+  "targetQuery": "build roadside assistance network from scratch",
+  "supportingQueries": [],
+  "topicSource": "competitor sitemap",
+  "evidence": {
+    "competitors": [
+      {
+        "site": "towmarx.com",
+        "url": "https://towmarx.com/the-dispatch/build-roadside-assistance-network-from-scratch"
+      }
+    ]
+  }
+}
