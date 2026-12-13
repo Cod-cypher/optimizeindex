@@ -23,6 +23,7 @@ import { SERVICES_FAQS } from './content/services';
 import { TOWING_PILLAR, TOWING_STATES, stateHeadline } from './content/towing';
 import { TOWING_JOBS } from './content/towingJobs';
 import { TOWING_JOBS_CLUSTER } from './content/towingJobsCluster';
+import { GENERATED_REDIRECTS } from './content/generated/index';
 import type { CaseStudy, Faq } from './types';
 
 export const SITE_ORIGIN = 'https://optimizeindex.com';
@@ -475,7 +476,11 @@ const towingRoutes: RouteMeta[] = [
     path: `${TOWING_JOBS_PATH}/${c.slug}`,
     title: c.title,
     description: c.description,
-    priority: 0.7,
+    // A generated guide can be taken out of the index by a reviewed proposal
+    // (scripts/seo-daily/review.ts). No priority then: that is the
+    // indexability filter the sitemap, robots and llms.txt checks all use.
+    priority: c.noindex ? undefined : 0.7,
+    noindex: c.noindex,
     published: c.published,
     updated: c.updated,
     jsonLd: [
@@ -687,6 +692,9 @@ export const REDIRECTS: Record<string, string> = {
   '/free-audit': '/audit',
   '/free-quote': '/quote',
   '/terms-of-conversion': '/terms-of-service',
+  // Generated guides that were merged into another page, from
+  // src/content/generated/redirects.json.
+  ...GENERATED_REDIRECTS,
 };
 
 const ROUTE_BY_PATH = new Map(ROUTES.map((r) => [r.path, r]));

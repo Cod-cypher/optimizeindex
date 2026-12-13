@@ -1,0 +1,127 @@
+{
+  "quality": {
+    "enforce": false,
+    "passMark": 80,
+    "floors": {
+      "accuracy": 16,
+      "offeringAccuracy": 12,
+      "originality": 8,
+      "relevance": 6
+    },
+    "closestPages": 3,
+    "runs": 3
+  },
+  "review": {
+    "everyDays": 7,
+    "maxProposalsPerRun": 2,
+    "recentDays": 28,
+    "longDays": 90,
+    "oldAfterDays": 90,
+    "lowImpressions": 5,
+    "refreshPositionMin": 8,
+    "refreshPositionMax": 20,
+    "refreshMinImpressions": 10,
+    "lowCtr": 0.01,
+    "lowCtrMinImpressions": 100,
+    "lowCtrMaxPosition": 10,
+    "sameQueryMinImpressions": 10,
+    "mergeSimilarity": 0.4,
+    "unindexedAfterDays": 30,
+    "pauseMinAgeDays": 21,
+    "pauseUnseenShare": 0.5
+  },
+  "refresh": {
+    "weeklyCap": 1,
+    "cooldownDays": 90,
+    "retryAfterDays": 14
+  },
+  "topics": {
+    "weeklyCap": 3,
+    "capWindowDays": 7,
+    "maxOpenPullRequests": 7,
+    "minImpressions": 5,
+    "minAutocompleteSeeds": 2,
+    "minCompetitors": 1,
+    "topPositionCovered": 7,
+    "dedicatedPageOverlap": 0.6,
+    "intentOverlapMax": 70,
+    "intentOverlapRecheckWithin": 15,
+    "intentOverlapRuns": 3,
+    "classifyLimit": 60,
+    "selectionAttempts": 5
+  },
+  "research": {
+    "searchConsoleDays": 90,
+    "searchConsoleLagDays": 2,
+    "searchConsoleRowLimit": 5000,
+    "maxQueries": 150,
+    "maxQueryLength": 80,
+    "maxTopicsPerCompetitor": 80,
+    "maxSitemapsPerCompetitor": 6,
+    "maxSearchConsoleSeeds": 25,
+    "refreshAfterDays": 7,
+    "staleAfterDays": 21,
+    "requestTimeoutMs": 30000
+  },
+  "writer": {
+    "maxTokens": 32000,
+    "effort": "high",
+    "structuralRetries": 1,
+    "qualityRewrites": 1
+  },
+  "evaluator": {
+    "maxTokens": 16000,
+    "effort": "high",
+    "offeringContradictionMax": 6,
+    "genericOriginalityMax": 5,
+    "offTopicRelevanceMax": 3
+  },
+  "classifier": {
+    "maxTokens": 16000,
+    "effort": "medium"
+  },
+  "checks": {
+    "slugMaxLength": 60,
+    "titleMin": 30,
+    "titleMax": 60,
+    "descriptionMin": 110,
+    "descriptionMax": 160,
+    "ledeWordsMin": 30,
+    "ledeWordsMax": 110,
+    "llmsSummaryMin": 120,
+    "llmsSummaryMax": 600,
+    "wordsMin": 700,
+    "wordsMax": 3300,
+    "sectionsMin": 4,
+    "sectionsMax": 9,
+    "answerWordsMin": 25,
+    "answerWordsMax": 90,
+    "detailParagraphsMin": 1,
+    "detailParagraphsMax": 7,
+    "faqsMin": 3,
+    "faqsMax": 7,
+    "internalLinksMin": 2,
+    "linksPerSectionMax": 2,
+    "linkLeadMin": 20,
+    "linkLeadMax": 180,
+    "linkAnchorMin": 12,
+    "linkAnchorMax": 80,
+    "topicWordOverlapMax": 0.7,
+    "similarityMax": 0.05,
+    "bannedClaimsNoException": [
+      "guaranteed outcomes",
+      "results promises",
+      "services we do not offer",
+      "rate, pay and revenue figures",
+      "legal and regulatory advice",
+      "insurance and financial advice"
+    ],
+    "inboundLinksMax": 2,
+    "inboundPerPageMax": 3,
+    "sameness": {
+      "lastPages": 10,
+      "headingMatch": 0.7,
+      "sharedHeadingsMax": 0.4
+    }
+  }
+}

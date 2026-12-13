@@ -35,7 +35,10 @@
  */
 
 import type { Faq } from '../../types';
+import type { SectionLinkMap } from '../../pages/towingShared';
 import type { SourceRef, TowingSection } from '../towing';
+import { GENERATED_GUIDES } from '../generated/index';
+import { withGeneratedGuides } from '../generatedGuide';
 
 export interface TowingJobsChild {
   slug: string;
@@ -77,6 +80,18 @@ export interface TowingJobsChild {
   sections: TowingSection[];
   faqs: Faq[];
   sources?: SourceRef[];
+  /**
+   * Hand-offs that came with the content rather than from ./links.ts: section
+   * id to the links shown after that section. Set only by
+   * ../generatedGuide.ts, for a guide written by the SEO pipeline and for an
+   * older guide that such a guide links from. Hand-written guides keep theirs
+   * in ./links.ts.
+   */
+  links?: SectionLinkMap;
+  /** Served, but kept out of the index, the sitemap and llms.txt. Generated guides only. */
+  noindex?: boolean;
+  /** True when the content came from src/content/generated/<slug>.json. */
+  generated?: boolean;
 }
 
 import { commercialAccounts } from './commercialAccounts';
@@ -99,7 +114,7 @@ import { profileSuspended } from './profileSuspended';
  * rotation, motor club and property contracts sit together as the work
  * someone else controls the terms of.
  */
-export const TOWING_JOBS_CLUSTER: TowingJobsChild[] = [
+export const HAND_WRITTEN_CLUSTER: TowingJobsChild[] = [
   directCalls,
   nearMeSearches,
   profileSuspended,
@@ -110,6 +125,18 @@ export const TOWING_JOBS_CLUSTER: TowingJobsChild[] = [
   privatePropertyContracts,
   paidLeads,
 ];
+
+/**
+ * The cluster every consumer reads: the hand-written guides above, then the
+ * guides written by the SEO pipeline (scripts/seo-daily/), each of which
+ * arrived through a pull request a person merged. A generated file with a
+ * hand-written guide's slug is a refresh and takes that guide's place; delete
+ * the file and the hand-written version is back.
+ */
+export const TOWING_JOBS_CLUSTER: TowingJobsChild[] = withGeneratedGuides(
+  HAND_WRITTEN_CLUSTER,
+  GENERATED_GUIDES,
+);
 
 export function getTowingJobsChild(slug: string): TowingJobsChild | undefined {
   return TOWING_JOBS_CLUSTER.find((c) => c.slug === slug);
