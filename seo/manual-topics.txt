@@ -1,0 +1,11 @@
+# Topics of your own for the SEO pipeline, one search query per line.
+#
+# An entry here is tried before anything from Search Console, autocomplete or
+# competitor sitemaps. It still has to pass the same exclusions (no consumer,
+# employment, legal, insurance or rate topics, nothing CLAUDE.md decided
+# against) and the same overlap check against every existing page, and the
+# page written for it still has to pass the structural checks and the quality
+# gate. Lines starting with # are ignored.
+#
+# Example:
+# how to get towing work from car dealerships
