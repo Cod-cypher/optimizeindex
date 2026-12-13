@@ -1,0 +1,2071 @@
+{
+  "builtAt": "2026-12-13T01:56:23.225Z",
+  "items": [
+    {
+      "targetQuery": "how to get towing contracts",
+      "supportingQueries": [
+        "how to get a towing contract"
+      ],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "getting private property towing contracts",
+          "how to get towing"
+        ]
+      },
+      "status": "covered",
+      "angle": "How to find, pitch and win ongoing towing contracts with property managers, fleets, dealerships and other account holders.",
+      "reason": "intent overlap of 82 (median of 82 / 82 / 78) with /towing-jobs/commercial-towing-accounts: Already covers finding, approaching and winning ongoing accounts with fleets, dealerships and businesses, which is most of the contracts question."
+    },
+    {
+      "targetQuery": "how to get more towing business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing",
+          "towing business how to"
+        ]
+      },
+      "status": "covered",
+      "angle": "An overview of the main sources of towing work and how an operator can win more of each.",
+      "reason": "intent overlap of 95 with /towing-jobs: Pillar already answers exactly this question: where towing jobs come from (motor club, rotation, private property, fleet, direct) and how to win more of each."
+    },
+    {
+      "targetQuery": "towing business how to start",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to",
+          "towing business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+    },
+    {
+      "targetQuery": "tow truck business how to start",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing business how to",
+          "tow truck business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+    },
+    {
+      "targetQuery": "towing company jobs",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company google",
+          "towing company website"
+        ]
+      },
+      "status": "covered",
+      "reason": "/towing-jobs is already about this (100% of topic words shared)"
+    },
+    {
+      "targetQuery": "how to get private property towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "getting private property towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "private property towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "getting private property towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "can a tow company come on private property",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "getting private property towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "private property towing contract template",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "getting private property towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to get towing jobs",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get towing license",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get towing fees waived",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "how to get towing fee reduced",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "how to get towing trailer in gta 6",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get towing reimbursement from aaa",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to get towing with aaa",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to get towing contracts with insurance companies",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "excluded",
+      "reason": "insurance, tax or financing question"
+    },
+    {
+      "targetQuery": "how to get towing paint off windshield",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get more towing capacity",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get more towing jobs",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get more towing leads",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get more towing power",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get more towing power 5.7 hemi",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get better at towing",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get better mpg towing",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get more towing"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck gta 6",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck in gta 5",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck license",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck endorsement in ny",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck in gta 5 online",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck certificate",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck jobs",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck writing off window",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck marker off windshield",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "how to get tow truck"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company how to start",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company toronto",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company took my car",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "tow truck company how to start",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing co to",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company close to me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company closest to me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "towing company near to me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to deal with towing companies",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to work for a towing company",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get into towing business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to run a successful towing business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how do i start my own towing business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck business in gta 5",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to get tow truck business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start tow truck business gta",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to open tow truck business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start a tow truck business in texas",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to own a tow truck business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start a tow truck business in florida",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to run a tow truck business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start a tow truck business in georgia",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start your own tow truck business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "tow truck business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing contracts near me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "towing contracts for bid",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing contracts for bid near me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "towing contracts fs25",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "government towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "insurance towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "insurance, tax or financing question"
+    },
+    {
+      "targetQuery": "towing company contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "car towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "get towing contracts",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing contract template",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing contract private property",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing contract template pdf",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing contract with aaa",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing contract work",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing contracts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "is towing free",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing accounts"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing with tow bar laws",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing accounts"
+        ]
+      },
+      "status": "excluded",
+      "reason": "legal, regulatory or licensing question"
+    },
+    {
+      "targetQuery": "kansas tow company google reviews",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company google"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "google towing company",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company google"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "google towing company near me",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company google"
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "towing company website template free",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing company website design",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company website template",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing service website",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "tow truck company website",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "towing company near by",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "towing company website"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how to start roadside assistance business reddit",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to start roadside assistance business in texas",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to advertise my roadside assistance business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to get into roadside assistance business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to start a roadside assistance business in florida",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to start a roadside assistance business in california",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to start my own roadside assistance business",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "how to become roadside assistance",
+      "supportingQueries": [],
+      "source": "autocomplete",
+      "evidence": {
+        "seeds": [
+          "roadside assistance business how to"
+        ]
+      },
+      "status": "below-threshold",
+      "reason": "1 seed phrases; the threshold is 2"
+    },
+    {
+      "targetQuery": "how much does a tow cost",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-much-does-a-tow-cost"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator"
+    },
+    {
+      "targetQuery": "complete guide towing dispatch software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/complete-guide-towing-dispatch-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "complete guide start tow business",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/complete-guide-start-tow-business"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+    },
+    {
+      "targetQuery": "complete guide towing marketing online",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/complete-guide-towing-marketing-online"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "A full walkthrough of the online channels a towing company uses to get found and chosen, including website, Google Business Profile, ads and reviews."
+    },
+    {
+      "targetQuery": "how to set up roadside assistance for your dealership",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-set-up-roadside-assistance-for-your-dealership"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "motor club dispatch platform",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/motor-club-dispatch-platform"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "motor club vs dispatch software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/motor-club-vs-dispatch-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to join a towing network",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-join-a-towing-network"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company gets onto motor club and roadside network rosters and what to weigh before joining."
+    },
+    {
+      "targetQuery": "true cost of roadside assistance for dealerships",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/true-cost-of-roadside-assistance-for-dealerships"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish (judged by the classifier)"
+    },
+    {
+      "targetQuery": "start towing dispatch business zero trucks",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/start-towing-dispatch-business-zero-trucks"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
+    },
+    {
+      "targetQuery": "build roadside assistance network from scratch",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/build-roadside-assistance-network-from-scratch"
+          }
+        ]
+      },
+      "status": "in-review",
+      "angle": "How a towing company can recruit and organize partner operators to cover roadside calls beyond its own area.",
+      "reason": "pull request opened on 2026-12-13 for /towing-jobs/build-roadside-assistance-network"
+    },
+    {
+      "targetQuery": "make money towing without owning tow truck",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/make-money-towing-without-owning-tow-truck"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
+    },
+    {
+      "targetQuery": "aaa vs building your own roadside network",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/aaa-vs-building-your-own-roadside-network"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "why tow companies leaving motor clubs",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/why-tow-companies-leaving-motor-clubs"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "Why operators are reducing motor club dependence and how they replace that work with direct calls and accounts."
+    },
+    {
+      "targetQuery": "best towing management software for small companies 2026",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/best-towing-management-software-for-small-companies-2026"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "what is tow dispatch software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/what-is-tow-dispatch-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "best tow dispatch software 2026",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/best-tow-dispatch-software-2026"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "digital dispatch towing software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/digital-dispatch-towing-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towing software reviews",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/towing-software-reviews"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to choose tow dispatch software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-choose-tow-dispatch-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "tow dispatch software pricing",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-dispatch-software-pricing"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to start a tow business 2026",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-start-a-tow-business-2026"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+    },
+    {
+      "targetQuery": "tow business licenses and insurance",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-business-licenses-and-insurance"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "insurance, tax or financing question"
+    },
+    {
+      "targetQuery": "how to get clients for a new tow business",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-get-clients-for-a-new-tow-business"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "The first channels a brand-new towing company should use to land its first calls and accounts."
+    },
+    {
+      "targetQuery": "best low cost tow software comparison",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/best-low-cost-tow-software-comparison"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towmarx for independent tow operators",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/towmarx-for-independent-tow-operators"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "owner operator tow truck dispatch software",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/owner-operator-tow-truck-dispatch-software"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "towmarx free trial independent tow operators",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/towmarx-free-trial-independent-tow-operators"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "average cost of towing per mile",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/average-cost-of-towing-per-mile"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "how to price towing services",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-price-towing-services"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "towing contract proposal template",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/towing-contract-proposal-template"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "how to get a towing contract",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-get-a-towing-contract"
+          }
+        ]
+      },
+      "status": "duplicate",
+      "reason": "same question as \"how to get towing contracts\""
+    },
+    {
+      "targetQuery": "towing dispatch for dealerships",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/towing-dispatch-for-dealerships"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "roadside assistance franchise vs independent",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/roadside-assistance-franchise-vs-independent"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "dealer trade towing",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/dealer-trade-towing"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages"
+    },
+    {
+      "targetQuery": "dealership towing contract",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/dealership-towing-contract"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company approaches car dealerships and wins an ongoing towing account with them."
+    },
+    {
+      "targetQuery": "dealership loaner car towing",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/dealership-loaner-car-towing"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
+    },
+    {
+      "targetQuery": "motor club alternative for dealerships",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/motor-club-alternative-for-dealerships"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "how much does dealership towing cost",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-much-does-dealership-towing-cost"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "repossession towing dealerships",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/repossession-towing-dealerships"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company wins repossession work from dealerships and what those accounts expect."
+    },
+    {
+      "targetQuery": "rv towing cost",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/rv-towing-cost"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
+    },
+    {
+      "targetQuery": "tow operator rv accounts",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-operator-rv-accounts"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company wins RV towing work from dealers, parks and storage facilities."
+    },
+    {
+      "targetQuery": "parking lot towing management",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/parking-lot-towing-management"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
+    },
+    {
+      "targetQuery": "police towing rotation list",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/police-towing-rotation-list"
+          }
+        ]
+      },
+      "status": "covered",
+      "reason": "/towing-jobs/police-tow-rotation is already about this (100% of topic words shared)"
+    },
+    {
+      "targetQuery": "winch out vs towing",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/winch-out-vs-towing"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
+    },
+    {
+      "targetQuery": "tow business google business profile",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-business-google-business-profile"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company sets up and optimizes its Google Business Profile to show up and get calls in local searches."
+    },
+    {
+      "targetQuery": "seo for towing companies",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/seo-for-towing-companies"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "tow company local seo",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-company-local-seo"
+          }
+        ]
+      },
+      "status": "duplicate",
+      "reason": "same question as \"how to get towing company first page google\""
+    },
+    {
+      "targetQuery": "google ads for tow companies",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/google-ads-for-tow-companies"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company sets up and runs Google Ads and call ads to win emergency tow calls, and how to judge whether they work."
+    },
+    {
+      "targetQuery": "pay per call towing leads",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/pay-per-call-towing-leads"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "roadside assistance leads",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/roadside-assistance-leads"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled"
+    },
+    {
+      "targetQuery": "tow truck marketing ideas",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-truck-marketing-ideas"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "A list of practical online and offline marketing ideas a towing company can use to get more calls."
+    },
+    {
+      "targetQuery": "how to get towing leads",
+      "supportingQueries": [
+        "tow company lead generation"
+      ],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-get-towing-leads"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "Where towing leads come from and how an operator generates more of them through its own channels rather than buying them."
+    },
+    {
+      "targetQuery": "tow company lead generation",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-company-lead-generation"
+          }
+        ]
+      },
+      "status": "duplicate",
+      "reason": "same question as \"how to get towing leads\""
+    },
+    {
+      "targetQuery": "tow company fleet account sales",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/tow-company-fleet-account-sales"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company finds, pitches and keeps commercial fleet accounts."
+    },
+    {
+      "targetQuery": "why most towing company websites fail",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/why-most-towing-company-websites-fail"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "The common mistakes that stop towing websites from ranking or producing calls, and how to fix them."
+    },
+    {
+      "targetQuery": "what every tow truck website needs 2026",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/what-every-tow-truck-website-needs-2026"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "The essential elements of a towing company website that turns visitors into calls."
+    },
+    {
+      "targetQuery": "how much does a towing company website cost",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-much-does-a-towing-company-website-cost"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "depends on rates, pay, prices or statistics we do not publish"
+    },
+    {
+      "targetQuery": "how to get towing company first page google",
+      "supportingQueries": [
+        "tow company local seo"
+      ],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-get-towing-company-first-page-google"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "The practical steps that get a towing company into Google's local results and on the first page for tow searches."
+    },
+    {
+      "targetQuery": "free website hosting tow companies",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/free-website-hosting-tow-companies"
+          }
+        ]
+      },
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+    },
+    {
+      "targetQuery": "how to add online booking towing website",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/how-to-add-online-booking-towing-website"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How to add online booking or request forms to a towing website and when they help win non-emergency jobs."
+    },
+    {
+      "targetQuery": "professional website helps land dealership towing contracts",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "towmarx.com",
+            "url": "https://towmarx.com/the-dispatch/professional-website-helps-land-dealership-towing-contracts"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "How a towing company's website supports its pitch to dealerships and what dealership buyers look for on it."
+    },
+    {
+      "targetQuery": "how to rank your towing company high in google and ai the complete local seo blueprint",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "biziq.com",
+            "url": "https://biziq.com/blog/how-to-rank-your-towing-company-high-in-google-and-ai-the-complete-local-seo-blueprint/"
+          }
+        ]
+      },
+      "status": "candidate",
+      "angle": "A complete local SEO plan for a towing company covering Google local results and visibility in AI search answers."
+    },
+    {
+      "targetQuery": "towing services",
+      "supportingQueries": [],
+      "source": "competitor",
+      "evidence": {
+        "competitors": [
+          {
+            "site": "biziq.com",
+            "url": "https://biziq.com/industries/automotive/towing-services/"
+          }
+        ]
+      },
+      "status": "covered",
+      "reason": "/services is already about this (100% of topic words shared)"
+    }
+  ]
+}
