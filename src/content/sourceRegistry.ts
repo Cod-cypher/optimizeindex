@@ -23,6 +23,7 @@ import { commercialAccounts } from './towingJobsCluster/commercialAccounts';
 import { directCalls } from './towingJobsCluster/directCalls';
 import { heavyDutyAccounts } from './towingJobsCluster/heavyDutyAccounts';
 import { motorClub } from './towingJobsCluster/motorClub';
+import { municipalContracts } from './towingJobsCluster/municipalContracts';
 import { nearMeSearches } from './towingJobsCluster/nearMeSearches';
 import { paidLeads } from './towingJobsCluster/paidLeads';
 import { policeRotation } from './towingJobsCluster/policeRotation';
@@ -56,6 +57,7 @@ function build(): RegisteredSource[] {
       commercialAccounts,
       heavyDutyAccounts,
       policeRotation,
+      municipalContracts,
       motorClub,
       privatePropertyContracts,
       paidLeads,

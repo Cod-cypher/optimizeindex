@@ -98,6 +98,7 @@ import { commercialAccounts } from './commercialAccounts';
 import { directCalls } from './directCalls';
 import { heavyDutyAccounts } from './heavyDutyAccounts';
 import { motorClub } from './motorClub';
+import { municipalContracts } from './municipalContracts';
 import { nearMeSearches } from './nearMeSearches';
 import { paidLeads } from './paidLeads';
 import { policeRotation } from './policeRotation';
@@ -121,6 +122,7 @@ export const HAND_WRITTEN_CLUSTER: TowingJobsChild[] = [
   commercialAccounts,
   heavyDutyAccounts,
   policeRotation,
+  municipalContracts,
   motorClub,
   privatePropertyContracts,
   paidLeads,
