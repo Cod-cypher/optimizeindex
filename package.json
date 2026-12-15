@@ -25,6 +25,7 @@
     "seo:llms": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/llms.ts",
     "seo:score": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/score.ts",
     "seo:calibrate": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/calibrate.ts",
+    "seo:sources": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/sources.ts",
     "seo:research": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/research.ts",
     "seo:topics": "node scripts/build-generated-index.mjs && tsx scripts/seo-daily/backlog.ts",
     "seo:state": "tsx scripts/seo-daily/state.ts",

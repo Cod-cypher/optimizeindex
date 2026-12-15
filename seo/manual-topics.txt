@@ -9,3 +9,50 @@
 #
 # Example:
 # how to get towing work from car dealerships
+
+# ---- Added 2026-12-16 from data collected by hand that day ----
+# Sources: Google autocomplete (42 operator-side seed phrases, about 200
+# suggestions), the Local Search Forum's search (43 threads mentioning towing)
+# and Google's Business Profile community read with a headless browser
+# (4 towing threads). Each line is reworded as the question an operator would
+# search. None has been checked against the results page: do that before
+# merging, as for any other guide. No search volume is known for any of them.
+
+# Autocomplete: "how to get towing contracts" came back for 9 seeds,
+# "how to get tow truck contracts" for 5.
+how to get towing contracts
+# Taken off this list 2026-12-16: "how to bid on municipal towing contracts".
+# Written by hand the same day; it arrives as its own pull request,
+# /towing-jobs/municipal-towing-contracts.
+# Taken off this list 2026-12-16: "how to get towing work from salvage
+# auctions". Written by hand the same day from Copart's and IAA's own pages;
+# it arrives as its own pull request, /towing-jobs/salvage-auction-towing.
+# Autocomplete: "how to get repo contracts", "how to get repo cars".
+how to get repossession towing contracts
+# Autocomplete: "how to grow a towing business", "how to run a successful
+# towing business" (4 seeds), "how to get more towing business" (4 seeds).
+how to grow a towing business
+# Autocomplete: "towing company website", "towing service website",
+# "tow truck company website", "towing company website design".
+what a towing company website needs
+# Autocomplete: "yelp towing company".
+is yelp worth it for a towing company
+# Autocomplete: "towing company facebook", "towing service facebook".
+how to use facebook for a towing company
+# Forum: "Google Home Service Ads expands industries" (9 replies), "Good
+# referral for Google ads practitioner or agency?".
+how to run google ads for a towing company
+# Google community: "my business name is not show up in the google search list
+# at all" (a towing company, 3 replies), "Not showing up ... on the map for
+# business in my area". Forum: "NEW Google MAPS Not showing anything Correctly".
+why is my towing company not showing up on google maps
+# Forum: "Locksmith and the Towing Business.... verification and audits"
+# (22 replies), "Live Video GBP verification", "Since When Does Google Require
+# Video Verification?".
+how to verify a towing company on google business profile
+# Forum: "Multi Fake GMB listings. What evidence is best to send" (4 replies),
+# "'Fake' Addresses for Google Places Listings" (13 replies).
+how to report fake towing listings on google maps
+# Forum: "Google business listing with 482 Real Review Missing" (7 replies),
+# "New surge of Google review removals".
+why google reviews disappear for a towing company

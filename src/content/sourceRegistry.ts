@@ -13,7 +13,7 @@
  * source enters this list the way it always has: a person reads it and adds it
  * to a hand-written content file.
  *
- * Imports the nine guide files directly rather than the cluster index, because
+ * Imports the guide files directly rather than the cluster index, because
  * the index imports the generated guides, which import this.
  */
 

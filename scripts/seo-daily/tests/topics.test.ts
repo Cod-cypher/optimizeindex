@@ -6,7 +6,8 @@ import { test } from 'node:test';
 import { CONFIG } from '../config';
 import { OWN_NAMES } from '../facts';
 import { decide, medianScores, needsRecheck, overlapReport, userPrompt } from '../overlap';
-import { byQuery, isRealQuery, topicOf, topicsFrom, type Evidence } from '../research';
+import { byQuery, chatQuestion, chatQuestionsFrom, forumTopic, isRealQuery, redditThreads, topicOf, topicsFrom, xenforoThreads, type Evidence } from '../research';
+import { missingSources, staleSources, stateCoverage, wantedSources, worklist } from '../sources';
 import { sitePages } from '../site';
 import {
   EXCLUSIONS,
@@ -255,4 +256,125 @@ test('a sitemap is also found through robots.txt', async () => {
   const { sitemapsIn } = await import('../research');
   assert.deepEqual(sitemapsIn('User-agent: *\nDisallow: /admin\nSitemap: https://x.example/sitemap_index.xml\nsitemap: https://x.example/news.xml\n'), ['https://x.example/sitemap_index.xml', 'https://x.example/news.xml']);
   assert.deepEqual(sitemapsIn('User-agent: *\nAllow: /'), []);
+});
+
+// ---- Sources added 2026-12-16: operator forums and the chat assistant --------
+
+test('a forum thread title becomes a topic that names the trade', () => {
+  assert.equal(forumTopic('How do I get more towing calls?'), 'how do i get more towing calls');
+  // Found by searching the forum for the trade, but the title does not say so.
+  assert.equal(forumTopic('Live Video GBP verification'), 'live video gbp verification for a towing company');
+  assert.equal(forumTopic('Help!'), undefined);
+  assert.equal(forumTopic(`${'a very long thread title '.repeat(6)}about towing`), undefined);
+});
+
+test('XenForo search results: one thread per address, with its replies', () => {
+  const row = (href: string, title: string, minor: string) => `<h3 class="contentRow-title">\n<a href="${href}">${title}</a>\n</h3><ul><li>${minor}</li></ul>`;
+  const html = [
+    row('/threads/locksmith-and-the-towing-business.53620/', 'Locksmith and the <em class="textHighlight">Towing</em> Business', 'Thread</li><li>Replies: 22'),
+    row('/threads/locksmith-and-the-towing-business.53620/post-1', 'Locksmith and the <em class="textHighlight">Towing</em> Business', 'Post'),
+    row('/threads/reviews-missing.1/', 'Google listing with 482 reviews missing &amp; no reply', 'Thread</li><li>Replies: 1,204'),
+    row('/members/someone.9/', 'A member, not a thread', ''),
+  ].join('\n');
+  const threads = xenforoThreads(html, 'forum.example');
+  assert.deepEqual(
+    threads.map((t) => [t.url, t.replies]),
+    [
+      ['https://forum.example/threads/locksmith-and-the-towing-business.53620/', 22],
+      ['https://forum.example/threads/reviews-missing.1/', 1204],
+    ],
+  );
+  assert.equal(threads[0].title, 'Locksmith and the Towing Business');
+  assert.equal(threads[1].topic, 'google listing with 482 reviews missing & no reply for a towing company');
+});
+
+test('Reddit results: a post is kept when its title or its community names the trade', () => {
+  const post = (title: string, subreddit: string, num_comments: number) => ({ data: { title, subreddit, num_comments, permalink: `/r/${subreddit}/comments/x/` } });
+  const threads = redditThreads({ data: { children: [post('How do you win dealership accounts?', 'Towing', 14), post('Best pizza in town', 'food', 90), post('Starting a tow truck business', 'smallbusiness', 7)] } });
+  assert.deepEqual(
+    threads.map((t) => [t.topic, t.replies]),
+    [
+      ['how do you win dealership accounts for a towing company', 14],
+      ['starting a tow truck business', 7],
+    ],
+  );
+  assert.deepEqual(redditThreads(undefined), []);
+});
+
+test('a chat message is kept only as a short trade question with nothing personal in it', () => {
+  assert.equal(chatQuestion('How do I get more towing calls from Google?'), 'how do i get more towing calls from google');
+  for (const dropped of [
+    'I need a tow truck right now', // not a question
+    'how do i get more calls', // does not name the trade
+    'can you call me about towing seo at 555 0100 2000', // a number
+    'what does towing seo cost? email me bob@example.com', // an address
+    "how can you help, i'm Dana from Acme Towing", // an introduction
+    `how do i ${'really '.repeat(20)}get more towing calls`, // too long to be one question
+  ]) {
+    assert.equal(chatQuestion(dropped), undefined, dropped);
+  }
+  assert.deepEqual(
+    chatQuestionsFrom([
+      { content: 'How do I get more towing calls?', conversationId: 'a' },
+      { content: 'how do i get more towing calls', conversationId: 'b' },
+      { content: 'how do i get more towing calls?', conversationId: 'b' },
+      { content: 'hello', conversationId: 'c' },
+    ]),
+    [{ question: 'how do i get more towing calls', conversations: 2 }],
+  );
+});
+
+const extraEvidence: Evidence = {
+  ...evidence,
+  chat: { days: 180, questions: [{ question: 'how to get towing work from car auctions', conversations: 2 }] },
+  forums: [
+    {
+      site: 'forum.example',
+      threads: [
+        { topic: 'towing company wrap ideas', title: 'Towing company wrap ideas', url: 'https://forum.example/threads/a.1/', replies: 2 },
+        { topic: 'towing company uniforms', title: 'Towing company uniforms', url: 'https://forum.example/threads/b.2/', replies: 9 },
+      ],
+    },
+    { site: 'other.example', threads: [{ topic: 'towing company wrap ideas', title: 'Towing company wrap ideas', url: 'https://other.example/threads/c.3/', replies: 1 }] },
+  ],
+};
+
+test('chat and forum topics: their evidence, their thresholds and their place in the order', () => {
+  const items = applyRules(collect(extraEvidence, []), pages, OWN_NAMES);
+  // Asked in chat and also suggested by autocomplete: recorded once, as the chat question.
+  const asked = items.filter((i) => i.targetQuery === 'how to get towing work from car auctions');
+  assert.deepEqual(asked.map((i) => i.source), ['chat']);
+  assert.match(evidenceLine(asked[0]), /2 conversation\(s\) over the last 180 days/);
+  // The same title on two forums is one item; its replies are added together.
+  const wraps = items.find((i) => i.targetQuery === 'towing company wrap ideas')!;
+  assert.equal(wraps.evidence.threads?.length, 2);
+  assert.equal(wraps.status, CONFIG.topics.minForumReplies <= 3 ? 'candidate' : 'below-threshold');
+  assert.match(evidenceLine(wraps), /not a search/);
+  // Forum topics are tried after everything else.
+  const order = ranked(items).map((i) => i.source);
+  assert.equal(order[order.length - 1], 'forum');
+  assert.ok(order.indexOf('chat') < order.indexOf('competitor'));
+  assert.match(summary(items), /operator forum/);
+});
+
+test('evidence collected before these sources existed still builds a backlog', () => {
+  assert.equal(collect(evidence, []).some((i) => i.source === 'chat' || i.source === 'forum'), false);
+});
+
+test('the reading list: stale sources, documents still missing, coverage by state', () => {
+  const source = (label: string, url: string, checkedAt: string, citedOn: string[] = []) => ({ id: label, label, url, supports: '', checkedAt, citedOn });
+  const sources = [source('Agero: service providers', 'https://www.agero.com/x', '2026-01-10'), source('Florida Statutes 715.07', 'https://www.flsenate.gov/x', '2026-11-30', ['/towing-companies/florida'])];
+  assert.deepEqual(staleSources(sources, 180, new Date('2026-12-16T00:00:00Z')).map((s) => s.label), ['Agero: service providers']);
+  const wanted = [
+    { what: 'Agero provider page', why: '', match: ['agero'] },
+    { what: 'FMCSA rules', why: '', match: ['fmcsa'] },
+  ];
+  assert.deepEqual(missingSources(wanted, sources).map((w) => w.what), ['FMCSA rules']);
+  assert.deepEqual(stateCoverage([{ slug: 'florida', state: 'Florida' }, { slug: 'georgia', state: 'Georgia' }], sources, [{ state: 'Georgia' }, { state: 'Georgia' }]), [
+    { state: 'Florida', sources: 1, gaps: 0 },
+    { state: 'Georgia', sources: 0, gaps: 2 },
+  ]);
+  // No entry carries an address, and the real list reads without error.
+  for (const w of wantedSources()) assert.doesNotMatch(`${w.what} ${w.why}`, /https?:|www\./);
+  assert.match(worklist(), /Rules nobody could confirm/);
 });

@@ -1,5 +1,5 @@
 {
-  "note": "Sites whose sitemaps are read for towing topics we do not cover. Confirmed by the owner on 2026-12-13 and widened the same day at the owner's request. The first six come from the SERP validation record in CLAUDE.md; the rest are agencies, lead vendors, trade sites and business guides that rank for operator-side towing queries, each added only after its sitemap was read and returned at least one towing topic. Only pages whose address mentions towing are kept, and every topic still goes through the exclusions and the overlap check, so a vendor's sales topics do not become guides. A site that cannot be read is skipped and named in the run's output. Tried and left out: could not be read (hibu.com, digitalshiftmedia.com, upcounsel.com, maxconversion.com, alllocalpros.com: refused; slamdot.com, towtimes.com, towbook.com, towforce.com: no sitemap found; wdlg.com, savomarketing.com, americantowman.com: no response); read but no towing topics (ranktracker.com, comradeweb.com, onthemap.com); traxero.com (same articles as autura.com); webfx.com (its one towing page is a client's).",
+  "note": "Sites whose sitemaps are read for towing topics we do not cover. Confirmed by the owner on 2026-12-13 and widened the same day at the owner's request. The first six come from the SERP validation record in CLAUDE.md; the rest are agencies, lead vendors, trade sites and business guides that rank for operator-side towing queries, each added only after its sitemap was read and returned at least one towing topic. Only pages whose address mentions towing are kept, and every topic still goes through the exclusions and the overlap check, so a vendor's sales topics do not become guides. A site that cannot be read is skipped and named in the run's output. Tried and left out: could not be read (hibu.com, digitalshiftmedia.com, upcounsel.com, maxconversion.com, alllocalpros.com: refused; slamdot.com, towtimes.com, towbook.com, towforce.com: no sitemap found; wdlg.com, savomarketing.com, americantowman.com: no response); read but no towing topics (ranktracker.com, comradeweb.com, onthemap.com); traxero.com (same articles as autura.com); webfx.com (its one towing page is a client's). Added 2026-12-16, the seven sites AI assistants cited most for the towing-jobs queries that day (Claude, ChatGPT and Perplexity asked 25 operator questions through their APIs): natejonesentrepreneur.com, transportbpo.com, adcamp.dev, searchhandled.com, www.ustowalliance.com, towrankers.com and contactyard.com; each sitemap was read first and held at least one towing topic. Cited as often but left out: heyjodie.com and thetowacademy.com (refused, 403); progressionagency.com (read, no towing topics).",
   "sites": [
     "towmarx.com",
     "biziq.com",
@@ -22,6 +22,13 @@
     "bizfluent.com",
     "www.linkgraph.com",
     "thestacc.com",
-    "upflip.com"
+    "upflip.com",
+    "natejonesentrepreneur.com",
+    "transportbpo.com",
+    "adcamp.dev",
+    "searchhandled.com",
+    "www.ustowalliance.com",
+    "towrankers.com",
+    "contactyard.com"
   ]
 }

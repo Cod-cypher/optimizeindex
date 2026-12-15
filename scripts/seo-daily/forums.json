@@ -1,0 +1,16 @@
+{
+  "note": "Forums searched for threads about the towing trade, as a source of topics only: nothing said in a thread is a fact a guide may state. Added 2026-12-16 at the owner's request. A thread becomes a topic through its title, needs topics.minForumReplies replies in all, and is tried after every other source. localsearchforum.com is read through its own search page, which needs no account (read 2026-12-16: about 20 threads for 'towing', most of them about Google Business Profile verification, suspensions and reviews). Reddit refuses anonymous requests (403 for its JSON, 429 for its feeds, 2026-12-16), so it is read through its API as an app of ours and is skipped until REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET and REDDIT_USER_AGENT are in the pipeline clone's .env; see DEPLOY.md. Its entry searches all of Reddit and keeps a post only when its title or its community names the trade. No community is listed under subreddits because none could be confirmed while Reddit refused us; add names there, without the r/, once they have been checked. Tried and left out: tow411.net and truckersreport.com (a bot check answers, 403); Google's Business Profile community (its pages need a browser; read once by hand with a headless browser on 2026-12-16, 40 searches returned 4 towing threads, so no browser was added to the pipeline).",
+  "forums": [
+    {
+      "site": "localsearchforum.com",
+      "kind": "xenforo-search",
+      "searches": ["towing", "tow truck", "roadside assistance"]
+    },
+    {
+      "site": "reddit.com",
+      "kind": "reddit",
+      "subreddits": [],
+      "searches": ["towing company owner", "towing business", "tow truck business", "towing company google", "towing contracts", "roadside assistance business"]
+    }
+  ]
+}

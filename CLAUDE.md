@@ -271,7 +271,7 @@ profile up well rather than how to recover one, it has drifted into direct-calls
 
 ### SERP validation record
 
-Checked **2026-09-03**; the 2026-09-17, 2026-09-22 and 2026-10-22 rows were validated the day they were built. Re-validate before publishing new pages in this cluster.
+Checked **2026-09-03**; later rows carry the date they were validated, on the day they were built. A row marked "via a search tool" was not checked on a live results page: look at the real SERP before relying on it. Re-validate before publishing new pages in this cluster.
 
 | Page | Target query | SERP intent | Dominant result type | Why our page matches |
 |---|---|---|---|---|

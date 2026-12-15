@@ -87,6 +87,10 @@ export interface Config {
     minAutocompleteSeeds: number;
     /** Competitor sitemaps: how many competitor sites must cover the topic. */
     minCompetitors: number;
+    /** Chat assistant: how many different conversations must have asked the question. */
+    minChatConversations: number;
+    /** Operator forums: how many replies the threads behind a topic must have drawn in all. */
+    minForumReplies: number;
     /** A URL of ours ranking at this position or better already serves the query. */
     topPositionCovered: number;
     /** Word overlap at which a ranking URL counts as a page dedicated to the query. */
@@ -114,6 +118,12 @@ export interface Config {
     maxQueryLength: number;
     maxTopicsPerCompetitor: number;
     maxSitemapsPerCompetitor: number;
+    maxThreadsPerForum: number;
+    /** How many pages of a forum's search results are read for each search. */
+    maxForumPages: number;
+    /** Chat assistant: how far back visitor questions are read, and at most how many messages. */
+    chatDays: number;
+    maxChatMessages: number;
     /** How many Search Console queries are used as autocomplete seeds. */
     maxSearchConsoleSeeds: number;
     /** Search data is collected again when it is older than this. */
@@ -121,6 +131,10 @@ export interface Config {
     /** Search data older than this is not used at all. */
     staleAfterDays: number;
     requestTimeoutMs: number;
+  };
+  sources: {
+    /** A verified source read longer ago than this is listed for re-reading by `npm run seo:sources`. */
+    recheckAfterDays: number;
   };
   writer: {
     maxTokens: number;

@@ -25,6 +25,9 @@ test('caps and topic thresholds match config.json', () => {
   says(`again for ${CONFIG.refresh.cooldownDays} days`);
   says(`at least ${T.minImpressions} impressions in ${CONFIG.research.searchConsoleDays} days`);
   says(`from at least ${T.minAutocompleteSeeds} seed phrases`);
+  says(`asked in at least ${T.minChatConversations} conversation`);
+  says(`at least ${T.minForumReplies} replies`);
+  says(`read more than ${CONFIG.sources.recheckAfterDays} days ago`);
   says(`in the top ${T.topPositionCovered} for`);
   says(`intent similarity of ${T.intentOverlapMax} or more out of 100`);
   says(`within ${T.intentOverlapRecheckWithin} points`);

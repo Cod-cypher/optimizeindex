@@ -1,0 +1,45 @@
+{
+  "note": "Documents worth reading that the verified source list has none of. Started 2026-12-16. Each entry describes a document and never gives an address: whoever reads it finds the publisher's own copy, as the sourcing rules in CLAUDE.md require. `npm run seo:sources` hides an entry once a verified source's label or address contains one of its match words, so nothing here needs deleting by hand. State statutes and patrol rules are not listed here; those are tracked in CONTENT_GAPS in src/content/towing.ts.",
+  "wanted": [
+    {
+      "what": "FMCSA's own pages on which federal motor carrier rules apply to tow trucks and to towing a disabled vehicle",
+      "why": "what a carrier or fleet buyer may ask a heavy-duty operator to show, stated from the regulator and not from a compliance vendor",
+      "match": ["fmcsa"]
+    },
+    {
+      "what": "Bureau of Labor Statistics Occupational Employment and Wage Statistics, the page for the occupation that covers tow truck operators",
+      "why": "the only pay figure CLAUDE.md allows, if a guide ever needs one",
+      "match": ["bls.gov", "bureau of labor statistics"]
+    },
+    {
+      "what": "Allstate Roadside's own page for service providers joining its network",
+      "why": "what a second motor club says about joining, in its own words, beside Agero and AAA",
+      "match": ["allstate"]
+    },
+    {
+      "what": "Honk's own page for service providers",
+      "why": "how an app-based dispatch network describes the work it sends, in its own words",
+      "match": ["honk"]
+    },
+    {
+      "what": "Urgently's own page for service providers",
+      "why": "the same, for a second app-based network, so a comparison does not rest on one company",
+      "match": ["urgent.ly", "urgently", "geturgently"]
+    },
+    {
+      "what": "Google's policy on review content: what a review may not be, and what a business may not do to get one",
+      "why": "what an operator may and may not do when asking customers for reviews, from Google and not from a review vendor",
+      "match": ["prohibited and restricted content", "review polic", "fake engagement"]
+    },
+    {
+      "what": "Bing Places for Business guidelines for a business that travels to its customers",
+      "why": "whether the service-area rules an operator follows on Google also hold on Bing, which several AI assistants draw on",
+      "match": ["bing"]
+    },
+    {
+      "what": "Apple Business Connect's own guidance on listing a business with no storefront",
+      "why": "how a tow operator appears in Apple Maps, which answers 'towing' asked of Siri or CarPlay",
+      "match": ["apple"]
+    }
+  ]
+}

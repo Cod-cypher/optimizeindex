@@ -623,6 +623,22 @@ chmod 600 /opt/optimizeindex-seo-bot/.env
 #    gitignored), and add the account's email in Search Console under
 #    Settings > Users and permissions with "Restricted" access.
 
+# 4a. Reddit (optional). Reddit refuses anonymous requests, so it is read as an app of
+#    yours. Signed in to Reddit, open reddit.com/prefs/apps, create an app of type
+#    "script", and add three lines to /opt/optimizeindex-seo-bot/.env:
+#      REDDIT_CLIENT_ID="the string under the app's name"
+#      REDDIT_CLIENT_SECRET="the app's secret"
+#      REDDIT_USER_AGENT="server:optimizeindex-seo-research:1.0 (by /u/YOUR_REDDIT_NAME)"
+#    Until all three are there, Reddit is skipped and the run says so. Reddit's terms
+#    for its data decide whether this use needs their approval; read them first.
+
+# 4b. Questions visitors ask the chat assistant (optional, off by default). This is the
+#    one thing that lets the pipeline's clone read the site's database, so give it a
+#    database user that can only SELECT from "ChatMessage", and add to the same .env:
+#      SEO_CHAT_DATABASE_URL="postgresql://that_user:...@host:5432/dbname"
+#    Never put DATABASE_URL in this clone. A kept question is stored in the backlog on
+#    the seo-state branch and shown in a pull request; see "Topic" below for what is kept.
+
 # 5. See what a run would do. This changes nothing.
 SEO_BOT_DIR=/opt/optimizeindex-seo-bot bash /opt/optimizeindex-seo-bot/scripts/seo-daily/run.sh --dry-run
 
@@ -663,7 +679,7 @@ merged to `main` until you are ready for it.
 To turn it off, remove its line with `crontab -e`.
 
 Without step 4 the pipeline still runs: topics then come only from your own list,
-Google autocomplete and competitor sitemaps; a refresh is proposed only for a guide you
+Google autocomplete, competitor sitemaps and the forums that need no account; a refresh is proposed only for a guide you
 list by hand; and the performance review is skipped, which also means the pause rule
 never fires.
 
@@ -678,6 +694,8 @@ request. It deploys nothing.
 | Every threshold | `scripts/seo-daily/config.json` |
 | Banned phrases | `scripts/seo-daily/banned-claims.json` |
 | Competitor sites | `scripts/seo-daily/competitors.json` |
+| Forums searched for topics | `scripts/seo-daily/forums.json` |
+| Documents worth reading that no verified source covers | `scripts/seo-daily/source-worklist.json` |
 | Topics of your own, one per line | `seo/manual-topics.txt` |
 | Guides to refresh by hand | `scripts/seo-daily/refresh-candidates.json` |
 | A generated or refreshed guide | `src/content/generated/<slug>.json` |
@@ -709,7 +727,9 @@ request. It deploys nothing.
   refreshed guide this brings the earlier hand-written version back.
 - **Add a source.** A generated guide cannot. Read the source yourself, add it to the
   `sources` of a hand-written content file with a `checkedAt` date, and it becomes
-  citable.
+  citable. `npm run seo:sources` prints what to read next: the rules nobody could
+  confirm, the verified sources read more than 180 days ago, the documents the list has
+  none of, and a count per state. It fetches nothing and changes nothing.
 - **Commands** (run in the pipeline's clone; each takes `--dry-run`, which writes nothing):
   `npm run seo:research` collects search data; `npm run seo:topics` builds the backlog;
   `npm run seo:generate` writes a guide; `npm run seo:refresh -- --page /towing-jobs/<slug>`
@@ -727,7 +747,14 @@ request. It deploys nothing.
 *Topic*
 - Comes from `seo/manual-topics.txt` first, then Search Console queries with no
   dedicated page (at least 5 impressions in 90 days), then autocomplete suggestions
-  (from at least 2 seed phrases), then competitor sitemap topics.
+  (from at least 2 seed phrases), then competitor sitemap topics, then forum threads
+  that mention the trade (at least 3 replies in all). When the chat source is switched
+  on, a question asked in at least 1 conversation comes after Search Console and before
+  autocomplete.
+- A forum thread is a topic only, taken from its title; nothing said in it is used as a
+  fact. A chat message is kept only when it is a question of 80 characters or fewer that
+  names the trade and has no run of three digits, no email or web address and no
+  introduction ("my name", "I'm", "this is").
 - Excluded from every source, your own list included: a motorist's query (towing near
   me, what a tow costs, a car in impound); employment (driver jobs, pay, licences); a
   legal, regulatory or licensing question; insurance, tax or financing; anything whose
@@ -833,8 +860,8 @@ the title, and the guide's line in `public/llms.txt`.
 
 **Not done**
 - No search volume numbers. Search Console gives impressions only for queries the site
-  already appears for; autocomplete and competitor topics show that something is
-  searched or written about, not how much.
+  already appears for; autocomplete, competitor topics, forum threads and chat questions
+  show that something is searched, written or asked about, not how much.
 - No results-page data and no "People Also Ask" data. The SERP validation `CLAUDE.md`
   requires is not performed; every report says so, and it is yours to do before merging.
 - No fact-checking against outside sources. The evaluator only lists unsupported claims
@@ -863,6 +890,14 @@ Written on 2026-12-12, when the pipeline was built.
 - The quality gate was calibrated on nine hand-written guides and four fixtures. Its
   Accuracy floor has one point of margin, and one page flipped between runs. See
   `scripts/seo-daily/calibration/README.md`.
+
+Added on 2026-12-16, with the forum, Reddit and chat sources and `npm run seo:sources`.
+
+- None of it has been run: not the tests, not the typecheck, not a research run.
+- The Local Search Forum's search page was read by hand that day and its layout is what
+  the reader expects. Reddit's API and the chat database query have never been called.
+- No Reddit community is listed in `forums.json`, because none could be confirmed while
+  Reddit refused anonymous requests; the entry searches all of Reddit.
 
 ## Pending
 

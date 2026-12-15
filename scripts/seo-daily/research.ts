@@ -12,12 +12,24 @@
  *     account has been added as a user on the Search Console property.
  *   - Google autocomplete: what people type after a few seed phrases.
  *   - Competitor sitemaps: page topics on the sites listed in competitors.json.
+ *   - Operator forums: threads that mention the trade on the forums listed in
+ *     forums.json, with the number of replies each drew. Reddit is read through
+ *     its API, signed in as an app of ours (REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET
+ *     and REDDIT_USER_AGENT in this clone's .env); it refuses anonymous requests,
+ *     so without them it is skipped and the run says so.
+ *   - Our own chat assistant: questions visitors typed to it. Off unless
+ *     SEO_CHAT_DATABASE_URL is set in this clone's .env, because it reads the
+ *     site's database. Only short questions about the trade are kept, and none
+ *     that carries a number, an address or an introduction; see chatQuestion().
  *
  * What this cannot tell you: search volume. Search Console gives impressions
- * only for queries the site already appears for; autocomplete and sitemaps
- * show that something is searched or written about, not how much. There is no
- * results-page or "People Also Ask" data here at all.
+ * only for queries the site already appears for; autocomplete, sitemaps,
+ * forum threads and chat questions show that something is searched, written
+ * or asked about, not how much. There is no results-page or "People Also Ask"
+ * data here at all.
  */
+
+import 'dotenv/config';
 
 import { createSign } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
@@ -35,7 +47,15 @@ const UA = 'Mozilla/5.0 (compatible; seo-research/1.0)';
 const SITE_HOST = new URL(SITE_ORIGIN).hostname;
 
 /** Bump when the shape of evidence.json changes; older files are then refreshed. */
-export const EVIDENCE_VERSION = 1;
+export const EVIDENCE_VERSION = 2;
+
+export interface ForumThread {
+  /** The thread's title as a topic phrase; see forumTopic(). */
+  topic: string;
+  title: string;
+  url: string;
+  replies: number;
+}
 
 export interface Evidence {
   version: number;
@@ -51,6 +71,10 @@ export interface Evidence {
   competitors: { site: string; pages: { topic: string; url: string }[] }[];
   /** Each suggestion with the seed phrases that produced it. */
   suggestions: { suggestion: string; seeds: string[] }[];
+  /** Threads that mention the trade, per forum. Absent in evidence collected before this source existed. */
+  forums?: { site: string; threads: ForumThread[] }[];
+  /** Questions visitors typed to the site's chat assistant, with how many conversations asked each. */
+  chat?: { days: number; questions: { question: string; conversations: number }[] };
   /** Sources that could not be read this time, with the reason. */
   problems: string[];
 }
@@ -250,6 +274,194 @@ async function competitorTopics(site: string): Promise<{ topic: string; url: str
 
 export const competitorSites = (): string[] => JSON.parse(readFileSync(path.join(HERE, 'competitors.json'), 'utf8')).sites;
 
+// ---- Operator forums -------------------------------------------------------
+// A forum shows what operators ask each other in their own words. It is a
+// source of topics only: nothing said in a thread is a fact a guide may state.
+
+export interface Forum {
+  site: string;
+  /** How it is read: a XenForo forum's own search page, or Reddit's API. See the note in forums.json. */
+  kind: 'xenforo-search' | 'reddit';
+  searches: string[];
+  /** Reddit only: search inside these communities, without the "r/". Empty or absent searches all of Reddit. */
+  subreddits?: string[];
+}
+
+export const forums = (): Forum[] => JSON.parse(readFileSync(path.join(HERE, 'forums.json'), 'utf8')).forums;
+
+const plainText = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, '')
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/**
+ * A thread title as a topic phrase. The threads were found by searching the
+ * forum for the trade, but most titles do not name it ("Live video
+ * verification"), so the trade is added: without it the topic would be read as
+ * a question about any business. A title too long to be one question is dropped.
+ */
+export function forumTopic(title: string): string | undefined {
+  const words = title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s'/&-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (words.split(' ').length < 2) return undefined;
+  const topic = ABOUT_TOWING.test(words) ? words : `${words} for a towing company`;
+  return topic.length <= R.maxQueryLength ? topic : undefined;
+}
+
+/** The threads on one page of XenForo search results. A thread found through several of its posts is one thread. */
+export function xenforoThreads(html: string, site: string): ForumThread[] {
+  const threads = new Map<string, ForumThread>();
+  for (const row of html.split('contentRow-title').slice(1)) {
+    const link = row.match(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+    const thread = link?.[1].match(/^(?:https?:\/\/[^/]+)?(\/threads\/[^/]+\/)/)?.[1];
+    if (!link || !thread) continue;
+    const title = plainText(link[2]);
+    const topic = forumTopic(title);
+    if (!topic) continue;
+    const replies = Number((row.match(/Replies:\s*([\d,]+)/)?.[1] ?? '0').replace(/,/g, ''));
+    const url = `https://${site}${thread}`;
+    const known = threads.get(url);
+    if (known) known.replies = Math.max(known.replies, replies);
+    else threads.set(url, { topic, title, url, replies });
+  }
+  return [...threads.values()];
+}
+
+// Reddit answers anonymous requests with 403 or 429, so it is read as an app of ours.
+// The user agent must name the app and the Reddit account behind it; Reddit asks for that.
+export const redditCredentials = () => {
+  const { REDDIT_CLIENT_ID: id, REDDIT_CLIENT_SECRET: secret, REDDIT_USER_AGENT: userAgent } = process.env;
+  return id && secret && userAgent ? { id, secret, userAgent } : undefined;
+};
+
+/** One page of Reddit search results as threads. A post is kept when its title or its community names the trade. */
+export function redditThreads(listing: any): ForumThread[] {
+  const threads: ForumThread[] = [];
+  for (const child of listing?.data?.children ?? []) {
+    const post = child?.data ?? {};
+    const title = String(post.title ?? '');
+    if (!post.permalink || !ABOUT_TOWING.test(`${title} ${post.subreddit ?? ''}`.toLowerCase())) continue;
+    const topic = forumTopic(title);
+    if (topic) threads.push({ topic, title, url: `https://www.reddit.com${post.permalink}`, replies: Number(post.num_comments) || 0 });
+  }
+  return threads;
+}
+
+async function redditForumThreads(forum: Forum): Promise<ForumThread[]> {
+  const creds = redditCredentials();
+  if (!creds) throw new Error('skipped: REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET and REDDIT_USER_AGENT are not all set');
+  const token = (
+    await getJson('https://www.reddit.com/api/v1/access_token', {
+      method: 'POST',
+      headers: {
+        authorization: `Basic ${Buffer.from(`${creds.id}:${creds.secret}`).toString('base64')}`,
+        'content-type': 'application/x-www-form-urlencoded',
+        'user-agent': creds.userAgent,
+      },
+      body: new URLSearchParams({ grant_type: 'client_credentials' }),
+    })
+  ).access_token;
+  if (!token) throw new Error('Reddit gave no access token; check the client id and secret');
+  const threads = new Map<string, ForumThread>();
+  const places = forum.subreddits?.length ? forum.subreddits.map((name) => `/r/${encodeURIComponent(name)}/search?restrict_sr=1&`) : ['/search?'];
+  for (const place of places) {
+    for (const term of forum.searches) {
+      const listing = await getJson(`https://oauth.reddit.com${place}q=${encodeURIComponent(term)}&sort=top&t=year&type=link&limit=100&raw_json=1`, {
+        headers: { authorization: `Bearer ${token}`, 'user-agent': creds.userAgent },
+      });
+      for (const t of redditThreads(listing)) if (!threads.has(t.url)) threads.set(t.url, t);
+    }
+  }
+  return [...threads.values()].sort((a, b) => b.replies - a.replies).slice(0, R.maxThreadsPerForum);
+}
+
+async function forumThreads(forum: Forum): Promise<ForumThread[]> {
+  if (forum.kind === 'reddit') return redditForumThreads(forum);
+  const threads = new Map<string, ForumThread>();
+  for (const term of forum.searches) {
+    // The search answers with a redirect to an address of its own; later pages hang from that address.
+    const first = await fetch(`https://${forum.site}/search/search?keywords=${encodeURIComponent(term)}&o=date`, {
+      headers: { 'user-agent': UA },
+      signal: AbortSignal.timeout(R.requestTimeoutMs),
+    });
+    if (!first.ok) throw new Error(`${first.status} for a search of ${forum.site}`);
+    let html = await first.text();
+    for (let page = 1; ; page++) {
+      const found = xenforoThreads(html, forum.site);
+      for (const t of found) {
+        const known = threads.get(t.url);
+        if (known) known.replies = Math.max(known.replies, t.replies);
+        else threads.set(t.url, t);
+      }
+      if (!found.length || page >= R.maxForumPages) break;
+      const next = new URL(first.url);
+      next.searchParams.set('page', String(page + 1));
+      html = await getText(next.toString());
+    }
+  }
+  return [...threads.values()].sort((a, b) => b.replies - a.replies).slice(0, R.maxThreadsPerForum);
+}
+
+// ---- Our own chat assistant ------------------------------------------------
+// What a visitor asks the assistant on the site is demand nobody else can see.
+// It is also something a person typed in confidence, and a kept question ends
+// up in the backlog on GitHub and in a pull request. So the filter is narrow.
+
+const QUESTION_START = /^(how|what|why|when|where|which|who|can|could|do|does|should|is|are|will)\b/;
+// A phone number, a street number, an email address, a web address, or the visitor introducing themselves.
+const PERSONAL = /\d{3,}|@|https?:|www\.|\.(com|net|org|io|co)\b|\b(my name|i am|i'm|im|this is|we are|we're|call me|text me|email me|my (company|business|shop) is)\b/;
+
+/**
+ * A visitor's message as a topic, or undefined when it is not one: kept only
+ * when it is a short question about the trade and carries nothing personal.
+ */
+export function chatQuestion(content: string): string | undefined {
+  const text = content.toLowerCase().replace(/\s+/g, ' ').trim();
+  if (!text || text.length > R.maxQueryLength) return undefined;
+  if (PERSONAL.test(text) || !QUESTION_START.test(text) || !ABOUT_TOWING.test(text)) return undefined;
+  return text.replace(/[?.!\s]+$/, '');
+}
+
+/** The kept questions, each with the number of different conversations that asked it. */
+export function chatQuestionsFrom(messages: { content: string; conversationId: string }[]): { question: string; conversations: number }[] {
+  const asked = new Map<string, Set<string>>();
+  for (const m of messages) {
+    const question = chatQuestion(m.content);
+    if (question) asked.set(question, (asked.get(question) ?? new Set()).add(m.conversationId));
+  }
+  return [...asked].map(([question, by]) => ({ question, conversations: by.size })).sort((a, b) => b.conversations - a.conversations || a.question.localeCompare(b.question));
+}
+
+async function chatQuestions(databaseUrl: string): Promise<NonNullable<Evidence['chat']>> {
+  // Loaded only here, so a clone without the setting never opens a database connection.
+  const prisma: any = await import('@prisma/client');
+  const db = new (prisma.PrismaClient ?? prisma.default.PrismaClient)({ datasourceUrl: databaseUrl });
+  try {
+    const messages: { content: string; conversationId: string }[] = await db.chatMessage.findMany({
+      where: { role: 'VISITOR', kind: 'message', createdAt: { gte: new Date(Date.now() - R.chatDays * DAY_MS) } },
+      select: { content: true, conversationId: true },
+      orderBy: { createdAt: 'desc' },
+      take: R.maxChatMessages,
+    });
+    return { days: R.chatDays, questions: chatQuestionsFrom(messages) };
+  } finally {
+    await db.$disconnect();
+  }
+}
+
+/** Where the chat questions are read from. Its own setting, never DATABASE_URL: the source is off until someone turns it on. */
+export const chatDatabaseUrl = () => process.env.SEO_CHAT_DATABASE_URL || undefined;
+
 // ---- Google autocomplete ---------------------------------------------------
 
 /** Phrases an operator starts typing. Autocomplete finishes them. */
@@ -323,6 +535,12 @@ async function main() {
         `  Search Console: ${existsSync(keyFile) ? `last ${R.searchConsoleDays} days of queries, using ${path.relative(ROOT, keyFile)}` : `skipped, no key file at ${path.relative(ROOT, keyFile)}`}`,
         `  Autocomplete: ${autocompleteSeeds([]).length} seed phrases (plus up to ${R.maxSearchConsoleSeeds} Search Console queries), each asked twice`,
         `  Competitor sitemaps: ${competitorSites().join(', ') || 'none listed in competitors.json'}`,
+        `  Operator forums: ${
+          forums()
+            .map((f) => `${f.site} (${f.kind === 'reddit' && !redditCredentials() ? 'skipped, the Reddit app settings are not in .env' : `searched for ${f.searches.join(', ')}`})`)
+            .join('; ') || 'none listed in forums.json'
+        }`,
+        `  Chat questions: ${chatDatabaseUrl() ? `visitor questions from the last ${R.chatDays} days` : 'skipped, SEO_CHAT_DATABASE_URL is not set'}`,
       ].join('\n'),
     );
     return;
@@ -353,6 +571,26 @@ async function main() {
     }
   }
 
+  evidence.forums = [];
+  for (const forum of forums()) {
+    try {
+      evidence.forums.push({ site: forum.site, threads: await forumThreads(forum) });
+    } catch (e) {
+      evidence.problems.push(`Forum ${forum.site}: ${reason(e)}`);
+    }
+  }
+
+  // Not a problem when it is off: the source is optional and says so in the dry run.
+  const chatUrl = chatDatabaseUrl();
+  if (chatUrl) {
+    try {
+      evidence.chat = await chatQuestions(chatUrl);
+    } catch (e) {
+      // The reason may quote the connection string, which holds a password.
+      evidence.problems.push(`Chat questions: ${reason(e).split(chatUrl).join('[database address]').slice(0, 300)}`);
+    }
+  }
+
   try {
     evidence.suggestions = await autocomplete(autocompleteSeeds(evidence.searchConsole?.queries.map((q) => q.query) ?? []));
   } catch (e) {
@@ -365,7 +603,9 @@ async function main() {
   console.log(
     `seo research: ${evidence.searchConsole?.queries.length ?? 0} Search Console queries, ` +
       `${evidence.competitors.reduce((n, c) => n + c.pages.length, 0)} competitor topics from ${evidence.competitors.length} site(s), ` +
-      `${evidence.suggestions.length} autocomplete suggestions`,
+      `${evidence.suggestions.length} autocomplete suggestions, ` +
+      `${evidence.forums.reduce((n, f) => n + f.threads.length, 0)} forum threads from ${evidence.forums.length} forum(s), ` +
+      `${evidence.chat ? `${evidence.chat.questions.length} chat questions` : 'chat questions off'}`,
   );
   for (const p of evidence.problems) console.log(`  could not read: ${p}`);
 }

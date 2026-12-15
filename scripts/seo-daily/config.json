@@ -42,6 +42,8 @@
     "minImpressions": 5,
     "minAutocompleteSeeds": 2,
     "minCompetitors": 1,
+    "minChatConversations": 1,
+    "minForumReplies": 3,
     "topPositionCovered": 7,
     "dedicatedPageOverlap": 0.6,
     "intentOverlapMax": 70,
@@ -59,10 +61,17 @@
     "maxQueryLength": 80,
     "maxTopicsPerCompetitor": 80,
     "maxSitemapsPerCompetitor": 6,
+    "maxThreadsPerForum": 60,
+    "maxForumPages": 2,
+    "chatDays": 180,
+    "maxChatMessages": 2000,
     "maxSearchConsoleSeeds": 25,
     "refreshAfterDays": 7,
     "staleAfterDays": 21,
     "requestTimeoutMs": 30000
+  },
+  "sources": {
+    "recheckAfterDays": 180
   },
   "writer": {
     "maxTokens": 20000,
