@@ -28,6 +28,7 @@ import { paidLeads } from './towingJobsCluster/paidLeads';
 import { policeRotation } from './towingJobsCluster/policeRotation';
 import { privatePropertyContracts } from './towingJobsCluster/privatePropertyContracts';
 import { profileSuspended } from './towingJobsCluster/profileSuspended';
+import { salvageAuctions } from './towingJobsCluster/salvageAuctions';
 
 export interface RegisteredSource extends SourceRef {
   /** Stable id a generated guide cites: built from the label. */
@@ -57,6 +58,7 @@ function build(): RegisteredSource[] {
       heavyDutyAccounts,
       policeRotation,
       motorClub,
+      salvageAuctions,
       privatePropertyContracts,
       paidLeads,
     ].map((c) => ({ path: `/towing-jobs/${c.slug}`, sources: c.sources })),

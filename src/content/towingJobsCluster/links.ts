@@ -134,6 +134,22 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
       },
     ],
   },
+  'salvage-auction-towing': {
+    'what-is-not-published': [
+      {
+        lead: 'What to weigh before taking dispatch from a roadside network is in',
+        anchor: 'our guide to motor club towing',
+        href: guide('motor-club-towing'),
+      },
+    ],
+    'where-search-fits': [
+      {
+        lead: 'Auction moves beside rotation, property, fleet and direct work are in',
+        anchor: 'our guide to where towing work comes from',
+        href: TOWING_JOBS_PATH,
+      },
+    ],
+  },
   'police-tow-rotation': {
     'what-they-check': [
       {

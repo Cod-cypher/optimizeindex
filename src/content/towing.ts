@@ -1953,6 +1953,11 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
       'Gordie Howe International Bridge capacity and opening status, and whether commercial carriers shift between the Detroit and Port Huron crossings. Neither is in the BTS supports text recorded on 2026-08-28, and the BTS report returned 403 on 2026-10-12, so mi-border now states only that BTS describes Port Huron as Detroit\'s resiliency partner.',
   },
   {
+    state: 'All',
+    topic:
+      'Salvage-auction towing (Copart, IAA): rates, insurance limits and volume per provider. Neither company publishes any of the three on the pages read on 2026-12-16, and Copart\'s provider page names no insurance or equipment requirement at all. Also unconfirmed: whether FMCSA treats a salvage vehicle moved for an auction as a regulated commodity, and whether such a move is ever "emergency towing" under 49 U.S.C. 13506(b)(3). FMCSA\'s pages read on 2026-12-16 do not mention tow trucks or auction moves, and its insurance-requirements page returned "page not found", so /towing-jobs/salvage-auction-towing states the general rule and no federal insurance minimum.',
+  },
+  {
     state: 'California',
     topic:
       'VC 22658 sign wording (the public-parking prohibition statement and the law-enforcement and towing-company telephone numbers). leginfo returned 403 on 2026-10-12, so those details were removed from /towing-jobs/private-property-towing-contracts until the section is re-read.',
