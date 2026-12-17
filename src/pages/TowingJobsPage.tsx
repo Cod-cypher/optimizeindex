@@ -99,6 +99,12 @@ const HUB_LINKS: SectionLinkMap = {
       tail: ' goes through the trade-offs.',
       id: 'pillar-to-motor-club-towing',
     },
+    {
+      lead: 'Copart and IAA dispatch through their own apps too. What each says about the work, in its own words, is in',
+      anchor: 'our guide to towing work from salvage auctions',
+      href: guide('salvage-auction-towing'),
+      id: 'pillar-to-salvage-auction-towing',
+    },
   ],
   'load-boards': [
     {

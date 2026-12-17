@@ -103,6 +103,7 @@ import { paidLeads } from './paidLeads';
 import { policeRotation } from './policeRotation';
 import { privatePropertyContracts } from './privatePropertyContracts';
 import { profileSuspended } from './profileSuspended';
+import { salvageAuctions } from './salvageAuctions';
 
 /**
  * Order is the order they appear in the pillar's hub block and in its ItemList
@@ -122,6 +123,7 @@ export const HAND_WRITTEN_CLUSTER: TowingJobsChild[] = [
   heavyDutyAccounts,
   policeRotation,
   motorClub,
+  salvageAuctions,
   privatePropertyContracts,
   paidLeads,
 ];
