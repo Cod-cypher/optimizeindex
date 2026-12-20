@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T06:30:59.830Z",
+  "builtAt": "2026-12-20T06:34:22.112Z",
   "items": [
     {
       "targetQuery": "how to get towing contracts",
@@ -7,7 +7,7 @@
       "source": "manual",
       "evidence": {},
       "status": "covered",
-      "angle": "The main sources of contracted towing work (police rotations, motor clubs, dealerships, property managers, fleets) and how to approach and win each.",
+      "angle": "The main kinds of towing contracts (police rotation, municipal, commercial accounts, property management, dealers, motor clubs) and the practical steps to pursue and win each.",
       "reason": "intent overlap of 82 (median of 82 / 82 / 78) with /towing-jobs/commercial-towing-accounts: Already covers finding, approaching and winning ongoing accounts with fleets, dealerships and businesses, which is most of the contracts question."
     },
     {
@@ -15,8 +15,9 @@
       "supportingQueries": [],
       "source": "manual",
       "evidence": {},
-      "status": "candidate",
-      "angle": "How a towing company finds and wins repossession work from lenders and recovery agencies, and what those clients look for in a tow partner."
+      "status": "in-review",
+      "angle": "How a towing company finds repossession agencies and lenders, qualifies to work for them, and wins and keeps repo towing contracts.",
+      "reason": "pull request opened on 2026-12-20 for /towing-jobs/repossession-towing-contracts"
     },
     {
       "targetQuery": "how to grow a towing business",
@@ -26,7 +27,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "The main levers for bringing in more towing work: new account types, better online visibility, reviews and repeat relationships, and how to prioritise them."
+      "angle": "The main sources of towing work and how an owner can add and strengthen each one to bring in more calls and accounts."
     },
     {
       "targetQuery": "what a towing company website needs",
@@ -34,7 +35,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "The essential pages, click-to-call setup, service and area content and trust signals a towing website needs to turn visitors into calls."
+      "angle": "The essential pages, phone call elements, service area content and trust signals a towing company website needs to turn visitors into calls."
     },
     {
       "targetQuery": "is yelp worth it for a towing company",
@@ -42,7 +43,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "Whether a free or paid Yelp presence brings towing calls, and how to judge its value against other channels."
+      "angle": "How Yelp sends towing calls, what a free listing does compared with paid ads, and how an operator can judge whether it pays off."
     },
     {
       "targetQuery": "how to use facebook for a towing company",
@@ -60,7 +61,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "How to set up and manage Google Ads for towing, including campaign types, keywords, call tracking, service areas and budget control."
+      "angle": "How a towing company sets up and manages Google Ads campaigns, including call ads, service area targeting, keywords and tracking which calls become jobs."
     },
     {
       "targetQuery": "why is my towing company not showing up on google maps",
@@ -68,7 +69,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "The common reasons a towing profile fails to appear in the map pack and how to diagnose and fix each one."
+      "angle": "The common reasons a towing company's listing does not appear on Google Maps and how to diagnose and fix each one."
     },
     {
       "targetQuery": "how to verify a towing company on google business profile",
@@ -76,7 +77,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "How verification works for a towing Google Business Profile, including service-area setup and what to do when verification stalls."
+      "angle": "The verification process for a towing company's Google Business Profile, including service area business setup and what to do when verification stalls or fails."
     },
     {
       "targetQuery": "how to report fake towing listings on google maps",
@@ -84,7 +85,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "How to spot spam or fake towing listings on Google Maps and the steps to report them so legitimate operators are not crowded out."
+      "angle": "How to spot fake or spam towing listings on Google Maps and the steps to report them through Google's tools so they stop taking your calls."
     },
     {
       "targetQuery": "why google reviews disappear for a towing company",
@@ -92,7 +93,7 @@
       "source": "manual",
       "evidence": {},
       "status": "candidate",
-      "angle": "Why Google filters or removes reviews on towing profiles and how to ask for reviews in ways that stick."
+      "angle": "Why Google filters or removes reviews on towing listings and what an operator can do to keep legitimate reviews visible."
     },
     {
       "targetQuery": "how to get more towing business",
@@ -105,7 +106,7 @@
         ]
       },
       "status": "duplicate",
-      "angle": "How a towing company can bring in more calls and accounts.",
+      "angle": "The main sources of towing work and how an owner can add and strengthen each one to bring in more calls.",
       "reason": "same question as \"how to grow a towing business\""
     },
     {
@@ -1237,7 +1238,7 @@
         ]
       },
       "status": "in-review",
-      "angle": "An overview of the online channels a towing company uses to get found and win calls, including its website, Google Business Profile, reviews, ads and directories, and how they fit together.",
+      "angle": "An overview of the main online channels a towing company can use to get found and win calls, and how they fit together.",
       "reason": "pull request opened on 2026-12-14 for /towing-jobs/complete-online-guide"
     },
     {
@@ -1298,7 +1299,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Explains what motor club and dispatch networks are and the general process a towing company follows to apply and get dispatched work from them."
+      "angle": "Explains what towing and roadside dispatch networks and motor clubs are and how an operator applies to become a provider."
     },
     {
       "targetQuery": "true cost of roadside assistance for dealerships",
@@ -1327,8 +1328,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "How a dispatch-only operation with no trucks of its own finds customers and partner carriers to keep calls flowing."
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "build roadside assistance network from scratch",
@@ -1508,7 +1509,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "tow business licenses and insurance",
@@ -1538,7 +1539,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Gives a new towing company a starting plan for its first customers: Google Business Profile, motor club applications, local accounts and word of mouth."
+      "angle": "Where a newly launched towing company should look for its first customers and accounts, and what to set up first to get found."
     },
     {
       "targetQuery": "best low cost tow software comparison",
@@ -1718,7 +1719,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company approaches car dealerships to win their regular transport and towing accounts, and what dealers look for when choosing a provider."
+      "angle": "How a towing company approaches car dealerships and wins ongoing dealership transport and towing work."
     },
     {
       "targetQuery": "dealership loaner car towing",
@@ -1747,8 +1748,8 @@
           }
         ]
       },
-      "status": "excluded",
-      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+      "status": "candidate",
+      "angle": "How a towing company can win dealership towing work directly as an alternative to motor club dispatches."
     },
     {
       "targetQuery": "how much does dealership towing cost",
@@ -1778,7 +1779,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can approach dealerships to win repossession and dealer-related towing work, and what makes a dealership choose one operator over another."
+      "angle": "How a towing operator wins repossession towing work from car dealerships, from finding the decision makers to proving reliability."
     },
     {
       "targetQuery": "rv towing cost",
@@ -1808,7 +1809,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Where RV towing work comes from and how an operator wins accounts with RV dealers, parks and owners."
+      "angle": "How a towing company wins RV towing work through dealers, campgrounds and storage lots, and what it takes to be the company they call."
     },
     {
       "targetQuery": "parking lot towing management",
@@ -1823,7 +1824,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "police towing rotation list",
@@ -1868,7 +1869,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How to set up and maintain a Google Business Profile so a towing company appears in map results and gets calls."
+      "angle": "How a towing company sets up and maintains its Google Business Profile so it appears in the map results when motorists search for a tow."
     },
     {
       "targetQuery": "seo for towing companies",
@@ -1905,8 +1906,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "How a towing company ranks in local and map searches for its service area, from listings to reviews to location pages."
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
     },
     {
       "targetQuery": "google ads for tow companies",
@@ -1968,7 +1969,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "A practical list of marketing ideas a towing company can use to bring in more retail calls and accounts."
+      "angle": "A practical list of marketing approaches a towing company can use to get found by motorists and win commercial accounts."
     },
     {
       "targetQuery": "how to get towing leads",
@@ -1997,8 +1998,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "The main channels a towing company can use to generate its own calls and accounts, and how to compare them."
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
     },
     {
       "targetQuery": "tow company fleet account sales",
@@ -2013,7 +2014,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company finds, pitches and keeps fleet accounts as a steady source of work."
+      "angle": "How a towing company finds, pitches and keeps fleet accounts as a steady source of commercial towing work."
     },
     {
       "targetQuery": "why most towing company websites fail",
@@ -2062,9 +2063,7 @@
     },
     {
       "targetQuery": "how to get towing company first page google",
-      "supportingQueries": [
-        "how to rank your towing company high in google and ai the complete local seo blueprint"
-      ],
+      "supportingQueries": [],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -2075,7 +2074,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Covers the practical steps to get a towing company onto Google's first page: Google Business Profile, service-area pages, reviews and local citations."
+      "angle": "The main levers that move a towing company onto the first page of Google: business profile, website, reviews and local relevance."
     },
     {
       "targetQuery": "free website hosting tow companies",
@@ -2105,7 +2104,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Covers whether and how a towing company should add online booking or request forms to its website alongside the phone number, and how to keep them from slowing urgent calls."
+      "angle": "Covers whether and how a towing company should add online booking or service request forms to its website and how that affects calls versus bookings."
     },
     {
       "targetQuery": "professional website helps land dealership towing contracts",
@@ -2120,7 +2119,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company's website supports winning dealership towing contracts: what dealership buyers look for and which pages and proof points build their confidence."
+      "angle": "How a towing company's website supports winning dealership towing contracts, covering what dealers look for and how to present that work online."
     },
     {
       "targetQuery": "how to rank your towing company high in google and ai the complete local seo blueprint",
@@ -2134,8 +2133,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how to get towing company first page google\""
+      "status": "candidate",
+      "angle": "A full local SEO plan for towing companies that covers ranking in Google search and maps and being recommended by AI assistants."
     },
     {
       "targetQuery": "towing services",
@@ -2195,7 +2194,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "amazon roadside assistance tools",
@@ -2255,7 +2254,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance costumers",
@@ -2269,8 +2268,9 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "Where roadside assistance customers come from for a towing company and how to reach each source."
+      "status": "duplicate",
+      "angle": "Where roadside assistance customers come from and how an operator wins more of them.",
+      "reason": "same question as \"roadside business growth how to win more local customers 1\""
     },
     {
       "targetQuery": "amazon equipment roadside",
@@ -2330,7 +2330,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can bring in more roadside assistance calls, such as jump starts, lockouts and tire changes."
+      "angle": "Where a towing company's roadside assistance calls come from and how to win more of them."
     },
     {
       "targetQuery": "how to start a roadside assistance",
@@ -2345,7 +2345,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "making money doing roadside",
@@ -2360,7 +2360,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "depends on rates, pay, prices or statistics we do not publish (judged by the classifier)"
     },
     {
       "targetQuery": "towing calls",
@@ -2420,7 +2420,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "roadside business growth",
@@ -2435,6 +2435,7 @@
         ]
       },
       "status": "duplicate",
+      "angle": "How a towing or roadside business wins more local customers.",
       "reason": "same question as \"roadside business growth how to win more local customers 1\""
     },
     {
@@ -2468,7 +2469,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company sets up Google Ads and call ads to bring in emergency calls in its service area, and how it tracks which calls came from them."
+      "angle": "How a towing company sets up and runs Google Ads, including call-focused campaigns, so that ads produce phone calls rather than wasted clicks."
     },
     {
       "targetQuery": "the true costs of running a towing business and how to control expenses 1",
@@ -2528,7 +2529,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing operator finds, pitches and keeps long-term commercial fleet roadside contracts."
+      "angle": "How a towing or roadside operator finds, pitches and keeps long-term fleet roadside assistance contracts."
     },
     {
       "targetQuery": "the best digital marketing tips for roadside assistance providers",
@@ -2563,6 +2564,7 @@
     {
       "targetQuery": "roadside business growth how to win more local customers 1",
       "supportingQueries": [
+        "roadside assistance costumers",
         "roadside business growth"
       ],
       "source": "competitor",
@@ -2575,7 +2577,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Practical ways a towing and roadside business wins more local customers, from search visibility and reviews to local partnerships."
+      "angle": "Where local roadside and towing customers come from and practical ways an operator can win a bigger share of them."
     },
     {
       "targetQuery": "the best software for managing a roadside assistance business in 2026",
@@ -2649,8 +2651,8 @@
           }
         ]
       },
-      "status": "excluded",
-      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
+      "status": "candidate",
+      "angle": "How a towing and roadside company ranks in local search across each town and service area it covers."
     },
     {
       "targetQuery": "how to turn roadside service calls into long term customers",
@@ -2665,7 +2667,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Shows how a towing operator can turn one-off calls into repeat business and referrals through follow-up, reviews and staying memorable."
+      "angle": "How a towing operator follows up after a call so one-time motorists and businesses come back and refer others."
     },
     {
       "targetQuery": "brand positioning strategies to stand out in a crowded towing market",
@@ -2680,7 +2682,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can position its brand around specialties, response and trust so it is chosen over competitors."
+      "angle": "How a towing company defines what sets it apart (services, response, specialties, service area) and shows that consistently so callers and accounts choose it over competitors."
     },
     {
       "targetQuery": "how to rank higher on google maps for towing services 1",
@@ -2710,7 +2712,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How paid ads and organic search differ for a towing company in speed, durability and call type, and when to use each."
+      "angle": "How paid search and SEO each bring in towing calls and how an operator can decide where to put effort."
     },
     {
       "targetQuery": "roadside assistance dispatch systems how professional dispatching improves revenue and customer",
@@ -2755,7 +2757,8 @@
         ]
       },
       "status": "duplicate",
-      "reason": "same question as \"roadside assistance seo professional optimization techniques that increase organic traffic and lead\""
+      "angle": "How a towing company offering roadside assistance ranks higher in local search and turns that visibility into calls.",
+      "reason": "same question as \"roadside assistance seo how to rank higher and get more calls\""
     },
     {
       "targetQuery": "how to choose the best keywords for your towing company website",
@@ -2770,7 +2773,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Explains how to pick service and location keywords that match how motorists search for a tow and map them to pages on the site."
+      "angle": "Explains how a towing company picks service and area keywords that match how stranded motorists and commercial clients actually search."
     },
     {
       "targetQuery": "roadside assistance service expansion when to add mobile tire battery or fuel delivery",
@@ -2785,7 +2788,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing operator decides whether adding tire, battery or fuel delivery services will bring in more work and how to get found for them."
+      "angle": "When a towing company should add tire, battery or fuel delivery services to win more roadside calls, and how to signal those services to customers and motor clubs."
     },
     {
       "targetQuery": "from startup to success how to scale a roadside assistance and towing company business",
@@ -2800,7 +2803,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a growing towing and roadside company adds new sources of work, such as motor clubs, commercial accounts, police rotation and online search, as it scales."
+      "angle": "How a growing towing and roadside company adds new sources of work and call volume as it scales beyond its first trucks."
     },
     {
       "targetQuery": "safety protocols every roadside assistance company should follow in 2026",
@@ -2832,13 +2835,11 @@
         ]
       },
       "status": "candidate",
-      "angle": "Explains what local SEO is for a towing company and how ranking in local Google results turns into more inbound tow calls."
+      "angle": "Explains what local SEO means for a towing company and how ranking in local Google results turns into more inbound calls."
     },
     {
       "targetQuery": "google maps towing how to get more emergency calls",
-      "supportingQueries": [
-        "google maps marketing for towing companies turn local searches into daily service calls"
-      ],
+      "supportingQueries": [],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -2848,8 +2849,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "What makes a towing company appear in the Google Maps results for urgent tow searches and how it turns those views into calls."
+      "status": "duplicate",
+      "reason": "same question as \"google maps marketing for towing companies turn local searches into daily service calls\""
     },
     {
       "targetQuery": "the role of technology in modern towing businesses tools you can t ignore",
@@ -2864,7 +2865,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
     },
     {
       "targetQuery": "how to train your team for high pressure roadside assistance situations 1",
@@ -2915,8 +2916,7 @@
       "targetQuery": "how to rank your towing company higher on google maps",
       "supportingQueries": [
         "how to rank higher on google maps for towing services 1",
-        "how to improve your google maps ranking for towing services",
-        "how roadside assistance companies can rank number one on google maps"
+        "how to improve your google maps ranking for towing services"
       ],
       "source": "competitor",
       "evidence": {
@@ -2928,7 +2928,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Explains the factors behind Google Maps rankings for towing searches—proximity, profile completeness, reviews and relevance—and what an operator can do about each."
+      "angle": "What drives towing company rankings in the Google Maps pack and the practical steps to climb it."
     },
     {
       "targetQuery": "how to improve your google maps ranking for towing services",
@@ -2963,6 +2963,8 @@
     {
       "targetQuery": "roadside assistance seo how to rank higher and get more calls",
       "supportingQueries": [
+        "roadside assistance seo professional optimization techniques that increase organic traffic and l",
+        "roadside assistance seo professional optimization techniques that increase organic traffic and lead",
         "seo for roadside assistance"
       ],
       "source": "competitor",
@@ -2975,7 +2977,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company improves its search rankings for roadside assistance searches so more of those searches turn into calls."
+      "angle": "How a towing company offering roadside assistance ranks higher in local search and turns that visibility into calls."
     },
     {
       "targetQuery": "how to build a high converting website for your towing business",
@@ -2990,7 +2992,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Walks through the elements of a towing website that turn visitors into calls: click-to-call, service areas, services, trust signals and mobile speed."
+      "angle": "Walks through the elements of a towing website that turn visitors into calls: click-to-call, service area, services, trust signals and speed."
     },
     {
       "targetQuery": "roadside assistance business growth proven strategies to scale profitably across multiple cities",
@@ -3230,7 +3232,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Shows how a towing and roadside operator can ask for, collect and respond to Google reviews so more searchers choose them."
+      "angle": "Practical ways a towing or roadside operator can ask for, collect and respond to reviews so more customers choose them."
     },
     {
       "targetQuery": "towing marketing strategies 10 ways to get more customers",
@@ -3290,7 +3292,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a roadside assistance business can judge whether Google Ads fits its service area and call types, and how it can measure whether the calls pay off."
+      "angle": "How a roadside assistance business can decide whether Google Ads suits it and how to judge whether the campaigns are paying off."
     },
     {
       "targetQuery": "pricing strategies that maximize profit without losing customers in towing services",
@@ -3320,13 +3322,11 @@
         ]
       },
       "status": "candidate",
-      "angle": "Which marketing channels actually produce roadside assistance calls for a towing company and how to tell which ones are working."
+      "angle": "Which marketing channels actually produce roadside assistance calls for a towing company and how to judge them by the calls they bring."
     },
     {
       "targetQuery": "roadside assistance seo professional optimization techniques that increase organic traffic and lead",
-      "supportingQueries": [
-        "roadside assistance seo professional optimization techniques that increase organic traffic and l"
-      ],
+      "supportingQueries": [],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -3336,8 +3336,9 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "Specific on-site and local SEO techniques that raise organic traffic and leads for a towing company's roadside assistance services."
+      "status": "duplicate",
+      "angle": "How a towing company offering roadside assistance ranks higher in local search and turns that visibility into calls.",
+      "reason": "same question as \"roadside assistance seo how to rank higher and get more calls\""
     },
     {
       "targetQuery": "starting a roadside assistance company costs tools and strategies",
@@ -3356,7 +3357,9 @@
     },
     {
       "targetQuery": "google maps marketing for towing companies turn local searches into daily service calls",
-      "supportingQueries": [],
+      "supportingQueries": [
+        "google maps towing how to get more emergency calls"
+      ],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -3366,8 +3369,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"google maps towing how to get more emergency calls\""
+      "status": "candidate",
+      "angle": "How a towing company improves its visibility in Google Maps results and turns local map searches into calls."
     },
     {
       "targetQuery": "towing pay per calls leads",
@@ -3517,7 +3520,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing or roadside company gets calls that come only to it rather than shared leads, and the channels that produce them."
+      "angle": "What exclusive towing and roadside leads are, how they differ from shared leads, and how an operator can generate their own exclusive calls."
     },
     {
       "targetQuery": "roadside assistance lead generation in garden grove ca get more calls more jobs predictable dail",
@@ -3576,8 +3579,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"effective strategies for verified towing business leads\""
+      "status": "candidate",
+      "angle": "How a towing company can track where each call came from and confirm that leads it receives are genuinely exclusive."
     },
     {
       "targetQuery": "discover exclusive lead verification strategies for towing success",
@@ -3607,7 +3610,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Ways a towing company can generate more direct calls without relying on paid tow directory listings."
+      "angle": "Ways a towing company can bring in more direct calls without relying on paid directory or tow listing sites."
     },
     {
       "targetQuery": "why your towing google ads get clicks but not phone calls",
@@ -3651,8 +3654,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance lead generation in lancaster ca the key to growing your towing business",
@@ -3711,8 +3714,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in detroit mi",
@@ -3726,8 +3729,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance lead generation in hayward ca get more calls more jobs predictable daily rev",
@@ -3756,8 +3759,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "master exclusive lead verification methods for towing",
@@ -3996,8 +3999,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in chicago il",
@@ -4011,8 +4014,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in nashville tn",
@@ -4056,8 +4059,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "ensuring high quality towing leads for growth towing lead verification tips",
@@ -4101,8 +4104,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in louisville ky",
@@ -4166,18 +4169,7 @@
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in albuquerque nm",
-      "supportingQueries": [
-        "how a roadside company added 40 extra calls monthly in denver co",
-        "how a roadside company added 40 extra calls monthly in baltimore md",
-        "how a roadside company added 40 extra calls monthly in detroit mi",
-        "how a roadside company added 40 extra calls monthly in boston ma",
-        "how a roadside company added 40 extra calls monthly in atlanta ga",
-        "how a roadside company added 40 extra calls monthly in chicago il",
-        "how a roadside company added 40 extra calls monthly in dallas tx",
-        "how a roadside company added 40 extra calls monthly in austin tx",
-        "how a roadside company added 40 extra calls monthly in charlotte nc",
-        "how a roadside company added 40 extra calls monthly in columbus oh"
-      ],
+      "supportingQueries": [],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -4187,8 +4179,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "A worked example of the local visibility steps a roadside company takes to raise its monthly call volume in its market."
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance lead generation in bridgeport ct get more calls more jobs predictable daily",
@@ -4208,7 +4200,6 @@
     {
       "targetQuery": "effective strategies for verified towing business leads",
       "supportingQueries": [
-        "exclusive towing lead verification techniques and exclusive lead tracking methods",
         "discover exclusive lead verification strategies for towing success",
         "enhance your towing business with verified leads towing business growth ideas",
         "enhance towing services with verified leads unlock towing lead verification advantages",
@@ -4225,7 +4216,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing operator checks whether bought or referred leads are genuine and worth taking, and tracks which lead sources actually turn into jobs."
+      "angle": "How a towing operator can judge whether incoming leads are real, exclusive and worth taking, and how to check lead quality before relying on a source."
     },
     {
       "targetQuery": "how to optimize a google business profile for a towing company",
@@ -4242,7 +4233,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Walks a towing operator through setting up categories, service areas, hours, photos and reviews on its Google Business Profile."
+      "angle": "Step-by-step setup of a towing company's Google Business Profile: categories, service area, hours, photos, services and reviews."
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in charlotte nc",
@@ -4256,8 +4247,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance lead generation in fort collins co get more calls more jobs steady revenue e",
@@ -4361,8 +4352,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how to rank your towing company higher on google maps\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "how a roadside company added 40 extra calls monthly in oklahoma city ok",
@@ -4511,8 +4502,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how a roadside company added 40 extra calls monthly in albuquerque nm\""
+      "status": "excluded",
+      "reason": "a page CLAUDE.md records as rejected, deferred or pulled (judged by the classifier)"
     },
     {
       "targetQuery": "roadside assistance lead generation in charleston sc get more calls more jobs predictable daily",
@@ -4639,8 +4630,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "An overview of the advertising channels open to a towing company and how to choose and measure them."
+      "status": "excluded",
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
     },
     {
       "targetQuery": "towing contracts",
@@ -4707,9 +4698,7 @@
       "supportingQueries": [
         "how to get towing leads",
         "how small businesses can win more roadside and towing leads",
-        "how to generate effective towing leads a practical guide",
-        "how to get towing customers",
-        "how to get more towing calls"
+        "how to generate effective towing leads a practical guide"
       ],
       "source": "competitor",
       "evidence": {
@@ -4721,7 +4710,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Lays out the main sources of towing calls (search, maps, motor clubs, police rotation, commercial accounts) and how to work each one."
+      "angle": "Maps the main sources of towing work and the practical steps to generate leads from each one."
     },
     {
       "targetQuery": "towing service leads",
@@ -4811,7 +4800,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "insurance, tax or financing question (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "cybersecurity best practices for towing businesses",
@@ -5080,8 +5069,8 @@
           }
         ]
       },
-      "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "status": "candidate",
+      "angle": "Which payment options motorists expect from a tow company and how offering them helps a company get chosen and paid quickly."
     },
     {
       "targetQuery": "tow pros how to plan next year now to build a strong profitable business in the new year",
@@ -5235,7 +5224,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How police and municipal rotation lists work as a source of tows and what an operator does to get on and stay on one."
+      "angle": "How police and agency tow rotation lists work as a source of calls and what an operator does to get on them and stay on them."
     },
     {
       "targetQuery": "impound management",
@@ -5250,7 +5239,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
     },
     {
       "targetQuery": "private tow intake",
@@ -5280,7 +5269,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "depends on rates, pay, prices or statistics we do not publish (judged by the classifier)"
     },
     {
       "targetQuery": "all about tow business with jeff poquette",
@@ -5430,7 +5419,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "premier towing solutions",
@@ -5445,7 +5434,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "commercial or navigational query: a vendor, a product, a brand or our own service pages (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "texas towing",
@@ -5580,7 +5569,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "What motorists expect around payment at the roadside and how meeting those expectations affects whether a towing company gets chosen and reviewed well."
+      "angle": "What motorists expect at the moment of payment, such as clear pricing and card or digital payment, and how meeting those expectations helps a towing company get chosen and reviewed well."
     },
     {
       "targetQuery": "towing and recovery management summit 2026",
@@ -5970,7 +5959,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "not about running a towing or roadside business (judged by the classifier)"
+      "reason": "consumer query: a motorist who needs a tow, not an operator (judged by the classifier)"
     },
     {
       "targetQuery": "worm gear winch package",
@@ -6915,7 +6904,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company gets onto police rotation lists and wins private property impound accounts, including who to approach and what they expect."
+      "angle": "How a towing company pursues police rotation and private property towing accounts and what makes it the company chosen."
     },
     {
       "targetQuery": "handling difficult customers in the towing business",
@@ -6960,7 +6949,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Explains how to approach police departments and private property owners for rotation and impound or private-property towing work and what makes a company the chosen one."
+      "angle": "How towing operators approach police departments and private property owners to win nonconsensual towing accounts."
     },
     {
       "targetQuery": "how to get tow truck business insurance",
@@ -6992,7 +6981,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Compares the main contract work sources for a towing company—police rotations, motor clubs and commercial accounts—and how to win each."
+      "angle": "Compares the contract-based sources of towing work, police rotations, motor clubs and commercial accounts, and how to pursue each."
     },
     {
       "targetQuery": "insurance cost for tow truck business",
@@ -7382,7 +7371,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a heavy-duty tow and repair business sets up and uses a Facebook page so fleets and local customers find and trust it."
+      "angle": "How to set up and use a Facebook page so a heavy-duty towing and repair business gets found and contacted."
     },
     {
       "targetQuery": "your online marketing toolkit designed for your heavy duty repair and tow business",
@@ -7412,7 +7401,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "roadsyncs money saving toolkit for repair and tow businesses",
@@ -7682,7 +7671,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "towing pay per click",
@@ -7810,7 +7799,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How to use Facebook ads for a towing company, which audiences and offers make sense, and where paid social fits against search."
+      "angle": "How a towing company can use paid Facebook ads, what they suit (such as awareness and account work rather than emergency calls), and how to measure the results."
     },
     {
       "targetQuery": "google ads for towing companies",
@@ -7829,7 +7818,7 @@
         ]
       },
       "status": "duplicate",
-      "angle": "How to set up and run Google Ads for towing.",
+      "angle": "How a towing company sets up and manages Google Ads campaigns and tracks which calls become jobs.",
       "reason": "same question as \"how to run google ads for a towing company\""
     },
     {
@@ -7845,6 +7834,7 @@
         ]
       },
       "status": "duplicate",
+      "angle": "How a towing company offering roadside assistance ranks higher in local search and turns that visibility into calls.",
       "reason": "same question as \"roadside assistance seo how to rank higher and get more calls\""
     },
     {
@@ -7905,7 +7895,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "The main places towing work comes from and how an operator builds a steady flow of calls from each of them."
+      "angle": "The main ways a towing company can generate its own calls and accounts, from search and maps to commercial and police work."
     },
     {
       "targetQuery": "info 8696363 rules owning tow company massachusetts",
@@ -8052,7 +8042,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can add roadside assistance as a service line and where that roadside work comes from."
+      "angle": "How a towing company adds roadside assistance services (jump starts, lockouts, tire changes, fuel delivery) and finds the motor club, fleet and retail work that comes with them."
     },
     {
       "targetQuery": "buying a towing business for sale what to check",
@@ -8097,7 +8087,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "legal, regulatory or licensing question (judged by the classifier)"
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "flatbed vs wheel lift which tow truck should you buy in 2026",
@@ -8142,7 +8132,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Describes how police rotation lists generally work and the steps a new tow company takes to apply and stay on them, pointing to local requirements without interpreting law."
+      "angle": "The general process a new towing company follows to apply for and stay on police rotation lists, and what agencies typically look at."
     },
     {
       "targetQuery": "illinois tow truck insurance requirements",
@@ -8206,7 +8196,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can turn people it first serves through motor club calls into repeat direct customers."
+      "angle": "How a towing company can turn motorists it meets on motor club jobs into customers who call it directly."
     },
     {
       "targetQuery": "motor club towing programs compared agero allstate honk",
@@ -8236,7 +8226,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Whether and how a new towing company should start taking motor club work, and what to expect at first."
+      "angle": "How a new towing company approaches motor clubs as a first source of work and what to expect when starting out."
     },
     {
       "targetQuery": "pricing tows hook fees mileage market rates",
@@ -8266,7 +8256,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company finds, pitches and wins private property towing contracts with apartment complexes and their managers."
+      "angle": "How a towing company finds and wins private property towing accounts with apartment complexes and property managers."
     },
     {
       "targetQuery": "roadside assistance only without tow truck",
@@ -8311,7 +8301,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How to choose a name and branding that make a towing company memorable and easy to find and choose."
+      "angle": "How to choose a towing company name and branding that motorists remember, find in search and trust when they need a tow."
     },
     {
       "targetQuery": "tow truck business plan",
@@ -8325,8 +8315,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "How to plan the sales side of a new towing business: target work types, accounts and marketing channels."
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "tow truck cost wrecker wheel lift flatbed prices",
@@ -8355,8 +8345,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "How a driver going independent lines up first customers, accounts and visibility for a new towing company."
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "tow truck fuel maintenance budgets",
@@ -8371,7 +8361,7 @@
         ]
       },
       "status": "excluded",
-      "reason": "depends on rates, pay, prices or statistics we do not publish (judged by the classifier)"
+      "reason": "insurance, tax or financing question (judged by the classifier)"
     },
     {
       "targetQuery": "tow truck insurance for new operators",
@@ -8475,8 +8465,8 @@
           }
         ]
       },
-      "status": "candidate",
-      "angle": "An overview of where a tow truck business gets its work and how a new operator builds a steady call volume."
+      "status": "excluded",
+      "reason": "not about running a towing or roadside business (judged by the classifier)"
     },
     {
       "targetQuery": "motor club portals explained",
@@ -8491,7 +8481,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How motor club provider portals work for receiving, accepting and managing dispatched jobs."
+      "angle": "What motor club provider portals are, how jobs are offered through them and how operators use them to win calls."
     },
     {
       "targetQuery": "tow truck dispatch outsourcing complete guide",
@@ -8731,7 +8721,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "What good roadside dispatch looks like from the point of view of motor clubs, fleets and callers who decide whether to keep sending work, and how an operator can measure it."
+      "angle": "What fast, responsive dispatch looks like from the caller's and motor club's side, and how it decides whether a towing company wins and keeps roadside calls."
     },
     {
       "targetQuery": "tow truck answering service cost",
@@ -9110,7 +9100,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How to set up and optimise a Google Business Profile for towing: categories, service areas, photos, posts and reviews."
+      "angle": "How a towing company sets up and optimizes its Google Business Profile (categories, service areas, photos, reviews) to rank and win calls in the map results."
     },
     {
       "targetQuery": "google reviews for towing companies",
@@ -9125,7 +9115,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company asks for, earns and responds to Google reviews so stranded motorists choose it over competitors."
+      "angle": "How a towing company earns more Google reviews, responds to them, and uses them to get chosen."
     },
     {
       "targetQuery": "how to get towing customers",
@@ -9140,7 +9130,7 @@
         ]
       },
       "status": "duplicate",
-      "reason": "same question as \"how to generate leads for your towing company\""
+      "reason": "same question as \"how to get more towing calls\""
     },
     {
       "targetQuery": "negative reviews for towing companies",
@@ -9170,7 +9160,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company chooses which search terms and negative keywords to target so its ads reach people who need a tow now."
+      "angle": "How to choose and organise keywords and negative keywords for towing Google Ads campaigns."
     },
     {
       "targetQuery": "towing ad copy examples",
@@ -9185,7 +9175,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Examples and principles for writing towing ads that get a stranded motorist to call."
+      "angle": "Examples of ad copy for towing search and local ads and the reasons each one gets a stranded motorist to call."
     },
     {
       "targetQuery": "towing leads cost",
@@ -9217,7 +9207,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How Google Local Services Ads work for towing companies and how to set them up, get verified and win calls from them."
+      "angle": "How Google Local Services Ads work for towing companies, how leads come in and how to judge whether they are worth it."
     },
     {
       "targetQuery": "email marketing for towing companies",
@@ -9232,7 +9222,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can use email to stay in front of commercial accounts, past customers and referral partners so they call it again."
+      "angle": "How a towing company can use email to stay in front of commercial accounts and past customers and turn that into repeat work."
     },
     {
       "targetQuery": "text message marketing for towing companies",
@@ -9247,7 +9237,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can use texts to follow up with past customers and accounts and bring in repeat work."
+      "angle": "How a towing company can use text messages to follow up with customers, collect reviews and keep commercial accounts calling back."
     },
     {
       "targetQuery": "social media for towing companies",
@@ -9262,7 +9252,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Which social channels matter for a towing company, what to post, and how it helps win fleet, commercial and retail calls."
+      "angle": "How a towing company can use social media to stay visible, build trust locally and win commercial and repeat work."
     },
     {
       "targetQuery": "towing marketing calendar",
@@ -9292,7 +9282,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company improves its visibility in local search and map results across the areas it serves."
+      "angle": "How local search works for towing companies and what an operator can do to show up in maps and local results."
     },
     {
       "targetQuery": "website for towing companies",
@@ -9322,7 +9312,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How towing companies show up in AI search answers and assistants, and what affects whether they get recommended."
+      "angle": "How AI assistants and AI search results pick which towing companies to recommend, and what an operator can do to be included."
     },
     {
       "targetQuery": "towing seo guide",
@@ -9517,11 +9507,13 @@
         ]
       },
       "status": "candidate",
-      "angle": "How missed calls lose towing jobs and the practical ways an operator can track and recover them."
+      "angle": "How unanswered calls lose towing jobs and how an operator can track and reduce missed calls."
     },
     {
       "targetQuery": "how to get more towing calls",
-      "supportingQueries": [],
+      "supportingQueries": [
+        "how to get towing customers"
+      ],
       "source": "competitor",
       "evidence": {
         "competitors": [
@@ -9531,8 +9523,8 @@
           }
         ]
       },
-      "status": "duplicate",
-      "reason": "same question as \"how to generate leads for your towing company\""
+      "status": "candidate",
+      "angle": "Practical ways a towing company increases inbound call volume across Google, referrals, accounts and repeat customers."
     },
     {
       "targetQuery": "towing seo how towing companies rank on google",
@@ -9577,7 +9569,7 @@
         ]
       },
       "status": "duplicate",
-      "angle": "How towing companies can use Google Local Services Ads in 2026.",
+      "angle": "How Google Local Services Ads work for towing companies today and how to judge them.",
       "reason": "same question as \"local services ads for towing companies\""
     },
     {
@@ -9610,7 +9602,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "Practical SEO steps a towing company can take on its website and listings to show up when motorists search for a tow."
+      "angle": "Practical SEO steps a towing company can take on its website and listings to show up in local searches and get more calls."
     },
     {
       "targetQuery": "seo for towing services and tow truck operators",
@@ -9657,7 +9649,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company sets up and maintains its Google Business Profile, covering categories, service area, hours, photos and reviews, so it shows up for nearby tow searches."
+      "angle": "How a towing company sets up and optimises its Google Business Profile, including categories, service area, hours, photos and reviews."
     },
     {
       "targetQuery": "how to tow an automatic car safely",
@@ -10182,7 +10174,7 @@
         ]
       },
       "status": "candidate",
-      "angle": "How a towing company can join motor club and roadside networks as a provider and what those networks look for."
+      "angle": "How a towing company signs up as a service provider with motor clubs and roadside networks, and how to decide which provider networks are worth joining."
     },
     {
       "targetQuery": "ai agency for towing businesses in houston",
