@@ -90,6 +90,12 @@ const HUB_LINKS: SectionLinkMap = {
       href: guide('police-tow-rotation'),
       id: 'pillar-to-police-tow-rotation',
     },
+    {
+      lead: 'Where a city awards the work by bid instead, seven cities\' own solicitations are read side by side in',
+      anchor: 'our guide to bidding on municipal towing contracts',
+      href: guide('municipal-towing-contracts'),
+      id: 'pillar-to-municipal-towing-contracts',
+    },
   ],
   'motor-club': [
     {

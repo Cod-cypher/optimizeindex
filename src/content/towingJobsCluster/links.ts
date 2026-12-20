@@ -173,6 +173,22 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
       },
     ],
   },
+  'municipal-towing-contracts': {
+    'contract-or-rotation': [
+      {
+        lead: 'Getting onto a patrol list in the first place, state by state, is in',
+        anchor: 'our guide to police tow rotation',
+        href: guide('police-tow-rotation'),
+      },
+    ],
+    'where-search-fits': [
+      {
+        lead: 'City work set against the channels where you write the price is in',
+        anchor: 'our guide to where towing work comes from',
+        href: TOWING_JOBS_PATH,
+      },
+    ],
+  },
   'heavy-duty-towing-accounts': {
     'who-buys': [
       {
