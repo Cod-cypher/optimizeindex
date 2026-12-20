@@ -1,0 +1,163 @@
+{
+  "slug": "repossession-towing-contracts",
+  "h1": "How to Get Repossession Towing Contracts",
+  "description": "Who hands out repo work, whether to run the agency or tow for one, what a lender or forwarder checks, how recoveries are paid, and what varies by state.",
+  "lede": "Repossession contracts come from lenders, usually through the recovery agencies and forwarding companies that manage their assignments. To get them, first decide whether you will run the agency yourself or tow and store for an agency that does. Then meet the client's licence, insurance and compliance checks, and document every assignment to the client's standard. Whether your state requires a separate repossession licence varies. Your state answers that question, not a client or a vendor.",
+  "llmsSummary": "A guide for towing operators on getting repossession work: who assigns it (lenders, forwarding companies, recovery agencies), whether to run the agency or tow for one, what a client checks before assigning, what each recovery must document, and how fee schedules and payment terms work. It states no repossession law, licence requirement, fee or rate, says these vary by state and client, and says OptimizeIndex does not broker repo accounts or sell leads.",
+  "sections": [
+    {
+      "id": "who-assigns",
+      "question": "Who actually hands out repossession work?",
+      "answer": "The lender owns the decision but rarely makes it car by car. Banks, credit unions, finance companies and buy-here-pay-here dealers either assign recoveries to a repossession agency directly or pass their portfolio to a forwarding company. The forwarder places each assignment with an agency it has approved for that area. The agency then recovers with its own trucks or hires a towing company.",
+      "detail": [
+        "That gives three layers, and each buys something different. The lender wants the collateral back without a complaint attached to its name. The forwarder wants agencies that close assignments, update on time and survive its audits. The agency wants trucks, drivers and storage where it cannot reach or cannot keep up.",
+        "Work out which layer you are approaching before you prepare anything. Each one checks different things and pays on different terms. A small local lender or a buy-here-pay-here dealer may deal with you directly. Larger lenders generally work through forwarders and their approved agency networks. A towing company those networks have not approved will not get the work by phoning the lender."
+      ],
+      "links": []
+    },
+    {
+      "id": "agency-or-subcontract",
+      "question": "Run the agency, or tow for one?",
+      "answer": "Decide this first. Running the agency means you hold the client relationship, carry the compliance obligations and answer for every recovery. Towing for an agency means the agency holds the client and any licence the work needs, and you supply trucks, drivers, storage or all three. The second pays less per job, but it is a much smaller first step.",
+      "detail": [
+        "**Running the agency.** You accept assignments, usually through the client's or forwarder's own system. You locate vehicles, recover them, update the file, inventory personal property, store the car and move it to auction or back to the lender. You also sit through the client's audits. That is an office job as much as a truck job, and the trucks are the easy part.",
+        "**Towing for an agency.** The agency still answers to its client for everything your driver does, so expect it to check you the way a client would. It will look at your insurance, your drivers, your lot and how your paperwork reads. The upside is that you learn the work on someone else's account before you put your own name on one.",
+        "**A narrower start.** Some towing companies begin with the jobs that carry the least friction. These include voluntary surrenders, where the owner hands the car over, and transport of vehicles already recovered to an auction or a lender's lot. Those jobs show an agency or a local lender how you document and deliver before you take an involuntary recovery at night."
+      ],
+      "links": []
+    },
+    {
+      "id": "before-assignment",
+      "question": "What you need before anyone assigns you a car",
+      "answer": "Four things, all checked before the first assignment. You need any licence your state requires for repossession, the insurance the client's agreement names, and a secure lot where recovered vehicles and their contents can be held. You also need the trucks and night hours the work actually runs on. None of these can be arranged after approval, because approval depends on them.",
+      "detail": [
+        "**Licence.** Whether your state requires a separate repossession licence, who it applies to and which office issues it all vary by state. A towing licence may not cover repossession, and a repossession licence may not cover towing. Ask your state's licensing office whether a requirement applies, and whether it covers the company, the individual drivers or both. Check any city or county licence too. Have an attorney who knows your state confirm the answer before you take an assignment.",
+        "**Insurance.** The client's agreement names the coverages and limits it wants, and it will expect certificates naming it. A policy written for consensual towing may not treat repossession the same way. Ask your broker in writing whether repossession is covered. Ask specifically about the vehicle on the hook, vehicles in storage and personal property left inside them.",
+        "**Storage.** Recovered cars are held for the lender, sometimes for a while, and the contents belong to the borrower. A client will want a lot that is fenced, secured, lit and preferably on camera, and it may inspect it. You also need somewhere separate to hold and log personal property.",
+        "**Trucks and hours.** Many recoveries happen at night or early in the morning, when the vehicle is at home. A self-loading wheel-lift truck suits a quick pickup from a driveway or a kerb. A flatbed is still needed for vehicles the manufacturer says must not be towed on their wheels, and for damaged ones.",
+        "**Training.** Some lenders and forwarders require agents and drivers to complete a compliance training or certification they name, and to renew it. Ask each client which one, if any, it requires before you apply, so you are not approved on condition of something you have not done."
+      ],
+      "links": []
+    },
+    {
+      "id": "finding-clients",
+      "question": "How do you find and approach repossession clients?",
+      "answer": "Start local and direct, where a decision-maker can meet you. That means buy-here-pay-here dealers, independent finance companies and credit unions in your area, and the repossession agencies already working it. Ask what happens today when an assignment near you sits unrecovered. Then offer to take one defined kind of job on trial rather than asking for all of it.",
+      "detail": [
+        "At a buy-here-pay-here dealer, the person who owns the problem is whoever runs collections, often the owner. At a credit union, it is the collections or loss-mitigation department. At an agency, it is the owner, who may need coverage in towns it cannot reach quickly, overflow on a busy week, storage, or transport to auction.",
+        "Forwarders have their own vendor approval process and a document list. Expect an application, a request for licences and certificates, a check of your lot, and a period in which your work is watched closely. Approval is permission to receive assignments, not a promise of any number of them.",
+        "Bring something concrete to every first meeting. That means a current insurance certificate, any licence your state requires, photographs of your lot, and a sample of the condition report and property inventory you would send back. Your dispatch history helps as well. It shows which dealers you already deliver to, and whether your yard already handles non-consensual work and releases without trouble."
+      ],
+      "links": [
+        {
+          "lead": "Where the dealer is one you already tow for on the service side, who decides there and how that work is billed is covered in",
+          "anchor": "dealership loaner towing work",
+          "href": "/towing-jobs/dealership-loaner-towing"
+        }
+      ]
+    },
+    {
+      "id": "the-recovery",
+      "question": "What a client expects on every recovery",
+      "answer": "A recovery done lawfully, quietly and documented from start to finish. That means updates in the client's system within the window it sets, a condition report with photographs at pickup, and an inventory of personal property. The car goes only where the client instructs, and the file must be one an auditor can follow line by line. An agency that cannot produce the file risks losing the account.",
+      "detail": [
+        "**Check the assignment is still open.** Borrowers pay, lenders place holds and assignments get cancelled, sometimes after you have started work. Confirm the assignment is still active, and that the VIN matches, immediately before the hook goes on. A recovery made on a cancelled assignment is your problem, not the lender's.",
+        "**Conduct at the scene.** State law sets what an agent may do when an owner objects and whether police must be told about a recovery, and when. The rules differ by state, so get them from an attorney who knows yours. Then write them into your driver instructions and train every driver on them. Ask each client for its own policy on disengaging from a confrontation, and follow the stricter of the two.",
+        "**Personal property.** Photograph and list everything in the vehicle, store it separately, and release it only under the process the client and your state set. Notice and holding periods vary, so do not assume one.",
+        "**Updates.** Forwarders and lenders track how promptly and how often their agents update, as well as how many assignments they close. A recovery that happened but was not reported reads, on their screen, the same as one that did not happen."
+      ],
+      "links": [
+        {
+          "lead": "A repossession is a different legal act from a private-property tow, but declining a doubtful job and keeping the record work the same way. The property side is in",
+          "anchor": "getting private property towing contracts",
+          "href": "/towing-jobs/private-property-towing-contracts"
+        }
+      ]
+    },
+    {
+      "id": "the-money",
+      "question": "How repossession work is paid",
+      "answer": "By a fee schedule the client or forwarder sets, not you, invoiced after the work is done. Expect separate lines for an involuntary recovery, a voluntary surrender, a close-out where the car was not recovered, storage, keys and transport. Payment comes on terms, often through the forwarder, so you are financing each job until the invoice clears.",
+      "detail": [
+        "We are not going to quote a figure. Each client publishes its own schedule, the schedules differ, and the one in front of you is the only one that matters.",
+        "Read it for the lines that decide whether the work pays. Look at what counts as a recovery, and what you are paid when an assignment is cancelled after you have worked it. Check who pays storage and for how many days, whether locating work is paid at all, and how long payment takes. Whether you may charge the owner anything at redemption, and how much, is set by state law and the client's agreement, so check both rather than assume.",
+        "Judge the work the way you would any rate somebody else sets: on what a truck and driver earn per hour across the whole job. That includes the nights a vehicle is not where the file says it is."
+      ],
+      "links": [
+        {
+          "lead": "Carrying invoices on account, and the cash-flow strain that comes with it, works the same way as any account and is covered in",
+          "anchor": "getting commercial towing accounts",
+          "href": "/towing-jobs/commercial-towing-accounts"
+        },
+        {
+          "lead": "For a way to judge work priced on someone else's schedule by profit rather than by a full board, see",
+          "anchor": "whether motor club work is worth it",
+          "href": "/towing-jobs/motor-club-towing"
+        }
+      ]
+    },
+    {
+      "id": "search-and-us",
+      "question": "Where search fits, and what OptimizeIndex does here",
+      "answer": "Not in the award. A lender, forwarder or agency approves you on paperwork, coverage and your record. Search matters when one of them looks you up before approving you, and when an owner whose car you recovered searches your name to get belongings back. We work on those two moments. We do not broker repossession accounts, place operators with forwarders or sell repo work as leads.",
+      "detail": [
+        "The owner's call is the one most yards handle badly. The caller is upset and wants to know where the car and its contents are and how to collect them. A business that answers, gives the release process plainly and does not argue saves its client a complaint. We can set up an AI voice agent that answers those calls, takes the details and hands them to whoever handles releases. The release itself stays your decision and your process.",
+        "{{service:gmb}} keeps the business a client finds when it checks you accurate, with the hours and phone details you actually run. It does not make a forwarder approve you.",
+        "Lead generation and dispatch are both in development at OptimizeIndex and are not for sale. If repossession assignments are what you want to buy, we are the wrong company to call."
+      ],
+      "links": [
+        {
+          "lead": "If someone offers to sell you repossession assignments by the job, the questions to put to them are in",
+          "anchor": "whether paid towing leads are worth buying",
+          "href": "/towing-jobs/paid-towing-leads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a repossession licence as well as my towing licence?",
+      "answer": "It depends on your state, and the answer can differ for the company and for individual drivers. Ask your state's licensing office whether a repossession requirement applies to you, and check any city or county licence too. Have an attorney who knows your state confirm it before you accept an assignment."
+    },
+    {
+      "question": "Will my towing insurance cover repossessions?",
+      "answer": "Not necessarily. A policy written for consensual towing may treat repossession differently. Ask your broker in writing whether repossession is covered, including the vehicle on the hook, vehicles in storage and personal property inside them, and compare the answer with the coverages each client's agreement names."
+    },
+    {
+      "question": "Can I start with voluntary surrenders and transports only?",
+      "answer": "You can offer that, and it is a sensible first step. An agency or a local lender may well need someone to collect cars that owners hand over, or to move recovered vehicles to auction. Those jobs let a client see how you document and deliver before trusting you with involuntary recoveries."
+    },
+    {
+      "question": "When can I release a recovered car back to the owner?",
+      "answer": "Only when the client tells you to. The car is held for the lender, and releasing it without that instruction puts the account at risk. Personal property is different: inventory it and release it under the process the client and your state set."
+    },
+    {
+      "question": "Does approval by a forwarder mean steady work?",
+      "answer": "No. Approval lets you receive assignments; it does not promise any number of them. Ask how many open assignments it typically has in your area and how its agencies are measured, then judge the account on what actually arrives."
+    }
+  ],
+  "sourceIds": [],
+  "serviceIds": [
+    "gmb"
+  ],
+  "inboundLinks": [
+    {
+      "from": "/towing-jobs/commercial-towing-accounts",
+      "sectionId": "who-buys",
+      "lead": "Lenders buy towing too, usually through recovery agencies and forwarding companies, and on terms of their own. That is covered in",
+      "anchor": "how to get repossession towing contracts"
+    },
+    {
+      "from": "/towing-jobs/private-property-towing-contracts",
+      "sectionId": "what-it-obliges",
+      "lead": "Repossession is another kind of work where the vehicle's owner never contracted with you. How it is assigned and kept is set out in",
+      "anchor": "how to get repossession towing contracts"
+    }
+  ],
+  "published": "2026-12-20T06:31:00+00:00",
+  "updated": "2026-12-20T06:31:00+00:00",
+  "targetQuery": "how to get repossession towing contracts",
+  "supportingQueries": [],
+  "topicSource": "manual list",
+  "evidence": {}
+}
