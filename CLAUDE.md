@@ -320,9 +320,13 @@ Missouri, Texas and Illinois, followed from copies the owner saved in a browser,
 those sites refuse this machine. Colorado, Oklahoma, New York, Ohio and Virginia were tried
 and not confirmed; what blocked each is in `CONTENT_GAPS`. **One
 page, not a page per state:** a competitor already runs templated per-state rotation pages
-and the state-specific searches are filled by each agency's own document. Past about a
-dozen states, restructure this page before adding more; split a state out only when Search
-Console shows queries naming it and its rules are deep enough to earn the URL.
+and the state-specific searches are filled by each agency's own document. The page is laid
+out by state: a side-by-side section, then one section per state with "getting on" and
+"staying on". A new state gets a section and a line in the side-by-side, and only the list,
+the application, the catch, the response rule and the way off; insurance minimums, storage
+sizes and truck classes stay in the source's `supports` text, not on the page. Split a state
+out only when Search Console shows queries naming it and its rules are deep enough to earn
+the URL.
 
 0. **AI answering service page** (`/towing-companies/ai-answering-service`) — written
    2026-10-22 against the pre-2026-10-12 page structure, pulled 2026-10-23 by the owner
