@@ -56,6 +56,13 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
     ],
   },
   'towing-near-me-searches': {
+    'site-structure': [
+      {
+        lead: 'Building a site to that structure, with the profile work beside it, is what we describe on',
+        anchor: 'our towing SEO and AI search services page',
+        href: TOWING_BASE,
+      },
+    ],
     'query-by-query': [
       {
         lead: 'The configuration that decides the map-pack searches is walked through in',
@@ -112,6 +119,13 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
     ],
   },
   'google-business-profile-suspended': {
+    'what-makes-it-worse': [
+      {
+        lead: 'Keeping a towing profile and its website inside Google\'s rules from the start is part of the work on',
+        anchor: 'our page on SEO for towing services',
+        href: TOWING_BASE,
+      },
+    ],
     'which-rule': [
       {
         lead: 'One profile per location, and what to do instead of a second listing, is set out in',
@@ -148,6 +162,11 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
         anchor: 'our guide to where towing work comes from',
         href: TOWING_JOBS_PATH,
       },
+      {
+        lead: 'For the work that does arrive through search, what we build for a towing company is described on',
+        anchor: 'our towing company SEO overview',
+        href: TOWING_BASE,
+      },
     ],
   },
   'police-tow-rotation': {
@@ -171,6 +190,11 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
         anchor: 'our guide to where towing work comes from',
         href: TOWING_JOBS_PATH,
       },
+      {
+        lead: 'The search and Maps work we do for towing companies, none of which a rotation seat depends on, is set out on',
+        anchor: 'our towing SEO agency page',
+        href: TOWING_BASE,
+      },
     ],
   },
   'municipal-towing-contracts': {
@@ -186,6 +210,11 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
         lead: 'City work set against the channels where you write the price is in',
         anchor: 'our guide to where towing work comes from',
         href: TOWING_JOBS_PATH,
+      },
+      {
+        lead: 'The part a bid cannot do for you, being found by the people who call a tow themselves, is covered on',
+        anchor: 'our local SEO for towing companies page',
+        href: TOWING_BASE,
       },
     ],
   },
@@ -232,6 +261,11 @@ export const CHILD_LINKS: Record<string, SectionLinkMap> = {
         lead: 'Building the side that arrives on your own number is covered in',
         anchor: 'the step-by-step setup for direct calls',
         href: guide('more-direct-towing-calls'),
+      },
+      {
+        lead: 'If you would rather have that side built and measured for you, what we do and do not do is on',
+        anchor: 'our SEO services for towing companies',
+        href: TOWING_BASE,
       },
     ],
   },

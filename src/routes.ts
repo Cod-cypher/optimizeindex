@@ -620,13 +620,19 @@ export const ROUTES: RouteMeta[] = [
   },
   {
     path: '/quote',
-    title: 'Free SEO Quote & AI Search Proposal | OptimizeIndex',
+    // Search Console (28 days to 2026-12-23) shows this page at positions 16 to
+    // 19 for "free seo quote" and "search engine optimization quote". The title
+    // keeps the first phrase and adds the second's words; the description
+    // carries the second phrase whole. "What we would measure" replaced
+    // "expected impact": the proposal contains no forecast (see QUOTE_FAQS).
+    title: 'Free SEO Quote: Search Engine Optimization | OptimizeIndex',
     description:
-      'Get a free SEO and AI search quote: tell us your goal and get a proposal with scope, timeline and expected impact. No contracts, 15-day money-back guarantee.',
+      'Request a free SEO quote: a written search engine optimization quote with scope, timeline and what we would measure. No contracts, 15-day money-back guarantee.',
     priority: 0.9,
-    // aaca486 added the quote FAQs and is the last change to this view.
+    // aaca486 added the quote FAQs; the title, description and the line under
+    // the heading changed on 2026-12-25.
     published: '2026-07-15T03:42:23+05:00',
-    updated: '2026-10-12T02:34:42+05:00',
+    updated: '2026-12-25T09:30:00+05:00',
     // No BreadcrumbList: a single-level page with no visible trail.
     jsonLd: [faqPage(QUOTE_FAQS)],
   },

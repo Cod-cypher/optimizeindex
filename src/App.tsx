@@ -1962,7 +1962,7 @@ export default function App() {
                     A free AI search proposal for a business missing <span className="font-serif-accent italic text-lime bg-ink px-2.5 py-0.5 rounded-sm shadow-hard inline-block -rotate-1">revenue</span>
                   </h1>
                   <p className="font-sans text-cream/75 mt-4 leading-relaxed text-sm xl:text-base">
-                    Request a custom strategy from the team behind the numbers on this site.
+                    Request a free SEO quote: a written search engine optimization proposal built around your goal, from the team behind the numbers on this site.
                   </p>
 
                   {/* What happens next — compact so the form stays centred */}
