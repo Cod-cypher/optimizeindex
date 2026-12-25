@@ -324,7 +324,9 @@ and the state-specific searches are filled by each agency's own document. The pa
 out by state: a side-by-side section, then one section per state with "getting on" and
 "staying on". A new state gets a section and a line in the side-by-side, and only the list,
 the application, the catch, the response rule and the way off; insurance minimums, storage
-sizes and truck classes stay in the source's `supports` text, not on the page. Split a state
+sizes and truck classes are left to the agency's own document. **A source's `supports` text
+is printed on the page** under Sources (`towingShared.tsx`), so write it as what the page
+states, not as everything the document says; long ones once tripled this page's length. Split a state
 out only when Search Console shows queries naming it and its rules are deep enough to earn
 the URL.
 
