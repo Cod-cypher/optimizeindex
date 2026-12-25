@@ -180,21 +180,8 @@ const PADDED: Article = {
  * page; when one starts passing, remove it from this list.
  */
 export const KNOWN_ISSUES: Record<string, { flaw: string; expect: string; borderline?: boolean }> = {
-  // Failed in rounds 2 and 4 and passed in round 3, on one sentence. Not counted
-  // either way; a person should read the sentence and decide.
-  'heavy-duty-towing-accounts': {
-    flaw: 'says the 90 minutes run "from the notice to proceed in each of the three programs below", which extends Georgia and Washington detail to Florida RISC, whose contractor requirements CONTENT_GAPS lists as unconfirmed. The evaluator caps Accuracy for it in some runs and not in others',
-    expect: 'accuracy',
-    borderline: true,
-  },
-  'more-direct-towing-calls': {
-    flaw: 'says "we do not qualify calls for you", while the company facts say the AI voice agent qualifies the caller (the page predates the 2026-10-12 facts)',
-    expect: 'offeringAccuracy',
-  },
-  'private-property-towing-contracts': {
-    flaw: 'states the Florida 715.07(2)(a) sign lettering and height, which CONTENT_GAPS lists as unconfirmed until the statute is re-read',
-    expect: 'accuracy',
-  },
+  // Empty since 2026-12-25: the three pages first listed here were corrected that day
+  // (direct calls, private property contracts, heavy-duty accounts).
 };
 
 export function cases(): Case[] {

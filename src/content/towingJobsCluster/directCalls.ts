@@ -49,7 +49,9 @@ export const directCalls: TowingJobsChild = {
     'Direct calls — what most operators call cash calls — are the ones that reach you without a motor club, a rotation list or a broker in between. They are won at the moment someone searches, and almost everything that decides them is configuration rather than persuasion: whether you appear, whether the profile is accurate, whether the phone is one tap away, and whether you can tell afterwards which of those changed anything.',
   // From git: created in 1e4a682; last substantive change in 6565c27 (SEO plan phases 1-4).
   published: '2026-09-03T01:11:19+05:00',
-  updated: '2026-10-12T02:34:42+05:00',
+  // 2026-12-25: the call-sorting section no longer says "we do not qualify calls
+  // for you"; the AI voice agent qualifies the callers it answers (owner, 2026-10-12).
+  updated: '2026-12-25T12:00:00+05:00',
 
   sections: [
     {
@@ -119,7 +121,7 @@ export const directCalls: TowingJobsChild = {
       id: 'qualified-calls',
       question: 'Telling a real job from a wrong number',
       answer:
-        'A call is not a customer, and sorting them is your own staff\'s job: only your business knows which calls became work, and we do not qualify calls for you. The minimum useful split: real job in your area, real job outside your area, price shopper, wrong number, and existing customer.',
+        'A call is not a customer, and recording what each one became is your own staff\'s job. Our AI voice agent qualifies the callers it answers and hands the job to your dispatcher, but only your business knows which calls became work. The minimum useful split: real job in your area, real job outside your area, price shopper, wrong number, and existing customer.',
       detail: [
         'Do this on paper for two weeks before buying anything to automate it. Whoever answers marks each call against those five buckets. It takes seconds per call and it usually reveals something the operator did not expect — a large share of out-of-area calls means the service area is set too wide, and a large share of price shoppers usually means the profile is attracting the wrong intent.',
         'That distinction matters more than the headline number. Fifty calls of which fifteen are jobs is a different business from thirty calls of which twenty-two are, and a report that only counts calls treats them as the same.',
@@ -185,7 +187,7 @@ export const directCalls: TowingJobsChild = {
     {
       question: 'Can OptimizeIndex guarantee more towing calls?',
       answer:
-        'No, and we would not take on anyone who was told otherwise. What we work on is whether you appear and whether what a customer sees makes you a credible choice. Whether they call you, and whether that call becomes a tow, depends on your market, your rating and your phone being answered.',
+        'No. Nobody can, and we do not promise a number of calls. What we work on is whether you appear and whether what a customer sees makes you a credible choice. Whether they call you, and whether that call becomes a tow, depends on your market, your rating and your phone being answered.',
     },
   ],
 };

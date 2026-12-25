@@ -260,7 +260,7 @@ const METRIC_LADDER: MetricRung[] = [
   {
     metric: 'Qualified calls',
     whatItIs: 'Calls that were real jobs in your service area, not wrong numbers or price-shoppers outside it.',
-    caveat: 'Only your phone system and your staff can classify these, and we do not qualify calls for you.',
+    caveat: 'Our voice agent qualifies the callers it answers, but only your phone system and your staff can say which calls were real jobs in the end, and we do not keep that record for you.',
   },
   {
     metric: 'Booked tows',
@@ -293,7 +293,8 @@ export const TOWING_JOBS = {
    * would claim a fresh review on every deploy.
    */
   published: '2026-09-02T22:10:52+05:00',
-  updated: '2026-10-23T06:09:09+05:00',
+  // 2026-12-25: the "Qualified calls" caveat now agrees with /about on the voice agent.
+  updated: '2026-12-25T12:00:00+05:00',
 
   mix: MIX,
   decisions: DECISIONS,
