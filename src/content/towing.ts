@@ -1883,7 +1883,7 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   {
     state: 'Georgia',
     topic:
-      'State Patrol rotation / wrecker call-list rules. GSP Policy 7.05 ("Wrecker Qualifications / Rotation Lists", revised 2024-11-04) exists at dps.georgia.gov, but the host did not resolve on 2026-10-22 and the document could not be read, so the police tow rotation guide names Georgia as unconfirmed.',
+      'A response time in minutes for State Patrol rotation calls. DPS Policy 7.05 (read 2026-12-25) gives none: it says only that a service "shall arrive within a reasonable amount of time". The contents of any Local List a county or city runs under that policy are also unread.',
   },
   {
     state: 'Georgia',
@@ -1892,14 +1892,32 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   },
   { state: 'Pennsylvania', topic: 'PennDOT or municipal towing rate and licensing requirements.' },
   { state: 'Pennsylvania', topic: 'Turnpike authorised-operator arrangements.' },
-  { state: 'Pennsylvania', topic: 'State Police tow rotation rules. No PSP policy or regulation found on 2026-10-22.' },
+  {
+    state: 'Pennsylvania',
+    topic:
+      'State Police towing rates, and whether older copies of Field Regulation FR 6-2 differ. The rotation rules themselves are confirmed from the copy dated 8/12/2026 (read 2026-12-25); that copy sets no rates.',
+  },
   { state: 'Indiana', topic: 'State towing licensing and non-consensual rate rules.' },
   {
     state: 'Indiana',
     topic:
       'The minimum qualifications on the State Police Wrecker Service Application (insurance amounts, equipment). The rotation process itself is confirmed from ISP procedure ENF-031 (2026-10-22); the application form was not found.',
   },
-  { state: 'Michigan', topic: 'State Police tow rotation rules. No MSP policy or statute text found on 2026-10-22.' },
+  {
+    state: 'All',
+    topic:
+      'State patrol tow rotation rules tried on 2026-12-25 and not confirmed, so none is on the police rotation guide. Colorado: csp.colorado.gov and the Code of Colorado Regulations returned 403, and the copy saved in a browser was only the home page. Oklahoma: OAC 595:25-9-4 to 9-9 were read only as the Department of Public Safety\'s posted redline, with adoption (effective June 11, 2026 by the department\'s own page) not checked against the codified text on rules.ok.gov; the copy saved in a browser was a search-results page for other rules. New York: one zone\'s guidelines (Troop C Zone 2, effective July 1, 2025) were read from a copy on a Connecticut state site, not from the State Police. Ohio: policy OSP-200.17 is named in an Ohio DOT solicitation but its text was not found. Virginia: vsp.virginia.gov returned 403; Code of Virginia 46.2-1217 gives police-requested towing to localities and is not State Police rotation rules. Missouri: RSMo 304.153 is on the guide, but how the State Highway Patrol builds its tow list and what it requires was not found. Texas: Occupations Code 2308.209 (a sheriff\'s list in certain counties) is on the guide, but no Department of Public Safety rotation document was found, and whether one exists is unknown.',
+  },
+  {
+    state: 'All',
+    topic:
+      'On the police rotation guide\'s states added 2026-12-25. South Carolina: the Wrecker Rotation Disciplinary Policy (Department of Public Safety Policy 200.19, named on the application form) was not read. Oregon: the Secretary of State\'s copy of OAR 257-050 would not open, so amendments after 04/09/2024 are unchecked, and the suspension lengths in 257-050-0110, -0155 and -0157 differ, so none is stated. Tennessee: the Towing Service Standards Manual on tn.gov is dated January 2017; whether a later revision exists was not established. North Carolina: forms HP-304 and HP-304C returned 404.',
+  },
+  {
+    state: 'Michigan',
+    topic:
+      'Michigan State Police tow rotation rules: how a post builds its list, what it requires to join and what removes a service. Not found on 2026-12-25. MCL 257.676c (read that day) covers solicitation at a scene and the owner\'s choice of service, not how a list is run; the Attorney General\'s towing alert says only that MSP\'s Commercial Vehicle Enforcement Division processes towing company applications; MSP Procedure Manual 06-04 says nothing about a list. The police rotation guide carries the statute and one county\'s list (Allegan County Central Dispatch) and says the State Police\'s rules are unconfirmed.',
+  },
   {
     state: 'All',
     topic:
