@@ -7,9 +7,16 @@
  * has been read in its current form. Georgia and Pennsylvania were added on
  * 2026-12-25, each from the agency's own document read in full that day:
  * Georgia DPS Policy 7.05 (the host that would not resolve in October now
- * does) and Pennsylvania State Police Field Regulation FR 6-2. Michigan still
- * cannot be confirmed (michigan.gov returned 403 and the legislature's site
- * timed out), so the page names it as unconfirmed rather than describing it.
+ * does) and Pennsylvania State Police Field Regulation FR 6-2.
+ *
+ * Michigan, also 2026-12-25: the State Police's own rotation rules are still
+ * unconfirmed and the page says so. What it does carry is MCL 257.676c from
+ * the legislature's site and one county's list, Allegan County Central
+ * Dispatch's Non-Preference Towing Services Policy. Both sites refuse
+ * scripted fetches; the owner opened them in a browser and saved the
+ * documents, and they were read from those copies. Do not let the Allegan
+ * policy stand in for the State Police or for Michigan as a whole: it is one
+ * county's dispatch centre, and every sentence that uses it names the county.
  *
  * Wording to keep when editing the two new states: Georgia's policy gives no
  * response time in minutes ("a reasonable amount of time"), and says a missed
@@ -123,6 +130,22 @@ const PA_FR62: SourceRef = {
   checkedAt: '2026-12-25',
 };
 
+const MI_676C: SourceRef = {
+  label: 'Michigan Legislature — Michigan Vehicle Code, MCL 257.676c (complete through PA 114 of 2026)',
+  url: 'https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-676c',
+  supports:
+    'That a person shall not travel to the scene of a motor vehicle accident or a disabled vehicle on public property, property open to the public or a state trunk line highway and solicit business for a wrecker, recovery or towing service, a civil infraction carrying a civil fine of $1,000.00; that this does not apply where a law enforcement agency with jurisdiction or an individual involved requests the service, or where an operator who is not there to solicit offers assistance to a stranded motorist; and that, subject to section 252d, the law enforcement agency at the scene "shall permit an owner or operator of a motor vehicle to request the towing, wrecker, or recovery service or roadside assistance service of his or her choice" unless the vehicle is involved in a suspected criminal activity, fatality or law enforcement investigation, is being impounded, or the requested service is unavailable or cannot respond in a timely manner and the vehicle is creating a road or safety hazard as determined by law enforcement at the scene. It does not describe how any agency runs a rotation list.',
+  checkedAt: '2026-12-25',
+};
+
+const MI_ALLEGAN: SourceRef = {
+  label: 'Allegan County, Michigan — Central Dispatch, Non-Preference Towing Information (Non-Preference Towing Services Policy 2110-02-02-01, effective January 1, 2018, revised October 2019)',
+  url: 'https://www.allegancounty.org/departments/central-dispatch/non-preference-towing-information',
+  supports:
+    'For Allegan County only, not the Michigan State Police and not the state: that Allegan County Central Dispatch may establish a Non-Preference Towing Rotation of qualified contractors; that contractors sign the County\'s Non-Preference Towing Services Agreement; that a violation may result in the loss of the qualification, that the Director investigates complaints made in writing and not anonymously, and that a suspension or termination is given in writing; that the county is divided into service areas set by the Central Dispatch Director and reviewed at least annually; that a contractor\'s location is its office during normal daytime hours, 8:00 a.m. to 5:00 p.m., and not where drivers or equipment are after hours; and that every tow call is logged with the type of preference (owner\'s, officer or non-preference), with the logs open to public inspection on written request.',
+  checkedAt: '2026-12-25',
+};
+
 export const policeRotation: TowingJobsChild = {
   slug: 'police-tow-rotation',
   h1: 'How to Get on a Police Tow Rotation List',
@@ -132,8 +155,9 @@ export const policeRotation: TowingJobsChild = {
   lede:
     'You get on a police tow rotation list by applying to the agency that dispatches tows on the roads you cover, and meeting the standard it publishes. Each agency that runs one keeps its own list, usually divided by zone or district, and city and county departments can keep separate ones. Where the rules are published, they ask for the same few things in different words: a real place of business in the zone, approved drivers, insurance on file, a response time, and a way to be taken off again.',
   published: '2026-10-23T06:09:09+05:00',
-  // Georgia and Pennsylvania added 2026-12-25.
-  updated: '2026-12-25T10:30:00+05:00',
+  // Georgia and Pennsylvania added 2026-12-25; Michigan's statute and one
+  // county's list the same day.
+  updated: '2026-12-25T14:00:00+05:00',
 
   sections: [
     {
@@ -148,6 +172,7 @@ export const policeRotation: TowingJobsChild = {
         '**California** runs a Rotation Tow Program through the Highway Patrol, entered voluntarily and governed by a Tow Service Agreement.',
         '**Georgia** keeps a list at each State Patrol Post. A list is valid for one year from 1 January, and the Department of Public Safety\'s policy does not let an owner or part-owner have more than one business on the same Post\'s list.',
         '**Pennsylvania** has a towing service apply to each State Police installation it wants calls from. Troop T, which polices the Turnpike, follows the Pennsylvania Turnpike Commission\'s procedures for rotational dispatching instead.',
+        '**Michigan** shows the county layer. In Allegan County the list is kept by the county\'s Central Dispatch, not by a police agency: a Non-Preference Towing Rotation of contractors who have signed the county\'s agreement, with the county divided into service areas. That is one county\'s arrangement. We could not confirm how the Michigan State Police runs its own.',
         'So the first step is a map rather than a form. List every agency that dispatches tows on the roads your trucks actually reach, then find out which list each one keeps and for which zone.',
       ],
     },
@@ -155,7 +180,7 @@ export const policeRotation: TowingJobsChild = {
       id: 'what-they-check',
       question: 'What the agencies that publish their rules actually check',
       answer:
-        'Four things recur: where the business physically is, who drives the trucks, what insurance is on file, and how fast you arrive. The detail differs by state. The six below are the ones we could read in each agency\'s own documents; a state we could not confirm that way is named, not described.',
+        'Four things recur: where the business physically is, who drives the trucks, what insurance is on file, and how fast you arrive. The detail differs by state. The six below are the ones we could read in each agency\'s own documents; Michigan comes last with its statute and one county\'s list, because the State Police\'s own rules could not be confirmed.',
       detail: [
         '**Florida (Highway Patrol, rule chapter 15B-9, rewritten effective January 2026).** Applications go on form HSMV 60323 with a certified criminal background check from the Florida Department of Law Enforcement, and can be filed with the troop at any time. The physical place of business must be in the zone, carry a sign identifying it as a wrecker operator, and answer a public phone line. Each driver needs the Division\'s approval before taking a call. Minimum cover includes $300,000 combined single limit garage liability and $50,000 garage keeper\'s legal liability for each loss, from insurers authorised in Florida, with certificates sent with the application and again 30 days before each policy expires. The Division inspects the place of business and the storage facilities in the zone before admitting anyone, and checks E-Verify compliance.',
         '**Indiana (State Police procedure ENF-031).** Each district sends every wrecker service in its area a Wrecker Service Application once a year, and a service must return it to stay on the log or be considered for it. The district keeps that application, documentation of insurance coverage and every written complaint on file. The minimum qualifications are set out in the application form itself, which we could not obtain, so they are not listed here.',
@@ -163,7 +188,7 @@ export const policeRotation: TowingJobsChild = {
         '**California (Highway Patrol Tow Service Agreement).** Drivers must have completed an approved tow truck driver training program within the previous five years, applicants submit fingerprints to the Department of Justice, and the insurance certificate has to give the CHP at least 30 days\' written notice before the policy is cancelled or expires. How that program fits the state\'s market is on our California towing page.',
         '**Georgia (Department of Public Safety Policy 7.05, revised November 2024).** The window is the thing to know: a service on a list must reapply in writing every year, the Post sends reminders by 1 October to be returned by 15 November, and no service is let on once the year\'s list has been set. The policy also says the Post Commander has no obligation to include any wrecker service. The application asks for proof of at least twelve months of pre-paid insurance and a three-year certified Motor Vehicle Report for every driver. Vehicles are towed to and stored at a storage area in the same county, with listed exceptions, behind at least six-foot fencing and with access to a towed vehicle seven days a week. Garage Keepers Legal Liability cover of $50,000.00 or more is required on each storage area, and a service may give at most two telephone numbers for dispatch.',
         '**Pennsylvania (State Police Field Regulation FR 6-2, dated August 2026).** The application is Form SP 6-151, made to each installation, and an approved service reapplies every two years. The business has to be open at least 40 hours, Monday to Friday, between 0700 and 1700, with its fees posted at the storage facility. It has to be directly accessible 24 hours a day on one telephone number, and the regulation says in terms that an answering service or device does not count. Minimum garage-keeper\'s insurance is $100,000 for light duty, $150,000 for medium duty, $200,000 for heavy duty and $250,000 for a recovery service, and the storage lot needs a barrier at least six feet high. A waitlist is created only when at least five services per tow class are already active in a tow zone.',
-        '**Michigan.** We could not confirm State Police rotation rules from a primary source, so they are not described here. Ask the post that covers your area for its current requirements in writing.',
+        '**Michigan (state law, and one county).** We could not confirm the State Police\'s own rotation rules from a primary source, so they are not described here; ask the post that covers your area for its current requirements in writing. Two things could be read. State law (MCL 257.676c) makes it a civil infraction, with a civil fine of $1,000.00, to travel to the scene of a crash or a disabled vehicle and solicit towing business there. It does not apply when a law enforcement agency with jurisdiction or a person involved asked for the service, or when an operator who is not there to solicit offers help to a stranded motorist. So in Michigan a list, or the motorist\'s own call, is how a truck lawfully gets sent. The other is Allegan County, where Central Dispatch\'s policy (effective January 2018, revised October 2019) has a contractor sign the county\'s Non-Preference Towing Services Agreement, divides the county into service areas that the Director reviews at least once a year, and counts a contractor\'s location as its office during normal daytime hours, 8:00 a.m. to 5:00 p.m., not wherever its drivers and trucks are after hours. Another Michigan county may do it differently.',
       ],
     },
     {
@@ -187,6 +212,7 @@ export const policeRotation: TowingJobsChild = {
         '**Indiana** district commanders weigh complaints from the public and from troopers; performance issues including response times, inadequate operator training and broken equipment; equipment violations of state law or federal motor carrier rules; and unsafe operation at removals. Where a problem can be remedied, the district sends a certified letter setting out what must change. A service can be removed after consultation with the State Police legal office, and one found to have knowingly falsified its application is told by certified letter that it will no longer be used.',
         '**Georgia** gives no response time in minutes; its policy says a service shall arrive within a reasonable amount of time. Failing to respond to three or more calls in one calendar month may result in suspension, and a service that accepts a call and then does not turn up may be suspended after a single incident. Charging excessive or unreasonable rates or fees is also a ground, and the policy names gate fees, administrative fees and card fees. A request for review has to reach the Department within 15 days of the suspension notice.',
         '**Pennsylvania** ties the clock to where you are: the place of business has to be able to reach the central area of the municipality within 30 minutes for light and medium duty, and within 45 minutes for heavy duty. The regulation\'s sanction is a No-Contact Order. The grounds for requesting one include three instances in any six months of being unable to respond for reasons within the service\'s control, and three instances in any six months of arriving more than 15 minutes past the set time without giving notice of a later arrival. A hearing request has to be postmarked within ten calendar days.',
+        '**Allegan County, Michigan** says a violation of its policy may result in the loss of the qualification. The Central Dispatch Director investigates complaints that are made in writing and are not anonymous, and a suspension or termination is given in writing. Every tow call is logged with the type of preference, whether the owner\'s, an officer\'s or none, and the logs are open to public inspection on written request, so a contractor can check how the calls in its area were handed out.',
         'The practical habit is to keep the agency\'s file on you current yourself: certificates renewed before they lapse, driver approvals done before a new hire takes a call, and a written answer to every complaint.',
       ],
     },
@@ -196,7 +222,7 @@ export const policeRotation: TowingJobsChild = {
       answer:
         'Rotation is the work a patrol sends when a vehicle has to move and the owner has not chosen who moves it. It is non-consensual, in Florida and Washington the rate is capped in writing before the call, and the agency running California\'s program says plainly that it is not meant to carry a business on its own.',
       detail: [
-        '**The owner\'s choice comes first.** Indiana\'s procedure tells troopers to request the wrecker service the owner or driver chooses, except when the owner is impaired, injured, absent or in custody, the vehicle is lawfully impounded, or a closer wrecker is needed to clear a hazard or reopen the road. Under a rule like that, rotation volume is what is left once motorists who already have someone to call have called them. Georgia\'s policy honours a reasonable request for a specific tow service, made for that incident; it says advance blanket requests will not be honoured. Pennsylvania\'s regulation forbids calling the nearest available service, except to honour an owner\'s or operator\'s request for a specific service or automobile club, or as the regulation otherwise permits.',
+        '**The owner\'s choice comes first.** Indiana\'s procedure tells troopers to request the wrecker service the owner or driver chooses, except when the owner is impaired, injured, absent or in custody, the vehicle is lawfully impounded, or a closer wrecker is needed to clear a hazard or reopen the road. Under a rule like that, rotation volume is what is left once motorists who already have someone to call have called them. Georgia\'s policy honours a reasonable request for a specific tow service, made for that incident; it says advance blanket requests will not be honoured. Pennsylvania\'s regulation forbids calling the nearest available service, except to honour an owner\'s or operator\'s request for a specific service or automobile club, or as the regulation otherwise permits. Michigan puts the rule in statute: the agency at the scene shall permit an owner or operator to request the towing or roadside service of their choice, unless the vehicle is involved in a suspected crime, a fatality or an investigation, is being impounded, or the chosen service is unavailable or cannot respond in a timely manner while the vehicle is creating a hazard.',
         '**The price is set before the phone rings.** Florida\'s rule chapter includes maximum rates for towing and storage, and Washington\'s letter of appointment rests on a signed agreement listing your maximum tow rates.',
         '**Capacity, not a foundation.** The California Highway Patrol describes its Rotation Tow Program as voluntary and not intended to be a main source of income. Treat a place on a list as work that fills trucks between the calls you price yourself.',
       ],
@@ -260,6 +286,11 @@ export const policeRotation: TowingJobsChild = {
         'No. Pennsylvania\'s regulation requires the business to be directly accessible 24 hours a day on one telephone number, and says the employment of answering services or devices is not considered as making a business directly accessible.',
     },
     {
+      question: 'Is it legal to drive to a crash scene and offer a tow in Michigan?',
+      answer:
+        'Not to solicit. MCL 257.676c makes it a civil infraction, with a civil fine of $1,000.00, to travel to the scene of an accident or a disabled vehicle and solicit business for a wrecker, recovery or towing service. It does not apply when a law enforcement agency with jurisdiction or a person involved requested the service, or when an operator who is not there to solicit offers help to a stranded motorist. This describes the statute; it is not legal advice on a particular stop.',
+    },
+    {
       question: 'Can OptimizeIndex get my towing company on a rotation list?',
       answer:
         'No. Admission is decided by the agency against its own published standard. We do not place operators on rotation lists, and anyone who says they can is describing something they cannot do.',
@@ -278,5 +309,7 @@ export const policeRotation: TowingJobsChild = {
     CHP_AGREEMENT,
     GA_705,
     PA_FR62,
+    MI_676C,
+    MI_ALLEGAN,
   ],
 };

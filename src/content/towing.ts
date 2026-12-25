@@ -1906,7 +1906,7 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   {
     state: 'Michigan',
     topic:
-      'State Police tow rotation rules. Still unread on 2026-12-25: the michigan.gov notice on a no-preference geographic towing list returned 403, MCL 257.676c timed out on the legislature\'s site, and MSP Procedure Manual 06-04 (towing and impounding) says nothing about a list.',
+      'Michigan State Police tow rotation rules: how a post builds its list, what it requires to join and what removes a service. Not found on 2026-12-25. MCL 257.676c (read that day) covers solicitation at a scene and the owner\'s choice of service, not how a list is run; the Attorney General\'s towing alert says only that MSP\'s Commercial Vehicle Enforcement Division processes towing company applications; MSP Procedure Manual 06-04 says nothing about a list. The police rotation guide carries the statute and one county\'s list (Allegan County Central Dispatch) and says the State Police\'s rules are unconfirmed.',
   },
   {
     state: 'All',
