@@ -210,7 +210,13 @@ export const CONFIG: Config = load('config.json');
 export const BANNED_CLAIMS: Record<string, string[]> = load('banned-claims.json');
 
 /** Writer and evaluator models. Each can be overridden without touching code. */
-export const WRITER_MODEL = process.env.SEO_MODEL || 'claude-opus-5-5';
+// The writer (and the classifier, the overlap check and the title proposal, which
+// share its model) moved to Opus 5.6 on 2026-12-25: on two topics it matched Opus 5.5
+// on the evaluator's score, finished in about half the time and left fewer unsupported
+// claims. The evaluator stays on Opus 5.5 on purpose. The gate's floors were calibrated
+// on it, and Opus 5.6 as the evaluator fails four of eight good pages against those
+// floors. Do not move the evaluator without recalibrating; see calibration/README.md.
+export const WRITER_MODEL = process.env.SEO_MODEL || 'claude-opus-5-6';
 export const EVAL_MODEL = process.env.SEO_EVAL_MODEL || 'claude-opus-5-5';
 
 /** Command-line helpers shared by every script here. */
