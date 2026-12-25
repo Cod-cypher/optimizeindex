@@ -1981,11 +1981,6 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
       'VC 22658 sign wording (the public-parking prohibition statement and the law-enforcement and towing-company telephone numbers). leginfo returned 403 on 2026-10-12, so those details were removed from /towing-jobs/private-property-towing-contracts until the section is re-read.',
   },
   {
-    state: 'Florida',
-    topic:
-      'Section 715.07(2)(a) sign lettering and height (4-inch vs 2-inch letters, "tow-away zone", 3 to 6 feet). flsenate.gov was unreachable on 2026-10-12; the private-property guide keeps its 2026-09-17 wording until the statute is re-read.',
-  },
-  {
     state: 'All',
     topic:
       'Insurance limits in municipal towing solicitations. Providence and Ypsilanti state none in the text read on 2026-12-16; the limits in El Monte, Brenham and Albany were not read line by line, and El Monte\'s reported proposal fee could not be re-found. /towing-jobs/municipal-towing-contracts names the coverages asked for and no figures.',

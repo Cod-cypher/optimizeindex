@@ -79,7 +79,9 @@ export const heavyDutyAccounts: TowingJobsChild = {
     'Heavy-duty towing accounts are won by being qualified before the incident: the motor carrier, the insurer and the state quick-clearance program each decide who they will call while nothing is wrong, and the decision turns on equipment class, trained people, response you can prove and an invoice that survives an adjuster. Almost none of it is a search problem, and the part that is comes last.',
   // From git: created in 642a3ea; last substantive change in 6565c27 (SEO plan phases 1-4).
   published: '2026-09-17T21:54:36+05:00',
-  updated: '2026-10-12T02:34:42+05:00',
+  // 2026-12-25: the 90-minute clock and the removal grounds are now stated per
+  // state. Florida's source supports a 90-minute goal, not a notice-to-proceed clock.
+  updated: '2026-12-25T12:00:00+05:00',
 
   sections: [
     {
@@ -90,7 +92,7 @@ export const heavyDutyAccounts: TowingJobsChild = {
       detail: [
         '**Motor carriers** are the account most operators picture: a fleet running your corridor whose dispatch calls you when a tractor drops a driveshaft or a trailer goes over. The fleet manager cares about downtime, load protection and not being surprised by the bill. Owner-operators behave differently: the call often comes through their insurer or a breakdown service rather than from them.',
         '**Insurers and adjusters** are the buyer operators most underestimate. On a crash recovery the carrier\'s insurer usually pays, an adjuster reviews every line, and adjusters talk to each other. An operator whose invoices are clean and documented becomes one an adjuster is comfortable seeing; one whose invoices get challenged is quietly steered away from, whatever the fleet thinks.',
-        '**State DOT quick-clearance programs** are the buyer that publishes its requirements. Georgia\'s TRIP, Florida\'s RISC and Washington\'s Major Incident Tow program each pay certified heavy-recovery companies an incentive for clearing a commercial-vehicle incident within a set time, and each sets out in writing what a company needs in order to be on the list. They are covered in detail below.',
+        '**State DOT quick-clearance programs** are the buyer that publishes its requirements. Georgia\'s TRIP, Florida\'s RISC and Washington\'s Major Incident Tow program each pay certified heavy-recovery companies an incentive for clearing a commercial-vehicle incident within a set time. Georgia and Washington each set out in writing what a company needs in order to be on the list; Florida\'s contractor requirements are in documents we could not read. They are covered in detail below.',
         '**Other operators** matter more in heavy work than anywhere else. A rotator is expensive to own and most scenes do not need one, so mutual aid, subcontracting and second-truck arrangements are how much of this work actually moves. Georgia\'s program formally allows approved mutual-aid agreements between certified companies; informally, the same thing happens in every market.',
         'Police and state-patrol heavy rotation lists are a fifth source, and they are the route into several of the programs above, but rotation is its own subject and is covered in our guide to police tow rotation rather than here.',
       ],
@@ -111,7 +113,7 @@ export const heavyDutyAccounts: TowingJobsChild = {
       id: 'dot-programs',
       question: 'How do state quick-clearance programs work, and what do they pay for?',
       answer:
-        'They pay a certified heavy-recovery company an incentive for arriving with specified equipment inside a response window and reopening every travel lane inside a clearance window, 90 minutes from the notice to proceed in each of the three programs below. The vehicle owner or insurer still pays for the recovery itself. In the Federal Highway Administration\'s words, effective incident management reduces the duration and impacts of incidents and the frequency of secondary crashes.',
+        'They pay a certified heavy-recovery company an incentive for arriving with specified equipment inside a response window and reopening every travel lane inside a clearance window. Georgia\'s and Washington\'s programs count 90 minutes from the notice to proceed, and in both the vehicle owner or insurer still pays for the recovery itself. Florida\'s Turnpike describes its goal as clearing large-vehicle crashes in 90 minutes or less; we could not read how its clock is started. In the Federal Highway Administration\'s words, effective incident management reduces the duration and impacts of incidents and the frequency of secondary crashes.',
       detail: [
         'The framework behind all of them is Traffic Incident Management, which the Federal Highway Administration defines as "a planned and coordinated multi-disciplinary process to detect, respond to, and clear traffic incidents so that traffic flow may be restored as safely and quickly as possible." Heavy recovery is the slowest part of that process, so it is the part the states decided to pay for.',
         '**Georgia\'s TRIP**, run by GDOT with the TIME Task Force since 2008, assigns certified companies to recovery zones. Its May 2025 specifications require an owner with at least three years in the heavy-duty towing and recovery business, and a company that is an approved tower on the Department of Public Safety\'s wrecker rotation list. On activation, a certified supervisor must respond within 30 minutes between 5:30 a.m. and 7 p.m. on weekdays and 45 minutes otherwise, and two certified heavy-duty recovery wreckers plus a support truck must arrive within 45 or 60 minutes on the same split. A full activation that reopens all travel lanes within 90 minutes of the notice to proceed pays a $4,000 incentive; a mobilization that arrives in time but is not needed for the clearance pays $1,200; a stall activation with a 40-ton rotator or larger pays $1,800. The company bills the vehicle owner or insurer for the recovery itself, never GDOT, and repeated billing complaints are grounds for removal. Zones open for application on the TIME Task Force website.',
@@ -189,7 +191,7 @@ export const heavyDutyAccounts: TowingJobsChild = {
     {
       question: 'Who pays for a heavy-duty recovery on a state quick-clearance program?',
       answer:
-        'The vehicle owner or their insurer pays for the recovery itself; the state pays only the incentive for meeting the clearance goal. Georgia\'s and Washington\'s documents both say so explicitly, and both treat overcharging the vehicle owner as grounds for removal from the program.',
+        'The vehicle owner or their insurer pays for the recovery itself; the state pays only the incentive for meeting the clearance goal. Georgia\'s and Washington\'s documents both say so explicitly. Georgia makes repeated billing complaints a basis for removal, and Washington removes an operator from the rotation over a sustained allegation of intentional overcharging.',
     },
     {
       question: 'Do you need TIM training for heavy-duty accounts?',
