@@ -4,9 +4,17 @@
  * Was deferred in CLAUDE.md because Georgia, Pennsylvania and Indiana rotation
  * rules could not be confirmed. Indiana now can be, from the State Police's own
  * procedure; Florida's rule chapter was rewritten effective 6 January 2026 and
- * has been read in its current form. Georgia, Pennsylvania and Michigan still
- * cannot, so the page names them as unconfirmed rather than describing them —
- * the same treatment the private-property page gives Indiana and Georgia.
+ * has been read in its current form. Georgia and Pennsylvania were added on
+ * 2026-12-25, each from the agency's own document read in full that day:
+ * Georgia DPS Policy 7.05 (the host that would not resolve in October now
+ * does) and Pennsylvania State Police Field Regulation FR 6-2. Michigan still
+ * cannot be confirmed (michigan.gov returned 403 and the legislature's site
+ * timed out), so the page names it as unconfirmed rather than describing it.
+ *
+ * Wording to keep when editing the two new states: Georgia's policy gives no
+ * response time in minutes ("a reasonable amount of time"), and says a missed
+ * pattern "may result in" suspension. Pennsylvania's grounds lead to a
+ * No-Contact Order, which is the regulation's own term; do not call it removal.
  *
  * Boundaries:
  *  - The /towing-jobs hub keeps the channel summary and points here. Do not
@@ -99,16 +107,33 @@ const CHP_AGREEMENT: SourceRef = {
   checkedAt: '2026-08-27',
 };
 
+const GA_705: SourceRef = {
+  label: 'Georgia Department of Public Safety — Policy 7.05, Wrecker Qualifications/Rotation Lists (revised 11/4/2024)',
+  url: 'https://dps.georgia.gov/document/document/705-wrecker-qualifications-rotation-lists-revision-november-4-2024/download',
+  supports:
+    'That a Georgia State Patrol Post\'s Wrecker Rotation List "is valid for one year, beginning each January 1", that services "must reapply annually, in writing", with Post reminders sent by October 1 to be returned by November 15, and that services "are not permitted entry on a Wrecker Rotation List once the annual List has been established"; that the Post Commander "has no obligation to include any Wrecker Service"; that an owner or part-owner may not have more than one business on a given Post\'s list; that the application requires proof of a minimum of twelve months pre-paid insurance and a 3-year certified Motor Vehicle Report for each driver; towing and storing to a storage area within the same county, with listed exceptions, enclosed by a minimum of 6-ft. fencing and giving reasonable access to towed vehicles seven days a week; Garage Keepers Legal Liability insurance of $50,000.00 or more on each storage area; a maximum of two telephone numbers for dispatch; a Large Wrecker minimum of 35,000 pounds GVWR and 80,000 pounds towing capacity; that a service "shall arrive within a reasonable amount of time", with no figure in minutes; that a reasonable request by the owner or driver for a specific tow service is honoured for that incident and "Advance blanket requests ... will not be honored"; that failing to respond to three or more calls in one calendar month "may result in suspension", that accepting a call and then failing to respond may bring suspension after a single incident, and that excessive or unreasonable rates or fees, including gate fees, administrative fees and card fees, are a ground for suspension; and that a request for review must be received within 15 days of the suspension notice.',
+  checkedAt: '2026-12-25',
+};
+
+const PA_FR62: SourceRef = {
+  label: 'Pennsylvania State Police — Field Regulation FR 6-2, Emergency Towing and Highway Assistance (dated 8/12/2026)',
+  url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/psp/documents/regs-manuals/fr_6-2.pdf',
+  supports:
+    'That a towing service applies "to each installation from which it wishes to receive such calls" on Form SP 6-151 and that approved services "shall reapply every two years"; that the business "shall be directly accessible 24 hours a day, by one telephone number" and that "The employment of answering services or devices is not considered as making a business \'directly accessible.\'"; business hours of a minimum of 40 hours, Monday through Friday, between 0700 and 1700, with fees posted at the storage facility; that the place of business "shall be able to reach the central area of the municipality within 30 minutes for light- and medium-duty emergency towing service and within 45 minutes for heavy-duty"; minimum garage-keeper\'s insurance of $100,000 for light duty, $150,000 for medium duty, $200,000 for heavy duty and $250,000 for a recovery service; a storage lot barrier at least six feet high; that "Under no circumstances shall the \'nearest available\' emergency towing service be called", except to honour a vehicle owner\'s or operator\'s request for a specific service or automobile club or as the regulation otherwise permits; that a waitlist is created only if at least five services per tow class are already active in a tow zone; that subcontracting is allowed only if the service first contacted arrives on scene and determines that specialised equipment is needed; that Troop T follows the Pennsylvania Turnpike Commission\'s procedures for rotational dispatching; that grounds for requesting a No-Contact Order include three instances of inability to respond within the service\'s control in any six-month period, and three instances of response times exceeding 15 minutes beyond the predetermined timeframe in any six-month period without notice of an extended arrival time; and that a hearing request must be postmarked within ten calendar days.',
+  checkedAt: '2026-12-25',
+};
+
 export const policeRotation: TowingJobsChild = {
   slug: 'police-tow-rotation',
   h1: 'How to Get on a Police Tow Rotation List',
   title: 'How to Get on a Police Tow Rotation List | OptimizeIndex',
   description:
-    'How state patrols run tow rotation lists, what Florida, Indiana, Washington and California require to get on and stay on, and why nobody can sell you a place.',
+    'How state patrols run tow rotation lists: what Florida, Georgia, Pennsylvania, Indiana, Washington and California require, and why nobody can sell you a place.',
   lede:
     'You get on a police tow rotation list by applying to the agency that dispatches tows on the roads you cover, and meeting the standard it publishes. Each agency that runs one keeps its own list, usually divided by zone or district, and city and county departments can keep separate ones. Where the rules are published, they ask for the same few things in different words: a real place of business in the zone, approved drivers, insurance on file, a response time, and a way to be taken off again.',
   published: '2026-10-23T06:09:09+05:00',
-  updated: '2026-10-23T06:09:09+05:00',
+  // Georgia and Pennsylvania added 2026-12-25.
+  updated: '2026-12-25T10:30:00+05:00',
 
   sections: [
     {
@@ -121,6 +146,8 @@ export const policeRotation: TowingJobsChild = {
         '**Indiana** leaves it to each State Police district. Every district keeps its own wrecker rotation log, and keeps separate logs for small to medium wreckers, heavy-duty wreckers and recoveries.',
         '**Washington** works through letters of appointment under the State Patrol\'s rules in chapter 204-91A of the Washington Administrative Code, with truck classes defined by size and equipment.',
         '**California** runs a Rotation Tow Program through the Highway Patrol, entered voluntarily and governed by a Tow Service Agreement.',
+        '**Georgia** keeps a list at each State Patrol Post. A list is valid for one year from 1 January, and the Department of Public Safety\'s policy does not let an owner or part-owner have more than one business on the same Post\'s list.',
+        '**Pennsylvania** has a towing service apply to each State Police installation it wants calls from. Troop T, which polices the Turnpike, follows the Pennsylvania Turnpike Commission\'s procedures for rotational dispatching instead.',
         'So the first step is a map rather than a form. List every agency that dispatches tows on the roads your trucks actually reach, then find out which list each one keeps and for which zone.',
       ],
     },
@@ -128,13 +155,15 @@ export const policeRotation: TowingJobsChild = {
       id: 'what-they-check',
       question: 'What the agencies that publish their rules actually check',
       answer:
-        'Four things recur: where the business physically is, who drives the trucks, what insurance is on file, and how fast you arrive. The detail differs by state. The four below are the ones we could read in each agency\'s own documents; a state we could not confirm that way is named, not described.',
+        'Four things recur: where the business physically is, who drives the trucks, what insurance is on file, and how fast you arrive. The detail differs by state. The six below are the ones we could read in each agency\'s own documents; a state we could not confirm that way is named, not described.',
       detail: [
         '**Florida (Highway Patrol, rule chapter 15B-9, rewritten effective January 2026).** Applications go on form HSMV 60323 with a certified criminal background check from the Florida Department of Law Enforcement, and can be filed with the troop at any time. The physical place of business must be in the zone, carry a sign identifying it as a wrecker operator, and answer a public phone line. Each driver needs the Division\'s approval before taking a call. Minimum cover includes $300,000 combined single limit garage liability and $50,000 garage keeper\'s legal liability for each loss, from insurers authorised in Florida, with certificates sent with the application and again 30 days before each policy expires. The Division inspects the place of business and the storage facilities in the zone before admitting anyone, and checks E-Verify compliance.',
         '**Indiana (State Police procedure ENF-031).** Each district sends every wrecker service in its area a Wrecker Service Application once a year, and a service must return it to stay on the log or be considered for it. The district keeps that application, documentation of insurance coverage and every written complaint on file. The minimum qualifications are set out in the application form itself, which we could not obtain, so they are not listed here.',
         '**Washington (State Patrol, chapter 204-91A WAC).** A letter of appointment requires two years of towing industry experience within the previous five and a signed letter of contractual agreement listing your maximum tow rates. Drivers who respond to patrol-initiated calls need a minimum four-hour training course every five years.',
         '**California (Highway Patrol Tow Service Agreement).** Drivers must have completed an approved tow truck driver training program within the previous five years, applicants submit fingerprints to the Department of Justice, and the insurance certificate has to give the CHP at least 30 days\' written notice before the policy is cancelled or expires. How that program fits the state\'s market is on our California towing page.',
-        '**Georgia, Pennsylvania and Michigan.** We could not confirm state rotation rules for these from a primary source, so they are not described here. Ask the State Patrol post or troop that covers your area for its current requirements in writing.',
+        '**Georgia (Department of Public Safety Policy 7.05, revised November 2024).** The window is the thing to know: a service on a list must reapply in writing every year, the Post sends reminders by 1 October to be returned by 15 November, and no service is let on once the year\'s list has been set. The policy also says the Post Commander has no obligation to include any wrecker service. The application asks for proof of at least twelve months of pre-paid insurance and a three-year certified Motor Vehicle Report for every driver. Vehicles are towed to and stored at a storage area in the same county, with listed exceptions, behind at least six-foot fencing and with access to a towed vehicle seven days a week. Garage Keepers Legal Liability cover of $50,000.00 or more is required on each storage area, and a service may give at most two telephone numbers for dispatch.',
+        '**Pennsylvania (State Police Field Regulation FR 6-2, dated August 2026).** The application is Form SP 6-151, made to each installation, and an approved service reapplies every two years. The business has to be open at least 40 hours, Monday to Friday, between 0700 and 1700, with its fees posted at the storage facility. It has to be directly accessible 24 hours a day on one telephone number, and the regulation says in terms that an answering service or device does not count. Minimum garage-keeper\'s insurance is $100,000 for light duty, $150,000 for medium duty, $200,000 for heavy duty and $250,000 for a recovery service, and the storage lot needs a barrier at least six feet high. A waitlist is created only when at least five services per tow class are already active in a tow zone.',
+        '**Michigan.** We could not confirm State Police rotation rules from a primary source, so they are not described here. Ask the post that covers your area for its current requirements in writing.',
       ],
     },
     {
@@ -156,6 +185,8 @@ export const policeRotation: TowingJobsChild = {
       detail: [
         '**Florida** expects an authorised operator to reach the scene within 30 minutes of acknowledging a call, or a reasonable time the Division sets for the conditions. An operator who will be late has to tell the Highway Patrol; the duty officer then cancels the call, passes it to the next operator and rotates the late one to the bottom of the zone\'s list. A call is also forfeited, with the same drop to the bottom, when the wrecker cannot safely do the job or the driver is unsafe, unapproved or suspected of impairment.',
         '**Indiana** district commanders weigh complaints from the public and from troopers; performance issues including response times, inadequate operator training and broken equipment; equipment violations of state law or federal motor carrier rules; and unsafe operation at removals. Where a problem can be remedied, the district sends a certified letter setting out what must change. A service can be removed after consultation with the State Police legal office, and one found to have knowingly falsified its application is told by certified letter that it will no longer be used.',
+        '**Georgia** gives no response time in minutes; its policy says a service shall arrive within a reasonable amount of time. Failing to respond to three or more calls in one calendar month may result in suspension, and a service that accepts a call and then does not turn up may be suspended after a single incident. Charging excessive or unreasonable rates or fees is also a ground, and the policy names gate fees, administrative fees and card fees. A request for review has to reach the Department within 15 days of the suspension notice.',
+        '**Pennsylvania** ties the clock to where you are: the place of business has to be able to reach the central area of the municipality within 30 minutes for light and medium duty, and within 45 minutes for heavy duty. The regulation\'s sanction is a No-Contact Order. The grounds for requesting one include three instances in any six months of being unable to respond for reasons within the service\'s control, and three instances in any six months of arriving more than 15 minutes past the set time without giving notice of a later arrival. A hearing request has to be postmarked within ten calendar days.',
         'The practical habit is to keep the agency\'s file on you current yourself: certificates renewed before they lapse, driver approvals done before a new hire takes a call, and a written answer to every complaint.',
       ],
     },
@@ -165,7 +196,7 @@ export const policeRotation: TowingJobsChild = {
       answer:
         'Rotation is the work a patrol sends when a vehicle has to move and the owner has not chosen who moves it. It is non-consensual, in Florida and Washington the rate is capped in writing before the call, and the agency running California\'s program says plainly that it is not meant to carry a business on its own.',
       detail: [
-        '**The owner\'s choice comes first.** Indiana\'s procedure tells troopers to request the wrecker service the owner or driver chooses, except when the owner is impaired, injured, absent or in custody, the vehicle is lawfully impounded, or a closer wrecker is needed to clear a hazard or reopen the road. Under a rule like that, rotation volume is what is left once motorists who already have someone to call have called them.',
+        '**The owner\'s choice comes first.** Indiana\'s procedure tells troopers to request the wrecker service the owner or driver chooses, except when the owner is impaired, injured, absent or in custody, the vehicle is lawfully impounded, or a closer wrecker is needed to clear a hazard or reopen the road. Under a rule like that, rotation volume is what is left once motorists who already have someone to call have called them. Georgia\'s policy honours a reasonable request for a specific tow service, made for that incident; it says advance blanket requests will not be honoured. Pennsylvania\'s regulation forbids calling the nearest available service, except to honour an owner\'s or operator\'s request for a specific service or automobile club, or as the regulation otherwise permits.',
         '**The price is set before the phone rings.** Florida\'s rule chapter includes maximum rates for towing and storage, and Washington\'s letter of appointment rests on a signed agreement listing your maximum tow rates.',
         '**Capacity, not a foundation.** The California Highway Patrol describes its Rotation Tow Program as voluntary and not intended to be a main source of income. Treat a place on a list as work that fills trucks between the calls you price yourself.',
       ],
@@ -187,6 +218,7 @@ export const policeRotation: TowingJobsChild = {
         'Nowhere in admission. A rotation list is an application decided by the agency against its own published standard, and no website, profile or agency changes that decision. OptimizeIndex does not place operators on rotation lists and will not suggest it can.',
       detail: [
         'Where we help is the other side of the board: the direct calls you price yourself, which are the counterweight to work whose rate was set before the call. Our guide to where towing work comes from compares the channels on who sets the rate.',
+        'One boundary follows from the rules above. Pennsylvania does not count an answering service or device as making a business directly accessible, so the number a State Police installation calls has to be answered by your own people. Our AI voice agent answers the calls customers make to you; it does not go on a line a program requires a person to answer.',
       ],
     },
   ],
@@ -218,6 +250,16 @@ export const policeRotation: TowingJobsChild = {
         'In Indiana, troopers are told to request the wrecker service the owner or driver chooses, and to depart from that only in set circumstances such as impairment, injury, custody, a lawful impound or a hazard a closer wrecker can clear. Other agencies set their own rules.',
     },
     {
+      question: 'When can a towing company apply to a Georgia State Patrol rotation list?',
+      answer:
+        'Once a year. Georgia\'s policy makes each Post\'s list valid for one year from 1 January, has services reapply in writing with reminders sent by 1 October and due back by 15 November, and does not allow a service onto a list once that year\'s list has been set. The Post Commander is not obliged to include any service.',
+    },
+    {
+      question: 'Can an answering service take Pennsylvania State Police rotation calls?',
+      answer:
+        'No. Pennsylvania\'s regulation requires the business to be directly accessible 24 hours a day on one telephone number, and says the employment of answering services or devices is not considered as making a business directly accessible.',
+    },
+    {
       question: 'Can OptimizeIndex get my towing company on a rotation list?',
       answer:
         'No. Admission is decided by the agency against its own published standard. We do not place operators on rotation lists, and anyone who says they can is describing something they cannot do.',
@@ -234,5 +276,7 @@ export const policeRotation: TowingJobsChild = {
     WA_DOL,
     CHP_PROGRAM,
     CHP_AGREEMENT,
+    GA_705,
+    PA_FR62,
   ],
 };

@@ -1883,7 +1883,7 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   {
     state: 'Georgia',
     topic:
-      'State Patrol rotation / wrecker call-list rules. GSP Policy 7.05 ("Wrecker Qualifications / Rotation Lists", revised 2024-11-04) exists at dps.georgia.gov, but the host did not resolve on 2026-10-22 and the document could not be read, so the police tow rotation guide names Georgia as unconfirmed.',
+      'A response time in minutes for State Patrol rotation calls. DPS Policy 7.05 (read 2026-12-25) gives none: it says only that a service "shall arrive within a reasonable amount of time". The contents of any Local List a county or city runs under that policy are also unread.',
   },
   {
     state: 'Georgia',
@@ -1892,14 +1892,22 @@ export const CONTENT_GAPS: { state: string; topic: string }[] = [
   },
   { state: 'Pennsylvania', topic: 'PennDOT or municipal towing rate and licensing requirements.' },
   { state: 'Pennsylvania', topic: 'Turnpike authorised-operator arrangements.' },
-  { state: 'Pennsylvania', topic: 'State Police tow rotation rules. No PSP policy or regulation found on 2026-10-22.' },
+  {
+    state: 'Pennsylvania',
+    topic:
+      'State Police towing rates, and whether older copies of Field Regulation FR 6-2 differ. The rotation rules themselves are confirmed from the copy dated 8/12/2026 (read 2026-12-25); that copy sets no rates.',
+  },
   { state: 'Indiana', topic: 'State towing licensing and non-consensual rate rules.' },
   {
     state: 'Indiana',
     topic:
       'The minimum qualifications on the State Police Wrecker Service Application (insurance amounts, equipment). The rotation process itself is confirmed from ISP procedure ENF-031 (2026-10-22); the application form was not found.',
   },
-  { state: 'Michigan', topic: 'State Police tow rotation rules. No MSP policy or statute text found on 2026-10-22.' },
+  {
+    state: 'Michigan',
+    topic:
+      'State Police tow rotation rules. Still unread on 2026-12-25: the michigan.gov notice on a no-preference geographic towing list returned 403, MCL 257.676c timed out on the legislature\'s site, and MSP Procedure Manual 06-04 (towing and impounding) says nothing about a list.',
+  },
   {
     state: 'All',
     topic:
